@@ -8,3 +8,5 @@ Governance CI checks required files, local Markdown links in governance document
 
 ## Documentation gate
 Update affected canonical records and handbook as applicable in the same PR. Review rationale, evidence, source attribution, factual status, links, confidentiality and traceability. Explain non-applicability. CI checks structure, not semantic accuracy.
+
+Naming CI validates PR title, branch, task ID and commit subjects; unit tests exercise positive and negative cases. Other naming rules remain review checks.

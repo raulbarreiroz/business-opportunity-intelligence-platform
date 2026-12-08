@@ -2,6 +2,7 @@ name: Governance CI
 on:
   pull_request:
     branches: [master]
+    types: [opened, synchronize, reopened, edited, ready_for_review]
 permissions:
   contents: read
 concurrency:
@@ -15,4 +16,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          fetch-depth: 0
       - run: python3 scripts/validate_governance.py
+      - run: python3 -m unittest discover -s scripts -p 'test_validate_naming.py'
+      - run: python3 scripts/validate_naming.py

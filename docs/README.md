@@ -1,3 +1,5 @@
 # Documentation index
 Start with the [Project Handbook](PROJECT_HANDBOOK.md). For binding rules read [agent instructions](../AGENTS.md), [development workflow](governance/development-workflow.md), [documentation standard](governance/documentation-standard.md), [knowledge management](governance/knowledge-management.md), [traceability](governance/traceability-standard.md), [explanation standard](governance/engineering-explanation-standard.md), [methodology](governance/engineering-methodology.md), [working agreements](governance/working-agreements.md) and [quality gates](governance/quality-gates.md).
 Context: [project](context/project-context.md), [technical](context/technical-context.md), [constraints](context/constraints.md), [state](context/project-state.md). Decisions: [ADR-0001](architecture/decisions/ADR-0001-ci-first.md). Planning: [roadmap](roadmap/roadmap.md). Templates: [document](../templates/document.md), [explanation](../templates/explanation.md), [RFC](../templates/rfc.md), [task](../templates/task.yaml), [validation](../templates/validation-report.md).
+
+- [Naming conventions](governance/naming-conventions.md)

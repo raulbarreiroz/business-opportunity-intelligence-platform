@@ -26,3 +26,7 @@ Merge authorization: pending (owner must explicitly authorize current revision).
 - Purpose, rationale, limitations and evidence:
 - Traceability links / reason not applicable:
 - [ ] Documentation updated or non-applicability explained
+
+Task ID: BOIP-GOV-NNN
+
+Replace the example with the exact branch task ID; use one Task ID line only.

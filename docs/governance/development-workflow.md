@@ -18,3 +18,4 @@ Informational Markdown-only changes need only applicable documentation/governanc
 
 ## Failure and cost policy
 If CI is unavailable or required evidence cannot be obtained, remain draft and report. No paid runners, external paid APIs, persistent services or new dependencies without approval. Prefer minimal permissions and bounded runtime. Do not expose secrets in logs or run untrusted PR code with privileged tokens. Branch protection is recommended but must be verified separately.
+Use [naming conventions](naming-conventions.md) for every new branch, commit and PR; metadata edits retrigger CI. Recheck metadata as well as HEAD before merge.
