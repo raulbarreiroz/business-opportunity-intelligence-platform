@@ -1,0 +1,21 @@
+name: Engineering task
+description: Specify a bounded task
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective and evidence
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and exclusions
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria and validation
+    validations:
+      required: true

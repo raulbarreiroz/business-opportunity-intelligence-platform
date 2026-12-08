@@ -1,0 +1,2 @@
+# Constraints
+Additional budget USD 0. Public data only when lawful and permitted; respect source terms, privacy and provenance. No employer confidential information, secrets or paid infrastructure. No unsupported claims of market demand. English repository documentation; discussion may be Spanish. Availability and pilot access remain unverified.

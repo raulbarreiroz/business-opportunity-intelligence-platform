@@ -1,0 +1,2 @@
+# Project state
+Phase 00A: governance bootstrap. This document is proposed in the foundational PR; check actual PR and merge state before treating governance as accepted. No business research, source ingestion, application or pilot completed. Next after authorized merge: Phase 00B Project Charter and Business Research Framework. Original KnowtrAI Markdown unavailable; this proposal reflects agreed conversation policies, not a verified port.
