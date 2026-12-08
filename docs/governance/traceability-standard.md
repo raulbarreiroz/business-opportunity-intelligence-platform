@@ -1,2 +1,4 @@
 # Traceability standard
 Use stable IDs where meaningful: BOIP-OBJ-NNN, BOIP-BR-NNN, BOIP-FR-NNN, BOIP-SPEC-NNN, BOIP-Pxx-TNNN, ADR-NNNN and BOIP-DOC-NNN. Link objective → requirement → specification → task/issue → branch/commit/PR → CI or acceptance evidence → measured impact. Not every documentation edit needs every level; record applicable links and explain omissions. Do not invent issue numbers or evidence. Research records link source, extraction date, transformation, hypothesis and validation outcome. Record exact revision, run URL, conclusion and limitations for CI. A successful structural check is not business validation. Use GitHub PR comments for immutable-revision evidence and authorized merge history.
+
+Use [naming conventions](naming-conventions.md) for matching branch and PR Task ID.

@@ -32,3 +32,6 @@ Test willingness to pay, alternatives, unit economics and feasibility before com
 For each deliverable explain theory, business purpose, engineering choices, evidence and portfolio relevance. Record actual learning and results rather than claiming skills from planned work.
 ## 16. References and glossary
 Reference starting points: [Diátaxis](https://diataxis.fr/), [arc42](https://arc42.org/overview), [C4](https://c4model.com/), [GitHub Actions](https://docs.github.com/en/actions), [Docs as Code](https://www.writethedocs.org/guide/docs-as-code/). These links are not independently verified in this PR. BOIP: Business Opportunity Intelligence Platform; HAEF: Human–AI Engineering Framework; FDE: Forward Deployed Engineering; ADR: Architecture Decision Record; RFC: Request for Comments; CI: Continuous Integration; UAT: User Acceptance Testing; BI: Business Intelligence.
+
+## Repository naming
+[Conventions](governance/naming-conventions.md) extend Conventional Commits to PRs and task-linked branches. This makes changes searchable and machine-checkable; CI validates syntax and matching IDs, not business meaning. Existing history is preserved.

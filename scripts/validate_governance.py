@@ -5,14 +5,19 @@ import sys
 
 root = Path(__file__).resolve().parents[1]
 required = [
-    "AGENTS.md", "README.md", "CONTRIBUTING.md",
+    "AGENTS.md",
+    "README.md",
+    "CONTRIBUTING.md",
     "docs/governance/engineering-methodology.md",
     "docs/governance/development-workflow.md",
     "docs/governance/working-agreements.md",
     "docs/governance/quality-gates.md",
-    "docs/context/project-context.md", "docs/context/technical-context.md",
-    "docs/context/constraints.md", "docs/context/project-state.md",
-    "docs/roadmap/roadmap.md", "templates/task.yaml",
+    "docs/context/project-context.md",
+    "docs/context/technical-context.md",
+    "docs/context/constraints.md",
+    "docs/context/project-state.md",
+    "docs/roadmap/roadmap.md",
+    "templates/task.yaml",
     ".github/PULL_REQUEST_TEMPLATE.md",
     "docs/governance/documentation-standard.md",
     "docs/governance/knowledge-management.md",
@@ -23,14 +28,11 @@ required = [
     "templates/document.md",
     "templates/explanation.md",
     "templates/rfc.md",
-    "docs/context/project-state.md",
     "docs/architecture/decisions/ADR-0001-ci-first.md",
-    "AGENTS.md",
-    "CONTRIBUTING.md",
-    "README.md",
-    "docs/governance/engineering-methodology.md",
-    "docs/governance/quality-gates.md",
-    ".github/PULL_REQUEST_TEMPLATE.md",
+    "docs/governance/naming-conventions.md",
+    "scripts/validate_naming.py",
+    "scripts/test_validate_naming.py",
+    ".github/workflows/governance-ci.yml",
 ]
 errors = []
 for name in required:
@@ -45,7 +47,7 @@ for path in [root / "AGENTS.md", root / "README.md", root / "CONTRIBUTING.md", *
         if target and not re.match(r"^[a-zA-Z][a-zA-Z0-9+.-]*:", target):
             if not (path.parent / target).exists():
                 errors.append(f"Broken link: {path.relative_to(root)} -> {link}")
-for name in ("context-loading", "task-execution", "pull-request-workflow", "session-handoff", "documentation"):
+for name in ("context-loading", "task-execution", "pull-request-workflow", "session-handoff", "documentation", "naming-conventions"):
     path = root / ".agents" / "skills" / name / "SKILL.md"
     if not path.is_file() or not path.read_text(encoding="utf-8").startswith(f"---\nname: {name}\ndescription: "):
         errors.append(f"Missing or malformed skill: {name}")
