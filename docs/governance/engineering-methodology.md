@@ -12,3 +12,6 @@ Load only relevant versioned context, task, ADRs and current Git state. Record s
 
 ## Decisions
 Record context, alternatives, evidence, decision, consequences and review triggers in ADRs. Supersede rather than silently rewrite accepted decisions. Repository-specific configuration may vary; mandatory workflow and authorization remain stable. See [working agreements](working-agreements.md).
+
+## Documentation and knowledge
+Apply [documentation standard](documentation-standard.md), [knowledge management](knowledge-management.md), [traceability](traceability-standard.md) and [explanation standard](engineering-explanation-standard.md). Documentation is part of implementation, not a later activity.

@@ -20,3 +20,9 @@
 - [ ] Ready for review criteria satisfied
 
 Merge authorization: pending (owner must explicitly authorize current revision).
+
+## Documentation impact
+- Affected canonical records and handbook:
+- Purpose, rationale, limitations and evidence:
+- Traceability links / reason not applicable:
+- [ ] Documentation updated or non-applicability explained

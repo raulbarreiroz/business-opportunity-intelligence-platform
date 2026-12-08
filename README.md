@@ -8,3 +8,6 @@ Status: governance bootstrap; no functional platform or validated business oppor
 - [Roadmap](docs/roadmap/roadmap.md)
 - [Contributing](CONTRIBUTING.md)
 - [Agent instructions](AGENTS.md)
+
+- [Project Handbook](docs/PROJECT_HANDBOOK.md)
+- [Documentation index](docs/README.md)

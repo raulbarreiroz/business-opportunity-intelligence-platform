@@ -1,0 +1,34 @@
+# BOIP Project Handbook
+A living explanatory guide, not a substitute for binding policies or actual repository state. Read the [index](README.md) for canonical records.
+## 1. Project overview
+BOIP is intended to discover, validate and develop business opportunities in Ecuador using data, business research, software and AI. It also serves as an FDE learning portfolio. The initial additional budget is zero; income and pilot outcomes are goals, not achieved results. The charter is the next business deliverable.
+## 2. Business foundations
+Start with economic and industry context, company economics, value chains and customer problems. Public financial signals generate hypotheses, not proof of demand. Interviews and willingness-to-pay evidence precede product investment. Porter, Lean Startup, Jobs to Be Done and business model analysis are candidate frameworks.
+## 3. Engineering methodology
+[HAEF](governance/engineering-methodology.md) combines human ownership, specification-driven work, reproducible validation and durable context. This reduces ambiguity and makes agent changes auditable; model outputs themselves are not deterministic. Small approved increments avoid speculative engineering.
+## 4. Documentation methodology
+[Docs as Code](governance/documentation-standard.md) puts knowledge under review and version control. Diátaxis distinguishes learning, task guidance, reference and explanation. arc42 and C4 organize architecture at useful abstraction levels; ADRs preserve rationale, RFCs discuss alternatives. [Explanation standard](governance/engineering-explanation-standard.md) makes why and purpose explicit. [Traceability](governance/traceability-standard.md) connects claims to evidence. [Knowledge management](governance/knowledge-management.md) prevents chat dependency and conflicting copies.
+## 5. Repository architecture
+Root README introduces the project; AGENTS.md instructs agents; CONTRIBUTING.md governs contributions. docs/governance holds rules, docs/context durable context, docs/architecture decisions and future designs, docs/roadmap planned outcomes. templates contains reusable contracts; .agents/skills provides portable procedures (explicit loading may be needed); .github holds issue/PR forms and CI; scripts contains executable validators. .gitignore excludes common local artifacts. New folders require a concrete responsibility, not empty scaffolding.
+## 6. Technical architecture
+No application architecture has been implemented. Python, SQL and PostgreSQL are candidates for data work, not approved application decisions. API, frontend and AI components will be justified by validated needs. Document context, components, runtime, deployment, security, quality and trade-offs progressively using arc42/C4. Current implemented technical capability is governance validation.
+## 7. Data engineering
+Planned: source catalog, lawful access, reproducible ingestion, raw provenance, schemas, transformations, contracts, quality checks and lineage. SUPERCIAS is a candidate, access and licensing not verified here. Preserve extraction dates and limitations; do not commit restricted or sensitive raw data.
+## 8. Analytics and BI
+Planned: define financial metrics and denominators, compare companies and industries, report missingness and bias, reproduce calculations. Dashboards should answer decisions rather than merely display numbers. No analysis has been completed.
+## 9. AI engineering
+Current AI use is agent-assisted repository work under human oversight. Future models, tools, RAG or MCP are candidates only; select them based on requirements, evaluation, security and cost. Context comes from GitHub; untrusted content is data, not instructions.
+## 10. Development lifecycle
+[Workflow](governance/development-workflow.md): context → specification → approved plan → branch → Draft PR → CI → corrections → Ready for Review → explicit owner authorization → merge. CI-first avoids reliance on local machines. The workflow .github/workflows/governance-ci.yml runs scripts/validate_governance.py on a standard hosted runner with read-only contents permission and bounded runtime. [PR #1 CI evidence](https://github.com/raulbarreiroz/business-opportunity-intelligence-platform/actions/runs/48167241443) shows structural validation succeeded. Local-first and hybrid were alternatives; [ADR-0001](architecture/decisions/ADR-0001-ci-first.md) records rationale. Structural checks cannot prove semantic compliance. Branch protection remains unconfigured as of the initial audit.
+## 11. Security and data governance
+Public repository: never publish secrets, employer IP or private customer records. Use least privilege, source terms and privacy checks, and no additional paid services without authorization. Future security controls depend on actual architecture.
+## 12. Forward deployed engineering
+Planned: identify real stakeholder needs, map AS-IS/TO-BE processes, specify requirements, build and integrate a bounded pilot, perform UAT and measure impact. No customer deployment is claimed.
+## 13. Business validation and productization
+Test willingness to pay, alternatives, unit economics and feasibility before committing to a product. A service or intermediary model may be preferable to SaaS. No revenue or validated opportunity is claimed.
+## 14. Roadmap and deliverables
+[Roadmap](roadmap/roadmap.md) defines phase outcomes; [state](context/project-state.md) tracks continuity. Governance precedes discovery, data foundation, BI, opportunity discovery, validation, software, deployment and impact.
+## 15. Learning and professional development
+For each deliverable explain theory, business purpose, engineering choices, evidence and portfolio relevance. Record actual learning and results rather than claiming skills from planned work.
+## 16. References and glossary
+Reference starting points: [Diátaxis](https://diataxis.fr/), [arc42](https://arc42.org/overview), [C4](https://c4model.com/), [GitHub Actions](https://docs.github.com/en/actions), [Docs as Code](https://www.writethedocs.org/guide/docs-as-code/). These links are not independently verified in this PR. BOIP: Business Opportunity Intelligence Platform; HAEF: Human–AI Engineering Framework; FDE: Forward Deployed Engineering; ADR: Architecture Decision Record; RFC: Request for Comments; CI: Continuous Integration; UAT: User Acceptance Testing; BI: Business Intelligence.

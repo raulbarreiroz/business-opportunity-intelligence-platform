@@ -1,0 +1,22 @@
+---
+id: BOIP-DOC-001
+title: Documentation Standard
+version: 1.0.0
+status: proposed
+type: governance
+owner: repository-maintainer
+---
+# Documentation standard
+Docs as Code is mandatory: version Markdown, diagrams and relevant evidence with the change, review through PRs, validate in CI and obtain owner authorization. Use English for repository documentation. GitHub is the project record; chat is not authoritative.
+## Organization
+Apply Diátaxis: tutorials teach by doing, how-to guides solve tasks, reference describes facts and interfaces, explanation builds understanding. Use domain folders for canonical business, architecture, data and governance records; cross-link rather than duplicate. Create directories only when content exists. Use progressive arc42 architecture sections and C4 context/container diagrams when justified; Mermaid is preferred for versioned diagrams. ADRs record decisions, RFCs propose consequential changes. Use BPMN for business processes, data contracts and lineage for data, runbooks for operations, specifications for requirements.
+## Document contract
+Normative documents, significant research and specifications use stable ID, title, version, status, type and owner; add review date, sources, related IDs and supersession where applicable. Use [template](../../templates/document.md). Lifecycle: draft/proposed → in review → approved/active → superseded or archived. Approval is evidenced by authorized PR merge; proposed metadata alone does not establish approval. Do not fabricate dates or approvals. Existing documents migrate progressively.
+## Quality
+Explain purpose, rationale, operation, location, limitations and validation proportionate to significance. Update affected documentation in the same PR. Separate actual, proposed and unknown state; cite primary sources with access date when consulted. Do not publish secrets, confidential interviews or employer IP. Use [explanation standard](engineering-explanation-standard.md), [knowledge management](knowledge-management.md) and [traceability](traceability-standard.md).
+## References
+- [Docs as Code](https://www.writethedocs.org/guide/docs-as-code/)
+- [Diátaxis](https://diataxis.fr/)
+- [arc42](https://arc42.org/overview)
+- [C4](https://c4model.com/)
+These are reference starting points, not a claim of full compliance or independently verified current content.
