@@ -1,0 +1,2 @@
+# Technical context
+Initial repository contains README and Python-oriented gitignore; no application architecture selected. Proposed future stack: Python, SQL, PostgreSQL, then API/frontend only when justified. These are candidates, not accepted decisions. CI uses standard GitHub-hosted Ubuntu runner and Python standard library for governance checks. Default branch master. Local tests optional. No paid infrastructure.

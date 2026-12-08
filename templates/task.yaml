@@ -1,0 +1,15 @@
+id: ""
+title: ""
+status: backlog
+objective: ""
+inputs: []
+scope:
+  allowed: []
+  excluded: []
+constraints: []
+acceptance_criteria: []
+validation:
+  required_checks: []
+approval:
+  status: pending
+deliverables: []

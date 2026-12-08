@@ -1,0 +1,20 @@
+# Development workflow
+## Repository profile
+Base branch: master. Strategy: CI_FIRST. GitHub Actions standard hosted runners; local testing optional. No additional paid services, runners or infrastructure.
+
+## Procedure
+1. Load context and inspect actual repository state. Identify task, scope, dependencies, acceptance criteria and risks.
+2. Present a plan; obtain approval for scope and significant decisions. Routine work inside approved scope needs no repeated approval.
+3. Create a short-lived branch from current base; implement only approved changes. Use conventional commits and inspect diff.
+4. Push branch and open a Draft PR with task ID, scope, acceptance criteria and validation plan.
+5. Observe applicable CI checks and inspect logs. Record workflow URL, run ID, tested revision, conclusion and limitations. A missing, cancelled or unexpectedly skipped required check is not a pass.
+6. Fix failures within scope, push and repeat. Never weaken checks to pass. New commits invalidate prior evidence and merge authorization; if ready, return to draft or report inability and block merge.
+7. When applicable checks and acceptance criteria pass on current revision, mark Ready for Review. If unable to verify or change state, report and keep draft where possible.
+8. Owner reviews and explicitly authorizes merge for the current revision. Recheck head, base compatibility and required checks; never merge on stale authorization. No direct push to master or automatic merge.
+9. Record final evidence, decisions and handoff; verify merged state. Update durable state through the same authorized workflow when necessary.
+
+## Documentation exception
+Informational Markdown-only changes need only applicable documentation/governance checks and source review, not unrelated application tests. Normative rules, skills, executable examples affecting behavior, workflows, configuration and mixed changes require relevant additional review/checks. All changes retain Draft PR, review and explicit merge authorization. Do not classify by extension alone.
+
+## Failure and cost policy
+If CI is unavailable or required evidence cannot be obtained, remain draft and report. No paid runners, external paid APIs, persistent services or new dependencies without approval. Prefer minimal permissions and bounded runtime. Do not expose secrets in logs or run untrusted PR code with privileged tokens. Branch protection is recommended but must be verified separately.
