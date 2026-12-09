@@ -215,3 +215,15 @@ Reviewer ChatGPT; source revision 78ead5a08e2a65fc38fa3bcf3439208027b40c2f. This
 | K06 Inspection coverage and checkpointing | [inspection protocol](repository-inspection-protocol.md) | A/A/A/A/A/A/A/A | R/N bounds, deduplication, complexity, recovery and 80 recorded paths; batch-size deviations recorded. No semantic automation claimed. |
 
 Next: enumerate remaining governance decisions, documentation methods and all business significant items, review exceptions against canonical content. CI check 148371315586 reported success for source revision; this ledger commit requires fresh CI. No final semantic acceptance.
+
+## Significant-item acceptance ledger — increment 2
+Reviewer ChatGPT; source revision 0739595796a63ec0ceea3bc9f2a5fef5a389edae. Five canonical documents read in full.
+| Item | Canonical evidence | C/M/P/E/B/I/V/L | Findings and rationale |
+|---|---|---|---|
+| K07 Documentation architecture and methods | [standard](documentation-standard.md) | A/N/N/A/A/A/A/A | Diataxis, arc42, C4, BPMN, contracts, lineage and runbooks have distinct purposes; no numerical or executable model prescribed. External origins TD-003; actual architecture and operational artifacts future. |
+| K08 Human authorization and autonomy | [agreements](working-agreements.md) | A/N/N/A/A/A/A/A | A0–A5 are categorical modes, not numerical scores; no executable authorization engine. Explicit owner boundaries and stop conditions; technical enforcement not claimed. |
+| K09 Naming and identifier policy | [naming](naming-conventions.md), K05 | A/N/A/A/A/A/A/A | Syntax, local extensions, matching task and merge exemption; regex implementation and tests in K05. No quantitative model. Upstream reference TD-003. |
+| K10 CI architecture decision | [ADR-0001](../architecture/decisions/ADR-0001-ci-first.md) | A/N/N/A/A/A/A/A | Alternatives LOCAL_FIRST/CI_FIRST/HYBRID, zero additional budget, runner dependency and review triggers; no cost forecast or algorithm. Historical evidence linked, current CI separate. |
+| K11 Charter and dual commercial paths | [charter](project-charter.md) | A/N/N/A/A/A/A/A | Four objectives and evidence types, USD1000 aspiration not forecast, zero cash constraint and unknown demand. No financial model or algorithm in charter; economics reviewed separately. |
+
+The A labels assess documented intent and explanation, not successful future implementation or empirical outcomes. Next: business methods and quantitative models, remaining governance gates and final reconciliation.
