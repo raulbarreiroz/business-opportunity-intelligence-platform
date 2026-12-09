@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-010
 title: Ecuador Industry Map
-version: 1.0.0
+version: 1.1.0
 status: proposed
 type: research
 owner: repository-maintainer
@@ -60,3 +60,6 @@ Consulted 2026-12-08. Queries: REEM definitive figure 4 and sales; BCE GDP indus
 - IM-E09: BCE [2026 macro programming document](https://contenido.bce.fin.ec/documentos/Administracion/IPM_Ecuador.pdf#page=2) permits reproduction of that document with explicit attribution; not a blanket license for other BCE datasets or automated extraction. IEM-specific commercial rights remain unknown.
 - IM-E10: World Bank agriculture and services indicator pages display CC BY 4.0 ([agriculture](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=EC), [services](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=EC)); commercial reuse under that license subject to attribution, change indication and applicable third-party exceptions. Verify exact series terms before redistribution.
 Decision: definitive broad-sector distribution addressed; macro contribution partially addressed with official GDP/GVA and quarterly contributions plus WDI sector shares; detailed annual BCE table and independent primary corroboration not established. Rights reviewed, not universally cleared. Block commercial redistribution or ingestion requiring unresolved permissions; T004 must record dataset-specific access and rights. No claim that all limitations are eliminated.
+
+## Statistical interpretation
+CIIU classifies economic activity, not buyer jobs or market demand. Section aggregates combine heterogeneous activities; retain classification version and concordance before longitudinal comparisons. Enterprise and establishment are different units; registered jobs are not necessarily distinct persons. Share=100*group count/compatible total; growth=100*(current-prior)/prior for positive prior and comparable universe. Synthetic 20 of 100 enterprises=20%; 20 to 25=25% growth, not five percentage points unless comparing shares. Nominal sales include price changes; constant-price sales use a base-year price convention, not directly interchangeable with nominal totals. GDP/GVA measure value added, not gross sales. Revision vintage and survey/register coverage must accompany every metric. No microdata computation or fresh source verification here.

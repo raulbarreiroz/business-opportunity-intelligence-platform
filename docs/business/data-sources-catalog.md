@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-011
 title: Data Sources Catalog
-version: 1.0.0
+version: 1.1.0
 status: proposed
 type: research
 owner: repository-maintainer
@@ -24,3 +24,6 @@ All sources have public documentation; no fee observed for browsing, but downloa
 Phase 01 proposed sequence: DS-001 bounded sample after rights review, inspect headers/encoding/size/checksum, profile nulls/keys/duplicates, reconcile counts and units, preserve immutable permitted snapshots and manifests; then DS-002/003 context, DS-004/005 as justified, DS-006/007 optional. No scheduler or storage selected. Reproducibility requires source version, hash, retrieval timestamp, parser version, transformation and quality report. No cross-source joins without verified keys and grain; aggregate comparisons require matching period, geography, classification and price basis.
 ## Evidence and decision
 Each row is a documentary observation from linked publisher material accessed 2026-12-08; provenance adequate for advertised access, operational reliability unknown, coverage limited to stated universe, independence limited where administrative sources overlap. No downloads/API smoke tests, actual schemas, commercial clearance or independent replication. INEC provisional 2025 page reports 1204276 enterprises, distinct from later semi-definitive vintage in [industry map](industry-map.md); preserve both vintages, do not overwrite or combine. Continue to T005 scoring design; defer acquisition to approved phase 01 and commercial use until rights verified. Review each record before ingestion and when source changes.
+
+## Data engineering foundations
+Grain defines what one row represents; a candidate company-year key is not proven unique until profiling. A primary key identifies rows, a foreign key references a valid parent; joins on nonunique keys may multiply rows. Synthetic two financial rows joined to three matching classification rows yield six rows, not two. Validate cardinality, nulls, duplicates and unmatched keys before aggregation. CSV is a delimited text format; encoding, delimiter, quoting, decimal separator and header must be inspected rather than assumed. API access and HTML scraping are alternatives only after rights and reliability review; official bulk files reduce page-layout dependence. A checksum detects byte changes, not authenticity or correctness; record source locator, extraction time, vintage, hash and transformations. Raw/processed separation enables replay, not permission to publish raw data. No actual schema, downloads or architecture selected. Phase 01 will verify permitted access and sample before choosing implementation.

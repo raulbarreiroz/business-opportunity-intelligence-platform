@@ -44,6 +44,7 @@ docs/governance/naming-conventions.md
 docs/governance/phase-00a-review.md
 docs/governance/project-charter.md
 docs/governance/quality-gates.md
+docs/governance/retrospective-knowledge-audit.md
 docs/governance/technical-debt.md
 docs/governance/traceability-standard.md
 docs/governance/working-agreements.md

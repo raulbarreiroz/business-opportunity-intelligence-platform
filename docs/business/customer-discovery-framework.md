@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-014
 title: Customer Discovery Framework
-version: 1.1.0
+version: 1.2.0
 status: proposed
 type: framework
 owner: repository-maintainer
@@ -31,3 +31,8 @@ Five complete interviews with three qualifying cases pass proposed problem gate 
 
 ## Sampling and threshold review (v1.1)
 [Hennink and Kaiser (2022), systematic review, DOI 10.1016/j.socscimed.2021.114523](https://pubmed.ncbi.nlm.nih.gov/34785096/) reviewed 23 studies; empirical saturation often occurred at 9–17 interviews in relatively homogeneous, narrowly scoped populations. This is guidance, not a universal target. Five interviews remain a first exploratory tranche only. Before a separately approved extension, define homogeneous cohort, codebook, meaning vs code saturation, recruitment diversity and budget/timebox. Review new codes and contradictory cases after each interview; proposed stopping rule two consecutive interviews without material new insights after at least nine, with review at 17; extend or report unsaturated if needed. Do not pool unlike cohorts. Quantitative validation requires a separate sampling design, estimand, precision/power, sampling frame and nonresponse plan. No population inference from purposive interviews. 3/5 and 2/3 are local learning gates, not statistical proof. Record stage-specific evidence and uncertainty; do not claim market validation or change thresholds retrospectively. TD-007 remains open; owner swing elicitation and prospective calibration separate.
+
+## Measurement, sampling and economics foundations
+Purposive sampling selects relevant cases for learning, not known random inclusion probabilities. Five interviews and three paired trials are resource-bounded first tranches; 3/5=60% and 2/3=66.7% are observed fractions of selected cases, not population estimates or confidence levels. Saturation concerns new codes or meanings, not a fixed sample guarantee. Recruitment bias, nonresponse, interviewer effects and confounding must be logged. A paired trial compares equivalent tasks within an organization to reduce between-organization variation; order and learning effects may remain. Falsification tests a specified proposition under valid conditions, not the whole market. A missing baseline or invalid sample is inconclusive.
+For baseline b>0 and new time t in same units, reduction=100*(b-t)/b percent; 50 to 40 minutes gives 20%. For throughput increase use 100*(t-b)/b; 10 to 12 qualified prospects/hour gives 20%. Zero baseline makes relative change undefined; do not substitute zero. Quality and safety guards are separate gates. Modeled savings are not realized savings; written intent is not payment.
+For price p net of applicable adjustments and variable cost c per unit, contribution m=p-c (USD/unit). With fixed period cost F>=0 and q units in same period, modeled profit=q*m-F; break-even q=ceil(F/m) if m>0. Synthetic p=30, c=12 including owner-time scenario, F=90/month gives m=18 and five units/month. To target 1000 modeled monthly profit, ceil((90+1000)/18)=61 units, subject to capacity, demand, taxes and assumptions. Cash contribution and economic contribution differ when owner time is noncash; zero cash budget is not zero economic cost. No actual price or earnings evidence. Compare subscription, fixed fee, commission and manual service on consistent units. Privacy protocol and experiment matrix remain binding. These examples are explanatory arithmetic, not calibrated thresholds.

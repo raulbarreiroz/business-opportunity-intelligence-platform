@@ -44,3 +44,5 @@ Context: [project](context/project-context.md), [technical](context/technical-co
 - [Discovery report](business/discovery-report.md)
 - [Founder swing weighting](business/swing-weighting.md)
 - [Strategy profiles](business/strategy-profiles.md)
+
+- [Retrospective knowledge audit](governance/retrospective-knowledge-audit.md)
