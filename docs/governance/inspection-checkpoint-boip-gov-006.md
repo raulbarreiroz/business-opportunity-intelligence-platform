@@ -227,3 +227,16 @@ Reviewer ChatGPT; source revision 0739595796a63ec0ceea3bc9f2a5fef5a389edae. Five
 | K11 Charter and dual commercial paths | [charter](project-charter.md) | A/N/N/A/A/A/A/A | Four objectives and evidence types, USD1000 aspiration not forecast, zero cash constraint and unknown demand. No financial model or algorithm in charter; economics reviewed separately. |
 
 The A labels assess documented intent and explanation, not successful future implementation or empirical outcomes. Next: business methods and quantitative models, remaining governance gates and final reconciliation.
+
+## Significant-item acceptance ledger — increment 3
+Reviewer ChatGPT; source revision 2c96852fb65c06435f6ecdac6bfa28a873d95b7a. Five canonical documents read in full.
+| Item | Canonical evidence | C/M/P/E/B/I/V/L | Findings and rationale |
+|---|---|---|---|
+| K12 Quality gates and constraints | [gates](quality-gates.md), [constraints](../context/constraints.md) | A/N/N/A/A/A/A/A | Manual acceptance predicates and zero additional cash constraint; no numerical scoring or executable gate engine. Current CI is necessary not sufficient. |
+| K13 Research evidence and decisions | [research framework](../business/business-research-framework.md) | A/N/A/A/A/A/A/A | Ten-step procedure, evidence independence, claim classes, falsification and stop rules; no aggregate evidence-quality score by design. Synthetic dry run only. |
+| K14 Financial signal interpretation | [research framework](../business/business-research-framework.md) | A/A/N/A/A/A/A/A | Margin 20/100=20%,18/120=15%, decline 5pp or 25% relative; revenue growth 20%. No executable financial engine required for illustrative ratios. No causal inference. |
+| K15 Research method selection | [methods](../business/research-methodologies.md) | A/N/N/A/A/A/A/A | Qualitative PESTEL, Five Forces, value chain, JTBD, Lean, Customer Development, Canvas and CRISP-DM explained with selection example; quantitative sizing and economics separately assessed. No executable model prescribed. Origins TD-003. |
+| K16 Market sizing | [methods](../business/research-methodologies.md) | A/A/N/A/A/A/A/A | 1000/200/20 buyers times USD120 per buyer/year yields 120000/24000/2400 USD/year. Capacity and price assumptions explicit; no market estimate or executable sizing engine. |
+| K17 Industrial taxonomy and descriptive statistics | [industry map](../business/industry-map.md) | A/A/N/A/A/A/A/A | CIIU A–U, entity grain, vintage, units, share/growth and GDP/GVA distinctions. Arithmetic verified in prior checkpoint; no implemented statistical pipeline. Historical source accuracy and rights TD-003/PR17, block reliance until verified. |
+
+Next: data engineering, scoring and customer discovery foundations. No global semantic acceptance claim.
