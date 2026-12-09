@@ -23,3 +23,7 @@ Context: [project](context/project-context.md), [technical](context/technical-co
 - [Opportunity Discovery Framework](business/opportunity-discovery-framework.md)
 - [Opportunity assessment template](../templates/opportunity-assessment.md)
 - [Opportunity discovery skill](../.agents/skills/opportunity-discovery/SKILL.md)
+
+- [Business Hypotheses Matrix](business/business-hypotheses-matrix.md)
+- [Business hypothesis template](../templates/business-hypothesis.md)
+- [Business hypotheses skill](../.agents/skills/business-hypotheses/SKILL.md)
