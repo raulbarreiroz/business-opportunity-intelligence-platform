@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-002
 title: Repository Naming Conventions
-version: 1.0.0
+version: 1.0.1
 status: proposed
 type: governance
 owner: repository-maintainer
@@ -14,3 +14,5 @@ Example: docs(governance): standardize repository naming and traceability; branc
 ## Why and validation
 Consistent names aid navigation, automation and traceability without encoding every detail in titles. CI checks PR title, branch, matching task ID and PR commit subjects; metadata edits retrigger validation. IDs, filenames and release tags are reviewed manually for now. Structural checks do not prove semantic correctness. Branch protection is separate and must be verified.
 Reference: [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/). Local extensions are not claims of upstream requirements.
+
+Source correspondence checked 2026-12-09: [REF-005](reference-verification.md). Mandatory scope, lowercase, imperative wording and PR/branch rules are BOIP-specific.

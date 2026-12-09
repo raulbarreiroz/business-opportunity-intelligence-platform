@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-001
 title: Documentation Standard
-version: 1.2.0
+version: 1.2.1
 status: proposed
 type: governance
 owner: repository-maintainer
@@ -19,10 +19,10 @@ Explain purpose, rationale, operation, location, limitations and validation prop
 - [Diátaxis](https://diataxis.fr/)
 - [arc42](https://arc42.org/overview)
 - [C4](https://c4model.com/)
-These are reference starting points, not a claim of full compliance or independently verified current content.
+These four references are checked for the specific documentation claims in the [reference verification register](reference-verification.md); no claim of full compliance.
 
 ## Knowledge coverage
 Apply the [Technical and Methodological Knowledge Standard](engineering-explanation-standard.md) to significant items. Plan applicability, canonical explanations and evidence at specification; review semantic coverage before readiness. Record non-applicability with rationale and historical gaps separately. No duplicate normative standard.
 
 ## Documentation design rationale
-Docs as Code versions knowledge with code so changes can be reviewed and reverted together. Diataxis separates tutorial (learning), how-to (task), reference (facts) and explanation (understanding); a single canonical fact may be linked from each. arc42 organizes architecture concerns; C4 distinguishes system context, containers, components and code; use only useful levels. Mermaid stores diagrams as text for review, not proof of runtime topology. BPMN describes process activities, decisions and handoffs; data contracts specify expected schema/semantics and lineage records origin and transformations. Runbooks describe operational actions and recovery. ADRs preserve decisions; RFCs propose alternatives. These are local applications, not full standards compliance. Wiki-only or chat-only documentation is easier to edit but can diverge from reviewed revisions; duplication increases drift. No full architecture or operational runbook is required before the corresponding system exists. References above remain unverified in this audit.
+Docs as Code versions knowledge with code so changes can be reviewed and reverted together. Diataxis separates tutorial (learning), how-to (task), reference (facts) and explanation (understanding); a single canonical fact may be linked from each. arc42 organizes architecture concerns; C4 distinguishes system context, containers, components and code; use only useful levels. Mermaid stores diagrams as text for review, not proof of runtime topology. BPMN describes process activities, decisions and handoffs; data contracts specify expected schema/semantics and lineage records origin and transformations. Runbooks describe operational actions and recovery. ADRs preserve decisions; RFCs propose alternatives. These are local applications, not full standards compliance. Wiki-only or chat-only documentation is easier to edit but can diverge from reviewed revisions; duplication increases drift. No full architecture or operational runbook is required before the corresponding system exists. The four listed references were consulted on 2026-12-09; other methods remain subject to the reference audit.
