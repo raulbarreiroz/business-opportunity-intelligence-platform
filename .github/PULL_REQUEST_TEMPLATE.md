@@ -27,6 +27,14 @@ Merge authorization: pending (owner must explicitly authorize current revision).
 - Traceability links / reason not applicable:
 - [ ] Documentation updated or non-applicability explained
 
+## Technical and methodological knowledge review
+- Significant items / canonical explanations:
+- Applicable dimensions / justified non-applicability:
+- Reviewer / reviewed revision:
+- Worked examples and source correspondence:
+- Findings / unresolved gaps:
+- [ ] Applicable knowledge explanations reviewed; no unresolved required gaps
+
 Task ID: BOIP-GOV-NNN
 
 Replace the example with the exact branch task ID; use one Task ID line only.

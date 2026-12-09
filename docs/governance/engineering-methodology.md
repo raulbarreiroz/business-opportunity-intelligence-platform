@@ -15,3 +15,6 @@ Record context, alternatives, evidence, decision, consequences and review trigge
 
 ## Documentation and knowledge
 Apply [documentation standard](documentation-standard.md), [knowledge management](knowledge-management.md), [traceability](traceability-standard.md) and [explanation standard](engineering-explanation-standard.md). Documentation is part of implementation, not a later activity.
+
+## Technical and methodological knowledge
+Apply the expanded [knowledge standard](engineering-explanation-standard.md) across specification, implementation, validation and review. Learning, mathematical reasoning and engineering rationale are deliverables where significant; documentation depth is proportional to risk and complexity.

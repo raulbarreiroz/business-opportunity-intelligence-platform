@@ -13,3 +13,6 @@ owner: repository-maintainer
 ## Evidence and limitations
 ## Related records and references
 ## Review and supersession
+
+## Knowledge applicability
+Significant items, applicable dimensions, canonical explanations and justified non-applicability; see explanation template.
