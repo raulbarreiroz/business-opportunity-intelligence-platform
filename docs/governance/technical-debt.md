@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-009
 title: Technical Debt Register
-version: 1.0.0
+version: 1.1.0
 status: proposed
 type: register
 owner: repository-maintainer
@@ -17,6 +17,7 @@ Canonical backlog for known engineering and documentation gaps. IDs TD-NNN are l
 | TD-005 | P3 open | Project state can lag merge; proposed metadata remains after acceptance | Define reconciliation process using actual GitHub merge evidence, avoid self-referential SHA; test handoff and document lifecycle. |
 | TD-006 | P3 open | Original KnowtrAI workflow not available for comparison; portability unverified | Obtain original authorized document, compare differences and run a cross-repository dry run; no employer IP. |
 | TD-007 | P2 in-progress | T005 baseline weights and thresholds not elicited or empirically calibrated; synthetic robustness only | Owner/stakeholder swing elicitation before operational ranking; prospective outcome evaluation in phase 04 per [framework](../business/opportunity-discovery-framework.md); approved version and evidence required for closure. |
+| TD-008 | P2 open | PR14 static review: absent metadata bypass, malformed extra Task ID line, limited event integration tests and unasserted swing extrema; bounded TD-004 closure unchanged | Separately approve maintenance; reproduce negative cases, strengthen checks and regression tests, verify current CI without weakening gates. See [validation design](governance-validation.md). |
 No remediation is implemented by recording debt. TD-001 needs owner/admin capability; other items need separately approved scope. No paid services.
 
 PR #11 merged at 646fec311b8a2106a7f4a1d1429a8d1ef190ec8d; TD-002/004 closure evidence: [CI run 48227088192](https://github.com/raulbarreiroz/business-opportunity-intelligence-platform/actions/runs/48227088192), job 148041387462, tested head e97222b1f2e154167f749856fb406cbdff862658, 18 tests passed, no Node20 warning. Structural coverage remains bounded by manifest and flat metadata/link checks. TD-007 owner elicitation approved for experimental use; see [profile](../business/swing-weighting.md). Empirical calibration, independence and stakeholder review remain pending. See [validation design](governance-validation.md).
