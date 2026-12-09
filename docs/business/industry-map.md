@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-010
 title: Ecuador Industry Map
-version: 1.1.0
+version: 1.2.0
 status: proposed
 type: research
 owner: repository-maintainer
@@ -63,3 +63,6 @@ Decision: definitive broad-sector distribution addressed; macro contribution par
 
 ## Statistical interpretation
 CIIU classifies economic activity, not buyer jobs or market demand. Section aggregates combine heterogeneous activities; retain classification version and concordance before longitudinal comparisons. Enterprise and establishment are different units; registered jobs are not necessarily distinct persons. Share=100*group count/compatible total; growth=100*(current-prior)/prior for positive prior and comparable universe. Synthetic 20 of 100 enterprises=20%; 20 to 25=25% growth, not five percentage points unless comparing shares. Nominal sales include price changes; constant-price sales use a base-year price convention, not directly interchangeable with nominal totals. GDP/GVA measure value added, not gross sales. Revision vintage and survey/register coverage must accompany every metric. No microdata computation or fresh source verification here.
+
+## Reproducible arithmetic checks
+The displayed definitive enterprise shares sum to 100.1%, consistent with rounding but not proof of source accuracy. Using the reported totals only, the enterprise count change is 100*(1241279-1196545)/1196545, approximately 3.74%; this compares different release vintages and is not a verified like-for-like growth estimate. GVA/GDP is 100*115113.4/123802.4, approximately 92.98%. The remaining GDP elements are 8689.0 million by subtraction. These are arithmetic checks of inherited figures, not independent source verification. Preserve original values and round only presentation.

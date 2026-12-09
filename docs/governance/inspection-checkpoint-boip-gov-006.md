@@ -27,9 +27,9 @@ Frozen revision: 33508b41f2304c27107fd9272516595a0d7fcd57. Reviewer: ChatGPT. Sc
 | docs/business/customer-discovery-framework.md | pending | Not yet recorded |
 | docs/business/customer-discovery-privacy.md | reviewed | Proposed controls and storage tests; expand threat model, no legal verification. |
 | docs/business/customer-experiment-matrix.md | reviewed | All H01–H20 match hypothesis IDs; expand operational metric definitions without changing thresholds. |
-| docs/business/data-sources-catalog.md | pending | Not yet recorded |
-| docs/business/discovery-report.md | pending | Not yet recorded |
-| docs/business/industry-map.md | pending | Not yet recorded |
+| docs/business/data-sources-catalog.md | reviewed | All seven source rows and candidate SCVS joins reviewed; add profiling metric definitions. |
+| docs/business/discovery-report.md | reviewed | Eight deliverables and dependency ordering reviewed; phase01 authorization separate. |
+| docs/business/industry-map.md | reviewed | All 21 CIIU sections and evidence records reviewed; arithmetic interpretation expanded; sources pending PR15. |
 | docs/business/opportunity-discovery-framework.md | pending | Not yet recorded |
 | docs/business/product-vision.md | reviewed | Nine proposed modules and two paths; expand candidate stack rationale and commercial tradeoffs. |
 | docs/business/research-methodologies.md | pending | Not yet recorded |
@@ -83,7 +83,7 @@ Frozen revision: 33508b41f2304c27107fd9272516595a0d7fcd57. Reviewer: ChatGPT. Sc
 | templates/task.yaml | reviewed | Structured scope, approval, checks and knowledge fields. |
 | templates/validation-report.md | reviewed | Exact tested revision, actual checks and separate semantic review. |
 
-Coverage: 72/80 frozen paths. Semantic coverage incomplete. Next: remaining templates starting customer-interview.md, then other domains. Batch 3: five complete reads; all ten frozen skills now reviewed. Batch 2: five full skill reads at frozen revision; no new gaps requiring skill changes identified; semantic matrix still pending. New/changed artifacts require final diff review.
+Coverage: 75/80 frozen paths. Semantic coverage incomplete. Next: remaining templates starting customer-interview.md, then other domains. Batch 3: five complete reads; all ten frozen skills now reviewed. Batch 2: five full skill reads at frozen revision; no new gaps requiring skill changes identified; semantic matrix still pending. New/changed artifacts require final diff review.
 
 Batch 4: five full template reads; next evidence-record.md. No additional template gaps identified in this batch.
 
@@ -106,3 +106,5 @@ Batch 12: five complete executable/test reads; static correspondence confirmed. 
 Batch 13: three complete business reads and explanatory additions. Next hypotheses, experiments and discovery synthesis.
 
 Batch 14: two full matrix reads, all 20 IDs cross-checked, metric definitions expanded. Next discovery report and remaining business foundations.
+
+Batch 15: three complete business reads, dependency rationale and arithmetic/profiling definitions. Next remaining five business documents.

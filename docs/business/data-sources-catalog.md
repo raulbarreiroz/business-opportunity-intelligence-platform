@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-011
 title: Data Sources Catalog
-version: 1.1.0
+version: 1.2.0
 status: proposed
 type: research
 owner: repository-maintainer
@@ -27,3 +27,6 @@ Each row is a documentary observation from linked publisher material accessed 20
 
 ## Data engineering foundations
 Grain defines what one row represents; a candidate company-year key is not proven unique until profiling. A primary key identifies rows, a foreign key references a valid parent; joins on nonunique keys may multiply rows. Synthetic two financial rows joined to three matching classification rows yield six rows, not two. Validate cardinality, nulls, duplicates and unmatched keys before aggregation. CSV is a delimited text format; encoding, delimiter, quoting, decimal separator and header must be inspected rather than assumed. API access and HTML scraping are alternatives only after rights and reliability review; official bulk files reduce page-layout dependence. A checksum detects byte changes, not authenticity or correctness; record source locator, extraction time, vintage, hash and transformations. Raw/processed separation enables replay, not permission to publish raw data. No actual schema, downloads or architecture selected. Phase 01 will verify permitted access and sample before choosing implementation.
+
+## Proposed profiling measurements
+For a permitted sample of N rows, missing rate for a field is missing rows/N and duplicate-key excess is (N-distinct complete keys)/N only when all keys are complete; otherwise report missing-key rows separately and use the complete-key subset denominator. Join coverage is matched eligible left rows/eligible left rows; also report output/input row ratio and unmatched counts to detect fan-out. Empty denominators are undefined. Synthetic 100 rows with 5 missing keys and 90 distinct complete keys among 95 complete rows gives 5% missing and 5/95 duplicate excess, approximately 5.26%. A SHA-256 digest is a candidate byte-integrity identifier, not proof of provenance or authorization. Record parser settings, sample selection and limitations; no thresholds, actual sample or storage implementation selected here.
