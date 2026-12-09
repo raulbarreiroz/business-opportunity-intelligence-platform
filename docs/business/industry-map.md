@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-010
 title: Ecuador Industry Map
-version: 1.2.11
+version: 1.2.12
 status: proposed
 type: research
 owner: repository-maintainer
@@ -58,7 +58,7 @@ Consulted 2026-12-08. Queries: REEM definitive figure 4 and sales; BCE GDP indus
 ## Rights review and release gate
 - IM-E08: INEC [2024 definitive catalog](https://anda.inec.gob.ec/anda5/index.php/catalog/1312) and [2025 catalog access policy](https://anda.inec.gob.ec/anda5/index.php/catalog/1314): public dissemination of processed statistics, confidentiality of individual records under Statistics Law art.21; public access does not establish blanket commercial redistribution. Use attributed published aggregates for research; do not download restricted microdata, reidentify or link individuals; commercial redistribution pending dataset-specific permission.
 - IM-E09: BCE [2026 macro programming document](https://contenido.bce.fin.ec/documentos/Administracion/IPM_Ecuador.pdf#page=2) permits reproduction of that document with explicit attribution; not a blanket license for other BCE datasets or automated extraction. IEM-specific commercial rights remain unknown.
-- IM-E10: World Bank agriculture and services indicator pages display CC BY 4.0 ([agriculture](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=EC), [services](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=EC)); commercial reuse under that license subject to attribution, change indication and applicable third-party exceptions. Verify exact series terms before redistribution.
+- IM-E10: Historical unverified license observations: World Bank agriculture and services indicator pages reportedly display CC BY 4.0 ([agriculture](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=EC), [services](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=EC)); commercial reuse under that license subject to attribution, change indication and applicable third-party exceptions. Verify exact series terms before redistribution.
 Decision: definitive broad-sector distribution addressed; macro contribution partially addressed with official GDP/GVA and quarterly contributions plus WDI sector shares; detailed annual BCE table and independent primary corroboration not established. Rights reviewed, not universally cleared. Block commercial redistribution or ingestion requiring unresolved permissions; T004 must record dataset-specific access and rights. No claim that all limitations are eliminated.
 
 ## Statistical interpretation
@@ -84,4 +84,7 @@ REF-040–042 in [reference verification](../governance/reference-verification.m
 ## PR15 sector growth and dataset terms
 REF-040 update confirms all five annual positive sector growth rates in IM-E06, historical preliminary 2024 vintage, chain-linked volumes reference 2018. REF-043 confirms World Bank default dataset CC BY 4.0 commercial reuse subject to additional conditions and exceptions. REF-044 supports statistical confidentiality via INEC official manual quoting Article 21, not a dataset commercial license. See [reference verification](../governance/reference-verification.md). Remaining WDI agriculture/industry/growth observations, UN numerical observations and resource-specific INEC terms pending.
 
-**Controlling evidence qualification (checkpoint 34):** All external numeric and classification assertions above remain provisional and blocked for quantitative or operational reliance until revalidated with actual source output. Historical verification labels are superseded; see [reference verification](../governance/reference-verification.md). Local workbook observations are separately documented. WDI services metadata and general World Bank dataset terms were directly retrieved; numeric observations were not.
+**Controlling evidence qualification (checkpoint 34):** All external numeric and classification assertions above remain provisional and blocked for quantitative or operational reliance until revalidated with actual source output. Historical verification labels are superseded; see [reference verification](../governance/reference-verification.md). Local workbook observations are separately documented. Historical WDI metadata and numerical claims remain unverified here; general terms revalidated only as scoped in checkpoint 41.
+
+
+B01 (2026-12-09): [checkpoint 41](../governance/reference-verification.md) revalidates REF-042/043 general terms only. Default dataset CC BY 4.0 is conditional on additional terms and provider exceptions; derived presentations are covered. IM-E10 series-specific permissions remain unverified; no operational or commercial redistribution clearance. No WDI numerical claim revalidated.
