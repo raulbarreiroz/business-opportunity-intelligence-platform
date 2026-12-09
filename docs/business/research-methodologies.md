@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-007
 title: Research Methodologies
-version: 1.1.3
+version: 1.1.4
 status: proposed
 type: reference
 owner: repository-maintainer
@@ -29,7 +29,7 @@ Porter, Competitive Strategy (1980) and Competitive Advantage (1985); Christense
 For a distributor reconciliation hypothesis, PESTEL scans regulatory/economic context; Five Forces examines buyer bargaining, suppliers, rivalry, substitutes and entrants within a defined market; value chain maps order-to-cash handoffs and rework; JTBD asks what progress the buyer sought on the last reconciliation. A Business Model Canvas links customer segments, value proposition, channels, relationships, revenue, key resources, activities, partners and costs. None establishes demand. Lean Startup and Customer Development test a falsifiable problem before solution and price; CRISP-DM iterates business understanding, data understanding, preparation, modeling, evaluation and deployment, with descriptive analysis instead of predictive modeling where appropriate. Use manual service as a comparator rather than assume software or AI.
 Market sizing: define annual buyers N and annual spend p (USD/buyer/year). TAM=N_total*p, SAM=N_serviceable*p under same assumptions, SOM=N_obtainable*p constrained by acquisition and delivery capacity. Synthetic 1000 total, 200 serviceable, 20 obtainable at USD120/year gives USD120000, 24000, 2400/year. Not a forecast; price, conversion and reach need evidence, avoid double counting buyers and mixing periods. Unit contribution and break-even are explained in [customer discovery](customer-discovery-framework.md). Top-down sector revenue is not addressable software spend. Methods have different purposes: qualitative context, process diagnosis, hypothesis testing and quantitative estimation; choose by question, not popularity. Original references above remain starting points for PR15, not newly verified.
 
-Source correspondence for PESTEL, Five Forces, value chain, JTBD and Lean Startup: REF-020–024 in [reference verification](../governance/reference-verification.md). Institutional/practitioner explanations consulted 2026-12-09; original books and value-chain primary/support taxonomy remain unverified. No market validation inferred.
+Source correspondence for PESTEL, Five Forces, value chain, JTBD and Lean Startup: REF-020–024 in [reference verification](../governance/reference-verification.md). Institutional/practitioner explanations consulted 2026-12-09; original books remain unverified; the primary/support taxonomy is supported by Porter's 2013 presentation, slide 5 (rechecked in checkpoint 22). No market validation inferred.
 
 REF-025–029 verify Customer Development, Canvas, CRISP-DM, market sizing and basic break-even concepts; REF-022 update verifies primary/support taxonomy from Porter's 2013 slide. See [reference verification](../governance/reference-verification.md). Original books remain bibliographic starting points. No universal interview thresholds, market forecast or empirical validation inferred.
 
