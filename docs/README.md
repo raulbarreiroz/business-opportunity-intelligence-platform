@@ -19,3 +19,7 @@ Context: [project](context/project-context.md), [technical](context/technical-co
 
 - [Data Sources Catalog](business/data-sources-catalog.md)
 - [Data source record template](../templates/data-source-record.md)
+
+- [Opportunity Discovery Framework](business/opportunity-discovery-framework.md)
+- [Opportunity assessment template](../templates/opportunity-assessment.md)
+- [Opportunity discovery skill](../.agents/skills/opportunity-discovery/SKILL.md)
