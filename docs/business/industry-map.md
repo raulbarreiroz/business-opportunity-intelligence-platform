@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-010
 title: Ecuador Industry Map
-version: 1.2.15
+version: 1.2.16
 status: proposed
 type: research
 owner: repository-maintainer
@@ -97,3 +97,6 @@ B03 privacy boundary: [checkpoint 43](../governance/reference-verification.md) d
 
 
 B04: [checkpoint 44](../governance/reference-verification.md) confirms national 4.1 publication dated July 2023 and REESS documentation use, not REEM adoption or workbook authenticity. International ISIC Rev5 is not Ecuador 4.1. Keep all local mapping candidates unvalidated, including equal code/label/level and eight reported recodings; C322 hierarchy anomaly remains unresolved. Require publisher/version identity, official definitions including inclusions/exclusions, direction/cardinality, evidence locator, reviewer and status for each mapping; splits/merges require allocation evidence before quantitative joins. Quarantine unknown mappings; no automatic hierarchy repair or cross-version joins. See [structural audit](ciiu-structural-audit.md).
+
+
+B04.2: [checkpoint 45](../governance/reference-verification.md) supports official 4.0/4.1 publication labels and REEM 2023 establishment section 4.1; REEM 2024 enterprise historical series explicitly labels both 4.0 and 4.1. Catalog v2.1 is not classifier v2. No transition date, local workbook authenticity or semantic mapping established. Preserve version and vintage; no cross-version joins.
