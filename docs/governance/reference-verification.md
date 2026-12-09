@@ -1,14 +1,14 @@
 ---
 id: BOIP-DOC-023
 title: External Reference Verification and State Reconciliation
-version: 0.1.0
+version: 0.1.1
 status: proposed
 type: review
 owner: repository-maintainer
 ---
 # External reference verification and state reconciliation
 
-**Current reliance gate: checkpoint 40.** Inventory contains 46 IDs; historical support labels are not independent verification. Operational reliance remains blocked pending claim-specific evidence.
+**Current reliance gate: checkpoint 40, with scoped REF-042/043 supersession in checkpoint 41.** Inventory contains 46 IDs; historical support labels are not independent verification. Operational reliance remains blocked pending claim-specific evidence.
 
 **Historical evidence correction (checkpoint 34; see checkpoint 40 for current reliance gate):** Earlier consultation assertions in checkpoints 2–33 are not sufficient evidence of actual retrieval. Unless explicitly revalidated from observed source output in checkpoint 34 or later, external claims remain UNVERIFIED for reliance, regardless of historical labels. This includes checkpoint 33 itself. Historical entries are preserved for audit, not endorsement. Local workbook reproduction and actual Git/CI evidence are separate. Critical operational prerequisites remain blocked; this correction does not waive PR acceptance or owner authorization.
 Task BOIP-GOV-007; owner-approved start of PR15. Frozen master dfdd0acaef468bb5aa8215bdf0220f1b808c235a, 83 tracked paths. Reviewer ChatGPT. Apply BOIP-DOC-020 and BOIP-DOC-022. No paid services, data acquisition, outreach, legal certification or phase01 execution.
@@ -394,3 +394,10 @@ All other external claims remain unverified unless subsequently supported by act
 | REF-046 | Ecuador privacy regulation | Checkpoint 38; decree 904 arts. 1–2 | Unverified for reliance | P0 |
 
 Canonical reliance correction: all historical supported/checked labels in this register and linked canonical documents are provisional unless independently backed by observed evidence and claim-specific acceptance. Do not infer legal clearance from general terms, public accessibility or statistical confidentiality. REF-039 is file-specific reported reproduction, not official concordance. Preserve original history. TD-003 and TD-005 remain open. Next bounded batch: P0 REF-042–046, then P1 classification and statistical claims; reconcile canonical text and final diff before acceptance. No global claim denominator established. Current CI must be checked against resulting HEAD, not inherited.
+
+
+## Checkpoint 41 — B01 primary terms verification
+2026-12-09; parent 118af5e6213ff1ea2b3a2553f8985ac5745dde7f; CI run 48397610589 success. Actual direct official HTML retrieved in this execution.
+- REF-042 supported for general policy: https://www.worldbank.org/ext/en/legal/terms-conditions , notice July 25 2025, lines 159–170 (specific terms incorporated; other materials restricted to noncommercial use, derivative/commercial use requires written consent), 261–275 (API conditions and reasonable request volume). Session locator turn902005view0.
+- REF-043 supported for general dataset policy: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets , Description 118–120 (precedence and derived presentations), Licenses 156–165 (default CC BY 4.0, additional dispute resolution, attribution and downstream acknowledgment, API access), Exceptions 204–207 (third-party metadata restrictions), Other 274–276 (amendments). Session locator turn902005view1; edition date not established. Session locators are not permanent URLs.
+These scoped dispositions supersede checkpoint 40 for REF-042/043 only. P0 resource-specific clearance remains blocked. Record exact resource, provider, version, terms, exceptions, attribution and intended use before approval. No data acquisition, API execution, legal certification or phase authorization. TD-003/005 open. Next B02 REF-044; canonical DS-007 and IM-E10 reconciliation required; current CI pending.
