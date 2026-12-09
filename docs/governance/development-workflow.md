@@ -19,3 +19,6 @@ Informational Markdown-only changes need only applicable documentation/governanc
 ## Failure and cost policy
 If CI is unavailable or required evidence cannot be obtained, remain draft and report. No paid runners, external paid APIs, persistent services or new dependencies without approval. Prefer minimal permissions and bounded runtime. Do not expose secrets in logs or run untrusted PR code with privileged tokens. Branch protection is recommended but must be verified separately.
 Use [naming conventions](naming-conventions.md) for every new branch, commit and PR; metadata edits retrigger CI. Recheck metadata as well as HEAD before merge.
+
+## Knowledge review
+At steps 1–3 plan and maintain the explanation inventory; at steps 5–7 review semantic coverage against current diff and evidence, including representative recalculation where feasible. Record gaps and justified non-applicability in the PR. Apply the [knowledge standard](engineering-explanation-standard.md) and quality gates; new revisions require renewed applicable review. No relaxation of CI or owner authorization.

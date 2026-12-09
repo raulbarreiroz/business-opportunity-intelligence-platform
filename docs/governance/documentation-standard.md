@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-001
 title: Documentation Standard
-version: 1.0.0
+version: 1.1.0
 status: proposed
 type: governance
 owner: repository-maintainer
@@ -20,3 +20,6 @@ Explain purpose, rationale, operation, location, limitations and validation prop
 - [arc42](https://arc42.org/overview)
 - [C4](https://c4model.com/)
 These are reference starting points, not a claim of full compliance or independently verified current content.
+
+## Knowledge coverage
+Apply the [Technical and Methodological Knowledge Standard](engineering-explanation-standard.md) to significant items. Plan applicability, canonical explanations and evidence at specification; review semantic coverage before readiness. Record non-applicability with rationale and historical gaps separately. No duplicate normative standard.

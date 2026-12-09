@@ -10,3 +10,6 @@ Governance CI checks required files, local Markdown links in governance document
 Update affected canonical records and handbook as applicable in the same PR. Review rationale, evidence, source attribution, factual status, links, confidentiality and traceability. Explain non-applicability. CI checks structure, not semantic accuracy.
 
 Naming CI validates PR title, branch, task ID and commit subjects; unit tests exercise positive and negative cases. Other naming rules remain review checks.
+
+## Technical and methodological knowledge gate
+Ready requires a scoped inventory of significant items, applicable explanation dimensions, canonical destinations and acceptance evidence. Before Ready for Review and Done, verify applicable dimensions against [knowledge standard](engineering-explanation-standard.md), review worked examples and source/claim correspondence, record reviewer, revision, findings and justified non-applicability. Missing required explanations or unsupported critical claims block readiness. Historical out-of-scope gaps are tracked separately. CI structural success is necessary but not semantic approval.

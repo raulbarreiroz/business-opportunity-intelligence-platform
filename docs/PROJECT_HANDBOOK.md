@@ -59,3 +59,6 @@ The [framework](business/customer-discovery-framework.md) and [experiment matrix
 
 ## Discovery synthesis and strategic profiles
 See [T008 report](business/discovery-report.md), [founder profile](business/swing-weighting.md) and [future strategy profile requirements](business/strategy-profiles.md). No commercial validation or phase 01 authorization implied.
+
+## Technical and methodological knowledge
+The [expanded standard](governance/engineering-explanation-standard.md) requires proportionate conceptual, mathematical, computational, engineering, business, implementation, validation and learning explanations. Plan and review them with each task; CI does not prove semantic completeness. Historical audit is separate from adoption of the standard.

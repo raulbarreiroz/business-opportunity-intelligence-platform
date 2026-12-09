@@ -13,3 +13,8 @@ validation:
 approval:
   status: pending
 deliverables: []
+knowledge:
+  significant_items: []
+  explanation_destinations: []
+  applicability_and_rationale: []
+  acceptance_evidence: []
