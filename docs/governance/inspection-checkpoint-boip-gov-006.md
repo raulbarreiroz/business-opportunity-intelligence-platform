@@ -277,3 +277,12 @@ Reviewer ChatGPT; source revision 59ad36f3cea91a7203a8508f24736bd38f3611dc. Five
 | K33 Technical context and state authority | [technical context](../context/technical-context.md), [project state](../context/project-state.md) | A/N/N/A/A/A/A/A | Candidate stack distinct from implemented CI; historical state explicitly stale (T008 proposed), TD-005/PR15. No quantitative model or executable state engine. Do not use stale state as current evidence. |
 
 Remaining: template/skill correspondence and final inventory/diff reconciliation. No global acceptance claim.
+
+## Significant-item acceptance ledger — increment 7
+Reviewer ChatGPT; source revision 815a4027405226e30e7aaaff0dab77428b94da9c.
+| Item | Canonical evidence | C/M/P/E/B/I/V/L | Findings and rationale |
+|---|---|---|---|
+| K34 Operational documentation contracts | [explanation](../../templates/explanation.md), [assessment](../../templates/opportunity-assessment.md), [experiment](../../templates/customer-experiment.md), [checkpoint](../../templates/inspection-checkpoint.md) | A/N/A/A/A/A/A/A | Fields preserve dimensions, evidence versions, metrics, gates and recovery; formulas delegated to canonical K20–27, no new mathematical model. Matching documentation, opportunity, customer and context skills inspected. |
+| K35 Debt and residual risk governance | [debt](technical-debt.md) | A/N/N/A/A/A/A/A | Priorities categorical, closure evidence required, TD-001/003/005/006/007/008 unresolved. No quantitative risk score or automated debt engine. |
+
+Inventory reconciliation: frozen 80 blobs, 80 recorded reviewed rows; missing paths: ; current 83 blobs. Added since freeze: docs/governance/inspection-checkpoint-boip-gov-006.md, docs/governance/repository-inspection-protocol.md, templates/inspection-checkpoint.md. PR diff 35 paths. CI check 148445352034 success for source revision. The 35-item ledger supersedes preliminary category labels as significant-item review; final acceptance still requires checking remaining changed artifacts and ledger consistency. No claim that all individual templates were re-read in this increment.

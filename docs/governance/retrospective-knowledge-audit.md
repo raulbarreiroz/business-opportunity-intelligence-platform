@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-021
 title: Retrospective Knowledge Audit
-version: 1.2.0
+version: 1.3.0
 status: proposed
 type: review
 owner: repository-maintainer
@@ -26,3 +26,6 @@ Conceptual, mathematical, computational, engineering, business, implementation, 
 
 ## Validation evidence and outstanding acceptance
 See [checkpoint](inspection-checkpoint-boip-gov-006.md) for exact CI revision, 19 passing tests and representative recalculations. The frozen inventory is 80/80; there are no pending original reads. The outstanding work is significant-item acceptance with canonical evidence and justified exceptions, not additional frozen inventory reading. New validator limitations are tracked as TD-008; no remediation or waiver. External verification, empirical calibration and operational implementation remain separate approved future work. Do not mark ready until the semantic gate and current-revision CI pass.
+
+## Significant-item review progress
+The checkpoint now records K01–K35 (280 dimension dispositions), with canonical evidence and scope qualifications. The preliminary category matrix is not acceptance evidence. Frozen inventory reconciliation and current-tree count are recorded there. Final review of changed artifacts and ledger consistency remains required; no external verification or future implementation is implied.
