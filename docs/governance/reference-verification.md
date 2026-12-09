@@ -215,3 +215,14 @@ No new unique references; count remains 44. Prior head c9a6afe5153b1f093b6c43000
 | REF-015 | Mermaid About, introduction, displayed version 12.4.1 | Supported: JavaScript rendering of text definitions; displayed version not installed version. No rendering test performed. |
 
 Four claim-specific reconciliations and one partial; 44 unique records unchanged. No global audit percentage, new dependencies or phase authorization.
+
+## Checkpoint 20 — REF-016–019 evidence reconciliation
+2026-12-09; reviewer ChatGPT; prior head 791aac2cb99b5a22e87c93b97cf9b0fc51fff3f3 CI success. Direct opens attempted for all four exact URLs. Indexed official text used where direct retrieval failed.
+| ID | Evidence and locator | Disposition |
+|---|---|---|
+| REF-016 | NIST SP 800-218 final, February 2022, indexed abstract at registered URL; [SSDF publications](https://csrc.nist.gov/Projects/ssdf/publications) | Supported for integrating security practices throughout SDLC. Direct open failed; indexed official abstract inspected. Publications list v1.2 as draft, v1.1 final. No compliance audit. |
+| REF-017 | Anthropic, September 29 2025, direct page, Context retrieval and agentic search and Structured note-taking | Supported for selective retrieval, progressive disclosure and persistent notes. Local Git revision and approval rules are BOIP choices. |
+| REF-018 | NIST NCCoE introduction, indexed paragraphs on agentic AI | Supported for human review, authorization, traceability and auditability; direct page had no readable lines. No certification or prescribed BOIP merge procedure. |
+| REF-019 | Palantir careers, direct page returned only sitemap/iframe; search did not return relevant role evidence | Unverified in this increment; prior partial claim not independently reconciled. P2 for external role characterization, owner repository maintainer; resolve before portfolio role comparison or phase06 pilot design with official role description. BOIP pilot objectives remain local proposals, not claims of Palantir practice. |
+
+44 unique records unchanged. Three claim-specific reconciliations and one unresolved. No new dependencies, no phase authorization. Prior unresolved BPMN semantics remain open. No global audit coverage claim.
