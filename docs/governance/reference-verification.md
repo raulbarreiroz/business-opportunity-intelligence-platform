@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-023
 title: External Reference Verification and State Reconciliation
-version: 0.1.8
+version: 0.1.9
 status: proposed
 type: review
 owner: repository-maintainer
@@ -459,3 +459,7 @@ Parent 951184079421f90087a219d271853fa9adb10e51; CI 48402669904 success. 2026-12
 Proposed mandatory integration controls (not implemented): immutable source manifest with publisher, resource URL, release/vintage, hash and rights; unique non-null (release_id, code), explicit level and parent relation from authenticated release; validate parent existence in same release, allowed adjacent level, acyclicity and root reachability; distinguish intentionally partial extracts from full classifiers and require explicit coverage manifest; reject or quarantine orphan nodes and descendants before aggregation, never silently synthesize parents; reconcile counts by level, record exceptions and evidence, require reviewer/owner approval for derived corrections with lineage and unchanged raw bytes; test duplicate, missing parent, wrong level, cross-release parent, cycle, valid root and partial extract cases; no cross-version joins without validated mapping and allocation evidence.
 
 REF-034 scoped hierarchy support; REF-039 historical anomaly corroborated against official hierarchy, not byte authentication. B04.4 documentary diagnosis complete; root cause and remediation pending. B04.5 next. TD-003/005 open. No acquisition, merge or deployment. CI pending.
+
+
+## Checkpoint 49 — B04.5 consolidation
+Parent 08194ea767bb16be552a83bc22d31d8325890fd0; Governance CI 48403054688 completed success. Read BOIP-DOC-024, task-execution skill and documentation standard. Canonical [semantic acceptance protocol](../business/ciiu-structural-audit.md) defines evidence, decision states, cardinality, allocation, conflicts, hierarchy and test specifications. No new external retrieval or workbook reproduction; prior source assertions remain historical and not independently authenticated in this increment. B04 methodology documented, not semantic acceptance: eight recodings quarantined, local v2 provenance, national crosswalk, rights, C322 cause/remediation and publication discrepancies open. TD-003/005 open. B05 documentary review eligible after CI; no acquisition, deployment or merge. CI pending.
