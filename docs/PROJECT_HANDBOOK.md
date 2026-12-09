@@ -35,3 +35,6 @@ Reference starting points: [Diátaxis](https://diataxis.fr/), [arc42](https://ar
 
 ## Repository naming
 [Conventions](governance/naming-conventions.md) extend Conventional Commits to PRs and task-linked branches. This makes changes searchable and machine-checkable; CI validates syntax and matching IDs, not business meaning. Existing history is preserved.
+
+## Product vision and commercialization
+The [Project Charter](governance/project-charter.md) and [Product Vision](business/product-vision.md) define BOIP as an internal opportunity engine with an explicit independent commercial product option. Separate solutions may also emerge. Commercial readiness requires customer evidence, lawful reuse, viable economics and security; proposed modules and stack are not implemented. See [phase 00B plan](roadmap/phase-00b-business-discovery.md).

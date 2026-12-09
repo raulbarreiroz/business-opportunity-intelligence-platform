@@ -1,2 +1,3 @@
 # Project context
 BOIP discovers, validates and develops business opportunities through data, business research, software and AI. Initial market Ecuador; explore public company data and real customer problems. Goal: develop forward deployed engineering skills and explore additional income, with no additional initial budget. Income and pilot targets are aspirations, not verified results. No premature product implementation. Public repository; no confidential data.
+BOIP is initially an internal intelligence platform and may become an independent commercial product, in addition to discovering separate commercial solutions. See [charter](../governance/project-charter.md) and [product vision](../business/product-vision.md). Both paths require validation.
