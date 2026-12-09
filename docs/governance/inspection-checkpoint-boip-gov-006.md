@@ -65,11 +65,11 @@ Frozen revision: 33508b41f2304c27107fd9272516595a0d7fcd57. Reviewer: ChatGPT. Sc
 | templates/business-hypothesis.md | reviewed | Evidence, falsifier, rights and version fields. |
 | templates/competitive-analysis.md | reviewed | Comparable alternatives, price dates and missing evidence. |
 | templates/customer-experiment.md | reviewed | Cohort, metric units, baseline, guards and missingness. |
-| templates/customer-interview.md | pending | Not yet recorded |
-| templates/customer-privacy-notice.md | pending | Not yet recorded |
-| templates/data-source-record.md | pending | Not yet recorded |
-| templates/decision-record.md | pending | Not yet recorded |
-| templates/document.md | pending | Not yet recorded |
+| templates/customer-interview.md | reviewed | Private coded record, consent, evidence and deletion; no public completed forms. |
+| templates/customer-privacy-notice.md | reviewed | Draft Spanish notice requires legal review; separate optional consent. |
+| templates/data-source-record.md | reviewed | Grain, vintage, rights, checksum and actual access evidence. |
+| templates/decision-record.md | reviewed | Context, alternatives, consequences and review triggers; adequate lightweight ADR. |
+| templates/document.md | reviewed | Metadata and knowledge applicability; canonical explanation links. |
 | templates/evidence-record.md | pending | Not yet recorded |
 | templates/explanation.md | pending | Not yet recorded |
 | templates/handoff.md | pending | Not yet recorded |
@@ -83,4 +83,6 @@ Frozen revision: 33508b41f2304c27107fd9272516595a0d7fcd57. Reviewer: ChatGPT. Sc
 | templates/task.yaml | pending | Not yet recorded |
 | templates/validation-report.md | pending | Not yet recorded |
 
-Coverage: 17/80 frozen paths. Semantic coverage incomplete. Next: remaining templates starting customer-interview.md, then other domains. Batch 3: five complete reads; all ten frozen skills now reviewed. Batch 2: five full skill reads at frozen revision; no new gaps requiring skill changes identified; semantic matrix still pending. New/changed artifacts require final diff review.
+Coverage: 22/80 frozen paths. Semantic coverage incomplete. Next: remaining templates starting customer-interview.md, then other domains. Batch 3: five complete reads; all ten frozen skills now reviewed. Batch 2: five full skill reads at frozen revision; no new gaps requiring skill changes identified; semantic matrix still pending. New/changed artifacts require final diff review.
+
+Batch 4: five full template reads; next evidence-record.md. No additional template gaps identified in this batch.
