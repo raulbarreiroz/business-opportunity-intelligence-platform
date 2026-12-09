@@ -3,3 +3,7 @@ Start with the [Project Handbook](PROJECT_HANDBOOK.md). For binding rules read [
 Context: [project](context/project-context.md), [technical](context/technical-context.md), [constraints](context/constraints.md), [state](context/project-state.md). Decisions: [ADR-0001](architecture/decisions/ADR-0001-ci-first.md). Planning: [roadmap](roadmap/roadmap.md). Templates: [document](../templates/document.md), [explanation](../templates/explanation.md), [RFC](../templates/rfc.md), [task](../templates/task.yaml), [validation](../templates/validation-report.md).
 
 - [Naming conventions](governance/naming-conventions.md)
+
+- [Project Charter](governance/project-charter.md)
+- [Product Vision and Commercialization](business/product-vision.md)
+- [Phase 00B plan](roadmap/phase-00b-business-discovery.md)

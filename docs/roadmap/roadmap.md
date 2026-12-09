@@ -11,3 +11,4 @@
 | 06 Forward Deployment | Real-user pilot and acceptance |
 | 07 Impact & Productization | Measured impact and case study |
 Phase gates depend on evidence; no guaranteed revenue or dates.
+[Phase 00B detailed plan](phase-00b-business-discovery.md). [Product vision](../business/product-vision.md) establishes two potential commercial paths: BOIP itself and separate validated solutions. Phase 04 tests both where relevant; phase 07 evaluates commercialization only with evidence.
