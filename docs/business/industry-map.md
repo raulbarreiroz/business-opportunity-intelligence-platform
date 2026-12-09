@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-010
 title: Ecuador Industry Map
-version: 1.2.17
+version: 1.2.18
 status: proposed
 type: research
 owner: repository-maintainer
@@ -103,3 +103,6 @@ B04.2: [checkpoint 45](../governance/reference-verification.md) supports officia
 
 
 B04.4: [checkpoint 48](../governance/reference-verification.md) confirms C322 and C3220 in both official classifier excerpts; historical missing group is inconsistent with a complete hierarchy. Source release discrepancies at descendant level reinforce semantic quarantine. Apply the [structural audit integration controls](ciiu-structural-audit.md) before any ingestion or aggregation; no automatic repair or cross-version joins.
+
+
+B04.5: use the [semantic acceptance protocol](ciiu-structural-audit.md) as canonical gate for every cross-release mapping. Conceptual acceptance is distinct from operational approval; quantitative splits require measure-specific allocation and reconciliation. All unreviewed mappings and eight historical recodings remain blocked. See [checkpoint 49](../governance/reference-verification.md). No phase authorization.
