@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-011
 title: Data Sources Catalog
-version: 1.2.1
+version: 1.2.2
 status: proposed
 type: research
 owner: repository-maintainer
@@ -34,3 +34,7 @@ For a permitted sample of N rows, missing rate for a field is missing rows/N and
 
 ### DS-007 reuse gate — B01
 General World Bank policy directly reviewed 2026-12-09; see [checkpoint 41](../governance/reference-verification.md). Dataset terms prevail over conflicting general terms, including derived presentations; other materials have separate commercial restrictions. Default CC BY 4.0 is conditional on additional terms and third-party exceptions. Exact series licenses remain unverified. Record resource terms, provider exceptions, attribution/downstream acknowledgment and intended use before approval. No blanket clearance or API execution.
+
+
+### DS-002 statistical confidentiality gate — B02
+[Checkpoint 42, REF-044](../governance/reference-verification.md) directly supports Article 21 reservation and purpose limitation for individual statistical/census information, and impersonal aggregate disclosure. Public availability is not a commercial license. Block restricted individual data and reidentification; require resource-specific access, purpose, disclosure risk and reuse assessment even for anonymized microdata or aggregates before operational approval. SCVS records require separate assessment. No acquisition authorized.
