@@ -35,3 +35,6 @@ Context: [project](context/project-context.md), [technical](context/technical-co
 - [Competitive analysis template](../templates/competitive-analysis.md)
 - [Pricing validation template](../templates/pricing-validation.md)
 - [Customer discovery skill](../.agents/skills/customer-discovery/SKILL.md)
+
+- [Customer discovery privacy protocol](business/customer-discovery-privacy.md)
+- [Privacy notice checklist](../templates/customer-privacy-notice.md)
