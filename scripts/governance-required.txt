@@ -80,3 +80,4 @@ templates/rfc.md
 templates/specification.md
 templates/task.yaml
 templates/validation-report.md
+docs/governance/reference-verification.md

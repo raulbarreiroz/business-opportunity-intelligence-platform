@@ -48,3 +48,5 @@ Context: [project](context/project-context.md), [technical](context/technical-co
 - [Retrospective knowledge audit](governance/retrospective-knowledge-audit.md)
 
 - [Incremental repository inspection protocol](governance/repository-inspection-protocol.md)
+
+- [External reference verification](governance/reference-verification.md)
