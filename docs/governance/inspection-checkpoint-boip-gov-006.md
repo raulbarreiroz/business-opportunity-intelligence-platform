@@ -19,9 +19,9 @@ Frozen revision: 33508b41f2304c27107fd9272516595a0d7fcd57. Reviewer: ChatGPT. Sc
 | AGENTS.md | reviewed | Requires current revision and explicit merge; add protocol. |
 | CONTRIBUTING.md | reviewed | CI-first, no direct push, documentation and naming rules. |
 | README.md | reviewed | Project purpose and no functional platform; phase status reconciliation PR15. |
-| docs/PROJECT_HANDBOOK.md | pending | Not yet recorded |
-| docs/README.md | pending | Not yet recorded |
-| docs/architecture/decisions/ADR-0001-ci-first.md | pending | Not yet recorded |
+| docs/PROJECT_HANDBOOK.md | reviewed | Canonical guide distinguishes planned from implemented; CI description and state stale, reconcile PR15. |
+| docs/README.md | reviewed | Canonical index covers discovery and governance; new protocol link added. |
+| docs/architecture/decisions/ADR-0001-ci-first.md | reviewed | Alternatives, cost constraints, accepted decision and review triggers. |
 | docs/business/business-hypotheses-matrix.md | pending | Not yet recorded |
 | docs/business/business-research-framework.md | pending | Not yet recorded |
 | docs/business/customer-discovery-framework.md | pending | Not yet recorded |
@@ -35,10 +35,10 @@ Frozen revision: 33508b41f2304c27107fd9272516595a0d7fcd57. Reviewer: ChatGPT. Sc
 | docs/business/research-methodologies.md | pending | Not yet recorded |
 | docs/business/strategy-profiles.md | pending | Not yet recorded |
 | docs/business/swing-weighting.md | pending | Not yet recorded |
-| docs/context/constraints.md | pending | Not yet recorded |
-| docs/context/project-context.md | pending | Not yet recorded |
-| docs/context/project-state.md | pending | Not yet recorded |
-| docs/context/technical-context.md | pending | Not yet recorded |
+| docs/context/constraints.md | reviewed | Zero budget, lawful data and privacy constraints. |
+| docs/context/project-context.md | reviewed | Both paths require validation; no premature implementation. |
+| docs/context/project-state.md | reviewed | T008 stale proposed status; PR15 reconciliation explicitly pending. |
+| docs/context/technical-context.md | reviewed | Candidate stack distinct from implemented standard-library CI. |
 | docs/governance/development-workflow.md | pending | Not yet recorded |
 | docs/governance/documentation-standard.md | pending | Not yet recorded |
 | docs/governance/engineering-explanation-standard.md | reviewed | Eight dimensions defined; source verification separate. |
@@ -83,7 +83,7 @@ Frozen revision: 33508b41f2304c27107fd9272516595a0d7fcd57. Reviewer: ChatGPT. Sc
 | templates/task.yaml | reviewed | Structured scope, approval, checks and knowledge fields. |
 | templates/validation-report.md | reviewed | Exact tested revision, actual checks and separate semantic review. |
 
-Coverage: 40/80 frozen paths. Semantic coverage incomplete. Next: remaining templates starting customer-interview.md, then other domains. Batch 3: five complete reads; all ten frozen skills now reviewed. Batch 2: five full skill reads at frozen revision; no new gaps requiring skill changes identified; semantic matrix still pending. New/changed artifacts require final diff review.
+Coverage: 47/80 frozen paths. Semantic coverage incomplete. Next: remaining templates starting customer-interview.md, then other domains. Batch 3: five complete reads; all ten frozen skills now reviewed. Batch 2: five full skill reads at frozen revision; no new gaps requiring skill changes identified; semantic matrix still pending. New/changed artifacts require final diff review.
 
 Batch 4: five full template reads; next evidence-record.md. No additional template gaps identified in this batch.
 
@@ -92,3 +92,5 @@ Batch 5: five full template reads. Handoff template needs explicit inspection ch
 Batch 6: seven complete template reads; all 20 frozen templates reviewed. Next root/configuration. Profile revision fields added to assessment template.
 
 Batch 7: six complete root/configuration reads. Next handbook, index, ADR and business records.
+
+Batch 8: seven complete context/index/ADR reads. State reconciliation remains PR15. Next governance and business documents.
