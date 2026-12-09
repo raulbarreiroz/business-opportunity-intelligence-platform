@@ -50,3 +50,6 @@ The [catalog](business/data-sources-catalog.md) documents seven candidate publis
 
 ## Opportunity discovery
 The [framework](business/opportunity-discovery-framework.md) defines versioned weighted scoring, eligibility gates, uncertainty bounds and sensitivity. It prioritizes research, not validated commercial outcomes. The future engine is not implemented.
+
+## Business hypotheses
+The [matrix](business/business-hypotheses-matrix.md) records 20 unvalidated hypotheses for both paths with contextual evidence, alternatives and proposed falsifiers. No ranking or customer validation; T007 designs tests.
