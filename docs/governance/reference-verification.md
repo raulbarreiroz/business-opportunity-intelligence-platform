@@ -257,3 +257,14 @@ Four claim-specific reconciliations and one partial; 44 unique records unchanged
 | REF-029 | US SBA Break Even Calculator, formula and cost definitions; https://bec.www.sba.gov/breakevenpointcalculator | Supported: F/(p-v) for single-product constant price/cost model. BOIP ceiling for indivisible units and positive contribution condition follow mathematically; owner time and target profit are local modeling choices. No Ecuador tax guidance. |
 
 Synthetic arithmetic: p=30, v=12, F=90, contribution=18, break-even=5, target profit 1000 requires ceil(1090/18)=61 units; 60 yields 990 and 61 yields 1008. No actual revenue inferred. No new unique reference IDs, dependencies or phase authorization. Remaining historical evidence and source-specific rights unresolved.
+
+## Checkpoint 24 — REEM and ENESEM source reconciliation
+2026-12-09; reviewer ChatGPT. Prior head d597a48b9be9c897896281a7fb9bb12b4fa9db45 CI success. Actual official indexed source text inspected in this session.
+| ID | Locator | Disposition |
+|---|---|---|
+| REF-030 | https://www.ecuadorencifras.gob.ec/directoriodeempresas/ summary and footnotes | Supported: 2024 definitive and 2025 semi-definitive enterprise counts, sales and registered positions as recorded. Sales constant 2018 USD million; deflator vintages provisional/preliminary. |
+| REF-031 | https://www.ecuadorencifras.gob.ec/documentos/web-inec/Estadisticas_Economicas/Registro_Empresas_Establecimientos/2025/Semestre_I/Boletin_REEM_2025.pdf#page=5 summary | Supported: provisional 1204276 enterprises and 2983089 positions. Revision 37003 enterprises, not interperiod growth. |
+| REF-032 | Registered INEC release dated 2026-04-17, opening paragraphs | Supported: universe 17325, business GVA 44198 and manufacturing production 41267 USD million. |
+| REF-033 | Registered technical bulletin p.5; main results p.2; https://www.ecuadorencifras.gob.ec/documentos/web-inec/Estadisticas_Economicas/Encuesta_Estructural_Empresarial/2024/2024_ENESEM_GuiadeBDD.pdf#page=5 table 1 | Partial reconciliation: universe 17325, selected sample 5030, large compulsory inclusion and medium probability sampling, CIIU section coverage, business aggregates not directly comparable with national accounts. Effective sample 4630, frame 17069 and post-stratification 17474 not independently retrieved in this batch; pending before reliance. |
+
+No raw data acquired; no resource-specific reuse permission inferred. Historical records preserved; only the claims above newly verified. No global audit percentage or phase authorization.
