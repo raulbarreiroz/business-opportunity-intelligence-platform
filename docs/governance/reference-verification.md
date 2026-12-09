@@ -40,3 +40,20 @@ Consulted 2026-12-09; reviewer ChatGPT; canonical methodology, workflow and hand
 | REF-010 | GitHub Docs, [Understanding GitHub Actions](https://docs.github.com/en/actions/get-started/understand-github-actions), overview and components | Event-triggered YAML workflows, jobs, runners and steps | Supported; actual BOIP execution evidenced by repository CI, not this source; pricing and security configuration not verified here. |
 
 Correction to evidence handling: REF-001–005 were recorded in prior increment; their retrieval evidence is not available in this execution context, so independent recheck remains required before final acceptance. REF-006–010 directly consulted in this increment. SDD, ADR, BPMN, Mermaid, FDE and other origins remain pending. No new numerical model or executable behavior; source correspondence and local policy distinction are the applicable knowledge outcomes.
+
+## Checkpoint 4 — direct revalidation of REF-001–010
+Reviewer ChatGPT, 2026-12-09, reviewed register at 7ec6bc9f2ab7b0bb4a37763c6659d1b6a25bb46c. All ten exact URLs reopened and their relevant content inspected in this increment. This supersedes the retrieval-evidence uncertainty in checkpoint 3, not the original historical record. No additional unique claim-source records counted.
+| ID | Directly inspected locator | Result |
+|---|---|---|
+| REF-001 | Docs as code, author and opening definition; footer license | Supported; version control, markup, review and tests; CC BY-NC-SA 4.0 confirmed. |
+| REF-002 | Diátaxis homepage, introduction | Supported; four needs/forms and no implementation constraints; Daniele Procida copyright. |
+| REF-003 | arc42 at a glance, twelve sections and footer | Supported; adaptable sections, creators and CC BY-SA 4.0 confirmed. |
+| REF-004 | C4 homepage, numbered overview and license | Supported; four hierarchical diagrams, notation/tool independence; CC BY 4.0 covers website and example diagrams. |
+| REF-005 | Conventional Commits 1.0.0, specification items 1–5 and 11–15 | Supported; scope optional and case-insensitivity except BREAKING CHANGE; BOIP restrictions local. |
+| REF-006 | Agile Manifesto, four values, copyright 2001 | Supported; local lifecycle not prescribed. |
+| REF-007 | Kanban Guide May 2025, definition/practices and license | Supported; three complementary practices; CC BY-SA 4.0 confirmed. |
+| REF-008 | Fowler, TDD, 11 December 2023, steps and revision note | Supported; practitioner account, credits Kent Beck; original post 2005, updated 2023. |
+| REF-009 | GitHub flow, create branch through merge | Supported; draft optional upstream, mandatory locally. |
+| REF-010 | Understanding GitHub Actions, overview and components | Supported; event, YAML, jobs, steps and runners; no pricing or actual execution claim. |
+
+Ten of ten registered records now directly revalidated; overall external-claim denominator still unknown. No contradictions in scoped claims. Remaining method origins and other batches pending. No license clearance for datasets inferred.
