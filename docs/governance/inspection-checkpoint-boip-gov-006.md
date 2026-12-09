@@ -45,13 +45,13 @@ Frozen revision: 33508b41f2304c27107fd9272516595a0d7fcd57. Reviewer: ChatGPT. Sc
 | docs/governance/engineering-methodology.md | reviewed | SDD, TDD, HAEF, FDE and limitations explained; no productivity claim. |
 | docs/governance/governance-validation.md | reviewed | Algorithms, complexity, test scope and limitations explained; verify against scripts in later batch. |
 | docs/governance/knowledge-management.md | reviewed | Authority distinctions, canonical links and supersession; add inspection recovery linkage. |
-| docs/governance/naming-conventions.md | pending | Not yet recorded |
-| docs/governance/phase-00a-review.md | pending | Not yet recorded |
-| docs/governance/project-charter.md | pending | Not yet recorded |
+| docs/governance/naming-conventions.md | reviewed | Local syntax and upstream distinction documented; executable correspondence pending script batch. |
+| docs/governance/phase-00a-review.md | reviewed | Historical baseline and residual debt separated; acceptance evidence reconciliation PR15. |
+| docs/governance/project-charter.md | reviewed | Four objectives, dual paths, zero budget and income aspiration distinguished from outcomes. |
 | docs/governance/quality-gates.md | reviewed | Semantic gate present; add inspection gate. |
 | docs/governance/retrospective-knowledge-audit.md | reviewed | Explicit incomplete historical coverage. |
-| docs/governance/technical-debt.md | pending | Not yet recorded |
-| docs/governance/traceability-standard.md | pending | Not yet recorded |
+| docs/governance/technical-debt.md | reviewed | Seven tracked debts; bounded validator limitations remain explicit; no closure by intent. |
+| docs/governance/traceability-standard.md | reviewed | Stable identifiers and evidence chain; add worked trace and distinction between linkage and proof. |
 | docs/governance/working-agreements.md | pending | Not yet recorded |
 | docs/roadmap/phase-00b-business-discovery.md | pending | Not yet recorded |
 | docs/roadmap/roadmap.md | pending | Not yet recorded |
@@ -83,7 +83,7 @@ Frozen revision: 33508b41f2304c27107fd9272516595a0d7fcd57. Reviewer: ChatGPT. Sc
 | templates/task.yaml | reviewed | Structured scope, approval, checks and knowledge fields. |
 | templates/validation-report.md | reviewed | Exact tested revision, actual checks and separate semantic review. |
 
-Coverage: 52/80 frozen paths. Semantic coverage incomplete. Next: remaining templates starting customer-interview.md, then other domains. Batch 3: five complete reads; all ten frozen skills now reviewed. Batch 2: five full skill reads at frozen revision; no new gaps requiring skill changes identified; semantic matrix still pending. New/changed artifacts require final diff review.
+Coverage: 57/80 frozen paths. Semantic coverage incomplete. Next: remaining templates starting customer-interview.md, then other domains. Batch 3: five complete reads; all ten frozen skills now reviewed. Batch 2: five full skill reads at frozen revision; no new gaps requiring skill changes identified; semantic matrix still pending. New/changed artifacts require final diff review.
 
 Batch 4: five full template reads; next evidence-record.md. No additional template gaps identified in this batch.
 
@@ -96,3 +96,5 @@ Batch 7: six complete root/configuration reads. Next handbook, index, ADR and bu
 Batch 8: seven complete context/index/ADR reads. State reconciliation remains PR15. Next governance and business documents.
 
 Batch 9: five complete governance reads. Next naming conventions, phase review, charter, debt and traceability.
+
+Batch 10: five complete governance reads. Next working agreements, roadmaps and scripts.
