@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-011
 title: Data Sources Catalog
-version: 1.2.0
+version: 1.2.1
 status: proposed
 type: research
 owner: repository-maintainer
@@ -16,7 +16,7 @@ BOIP-P00B-T004 / E00.04. Objective BOIP-OBJ-001/002. Ecuador; desk review 2026-1
 | DS-004 | SRI [open data](https://www.sri.gob.ec/datos-abiertos), [statistics](https://www.sri.gob.ec/web/intersri/estadisticas-sri) | Aggregate taxpayer, sales/purchases and tax statistics; collection history since 2000; multidimensional monthly update | CSV documented; [guide](https://www.sri.gob.ec/o/sri-portlet-biblioteca-alfresco-internet/descargar/5c998f14-cf59-4a3f-aa2a-5af3e9fdfe1e/Gu%C3%ADa%20para%20el%20usuario%20Estad%C3%ADsticas%20Multidimensionales.pdf#page=18) shows CC BY 4.0; verify dataset-specific license | Sector/geography signals; reconciliation and tax vs accounting definitions differ |
 | DS-005 | SERCOP [open contracting](https://datosabiertos.compraspublicas.gob.ec/PLATAFORMA), [publication policy](https://datosabiertos.compraspublicas.gob.ec/PLATAFORMA/documentos/politica-publicacion-SERCOP-OCDS.pdf) | OCDS 1.1 since 2015; nightly updates; process/release grain | XLSX bulk, JSON API; policy CC BY 3.0 Ecuador permits commercial use with attribution/source link | Procurement demand signals, OCID/release IDs; revisions, cancellations and reported values need checks |
 | DS-006 | SENAE [imports](https://www.aduana.gob.ec/importaciones/), [national open data](https://datosabiertos.planificacion.gob.ec/) | Historical monthly files shown from 2013; newer data redirected to catalog from 2022 | Public links; exact current dataset, formats, grain, freshness and license unverified | Trade flows; defer until dataset identified; HS codes not CIIU |
-| DS-007 | World Bank [Indicators API v2](https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation) | Country/indicator/year; coverage and revision vary by series | JSON supported, no API key; selected indicators CC BY 4.0 per industry map, verify each series and third-party exceptions | Macro comparison; not independent primary measurement of Ecuador |
+| DS-007 | World Bank [Indicators API v2](https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation) | Country/indicator/year; coverage and revision vary by series | JSON supported, no API key; default dataset CC BY 4.0 subject to additional terms; exact series license and third-party exceptions unverified | Macro comparison; not independent primary measurement of Ecuador |
 ## SCVS candidate schema
 Official documentation lists bi_compania (expediente, ruc, name, type, province), bi_segmento (id_segmento), bi_ciiu (ciiu), bi_ranking (year, expediente, financial statement ID, sales, assets, equity, profits, tax, employment, segment and CIIU). Candidate joins: expediente, cod_segmento→id_segmento, ciiu_n1/n6→ciiu. Candidate grain company/fiscal year/statement; do not assert uniqueness before profiling. Preserve identifiers as strings and fiscal period separately from extraction timestamp. [May 2026 release](https://www.supercias.gob.ec/portalscvs/Noticias/Noticias.php?seccion=noticia-130520261) describes 149165 filers out of 172641 active companies at that cut; not current count or all Ecuador enterprises.
 ## Access and validation gates
@@ -30,3 +30,7 @@ Grain defines what one row represents; a candidate company-year key is not prove
 
 ## Proposed profiling measurements
 For a permitted sample of N rows, missing rate for a field is missing rows/N and duplicate-key excess is (N-distinct complete keys)/N only when all keys are complete; otherwise report missing-key rows separately and use the complete-key subset denominator. Join coverage is matched eligible left rows/eligible left rows; also report output/input row ratio and unmatched counts to detect fan-out. Empty denominators are undefined. Synthetic 100 rows with 5 missing keys and 90 distinct complete keys among 95 complete rows gives 5% missing and 5/95 duplicate excess, approximately 5.26%. A SHA-256 digest is a candidate byte-integrity identifier, not proof of provenance or authorization. Record parser settings, sample selection and limitations; no thresholds, actual sample or storage implementation selected here.
+
+
+### DS-007 reuse gate — B01
+General World Bank policy directly reviewed 2026-12-09; see [checkpoint 41](../governance/reference-verification.md). Dataset terms prevail over conflicting general terms, including derived presentations; other materials have separate commercial restrictions. Default CC BY 4.0 is conditional on additional terms and third-party exceptions. Exact series licenses remain unverified. Record resource terms, provider exceptions, attribution/downstream acknowledgment and intended use before approval. No blanket clearance or API execution.
