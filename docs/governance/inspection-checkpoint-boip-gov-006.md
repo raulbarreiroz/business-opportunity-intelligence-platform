@@ -254,3 +254,16 @@ Reviewer ChatGPT; source revision 5e4cff58527b0cb9f82a9fd8b91a2347d6f97949. Five
 | K24 Versioned strategy profiles | [profiles](../business/strategy-profiles.md) | A/A/A/A/A/A/A/A | Normalization delegated to K21; immutable configuration/evidence separation, authorization, replay and future acceptance tests. Design only; no implementation claim. |
 
 Next: customer discovery, privacy, hypothesis metrics, economics, product vision and synthesis. Current ledger is not final acceptance.
+
+## Significant-item acceptance ledger — increment 5
+Reviewer ChatGPT; source revision c6f0491508c6519a3bf94bc48ce337680b6afc81. Five canonical documents read in full.
+| Item | Canonical evidence | C/M/P/E/B/I/V/L | Findings and rationale |
+|---|---|---|---|
+| K25 Customer discovery and sampling | [framework](../business/customer-discovery-framework.md) | A/A/N/A/A/A/A/A | Purposive cohorts, 3/5 and 2/3 local gates, saturation, bias and incomplete cases; no statistical inference or executable sampling algorithm. No interviews. |
+| K26 Paired experiments and measurement | [matrix](../business/customer-experiment-matrix.md), [framework](../business/customer-discovery-framework.md) | A/A/A/A/A/A/A/A | All 20 rows mapped to measurement families; 50 to 40=20%, 10 to 12=20%, quote 100 minus 90 minus 5=5%; guards and zero denominator explicit. Manual procedure only. |
+| K27 Pricing and unit economics | [framework](../business/customer-discovery-framework.md) | A/A/N/A/A/A/A/A | Contribution 30-12=18, break-even ceil(90/18)=5, target ceil(1090/18)=61. Intent not payment, modeled not realized, owner time included. No executable pricing engine. |
+| K28 Privacy threat model and storage | [privacy](../business/customer-discovery-privacy.md) | A/N/N/A/A/A/A/A | Threats, least privilege, encryption limitations, retention and proposed synthetic control tests. No selected cryptographic algorithm or quantitative risk model. No tests executed; legal and operational clearance explicitly block collection. |
+| K29 Product architecture and technology alternatives | [vision](../business/product-vision.md) | A/N/N/A/A/A/A/A | Nine proposed modules, candidate technologies and simpler alternatives, conditional commercial controls. No implemented architecture or algorithm; economics K27. |
+| K30 Discovery synthesis and dependency ordering | [report](../business/discovery-report.md) | A/N/A/A/A/A/A/A | Rights before acquisition, profiling before joins, separate customer evidence; no quantified value-of-information claim. Historical state reconciliation PR15. |
+
+Remaining: direct review of hypothesis register, phase roadmap/context and template/skill correspondence; reconcile ledger with frozen inventory and changed artifacts. No global acceptance yet.
