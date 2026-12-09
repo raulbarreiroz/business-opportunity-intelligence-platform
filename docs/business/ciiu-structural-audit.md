@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-024
 title: CIIU Structural Audit
-version: 1.0.2
+version: 1.0.3
 status: proposed
 type: report
 owner: repository-maintainer
@@ -48,3 +48,20 @@ Observed indexed official sources 2026-12-09: INEC SIN https://aplicaciones2.ecu
 
 ## B04.2 — publication identity
 2026-12-09 indexed official metadata actually inspected: INEC SIN https://aplicaciones2.ecuadorencifras.gob.ec/SIN/ (turn265893search0) lists official 4.0 and 4.1 PDF/Excel, no separate v2 label; direct open of ciiu4.php failed (turn265893view0), indexed result turn265893search1 available. 4.1 cover July 2023, Unidad de Analisis de Sintesis https://aplicaciones2.ecuadorencifras.gob.ec/SIN/descargas/ciiu1.pdf#page=1 (turn265893search8). INEC presentation hosted by UNSD https://unstats.un.org/unsd/classifications/Workshops/Santiago2025/Session8.4_Ecuador_CIIU_CPC.pdf#page=12 (turn265893search9) corroborates menu labels. Historical ANDA ENESEM 2017 https://anda.inec.gob.ec/anda5/index.php/catalog/781/related-materials (turn265893search5) lists ZIP metadata date 2012-05-08 and member CIIU4 2012-05-18.xlsx; distinct dates not reconciled. REEM 2023 definitive https://anda.inec.gob.ec/anda5/index.php/catalog/1103/variable/V893 (turn265893search3) identifies CIIU4.1 section for establishments, catalog ID ending v2.1, created June 10 2025 modified June 11; REEM 2024 definitive https://anda.inec.gob.ec/anda5/index.php/catalog/1312/variable/V1131 (turn265893search4) labels enterprise series 2012–2024 section CIIU4.0 and 4.1, catalog ID ending v2.1, created/modified June 24 2026. Catalog version is not classifier version. No exact transition year inferred from mixed label. No binary acquisition or checksum comparison. Historical ciiu.xlsx (196454 bytes) and ciiu 4.1 v2.xlsx (224665 bytes), sheet labels and hashes in BOIP-DOC-024, do not establish publisher identity. Keep v2 as local label, not official revision; no semantic or rights clearance. Require official resource URL, release identifier, retrieval date and publisher checksum or authorized byte comparison before authentication. See [checkpoint 45](../governance/reference-verification.md). Cross-version joins remain blocked.
+
+
+## B04.3 — individual recoding dispositions
+Actual search results inspected 2026-12-09: INEC SIN https://aplicaciones2.ecuadorencifras.gob.ec/SIN/ (turn856758search0) and official 4.1 PDF excerpts https://aplicaciones2.ecuadorencifras.gob.ec/SIN/descargas/ciiu1.pdf#page=39 (turn856758search5), https://aplicaciones2.ecuadorencifras.gob.ec/SIN/descargas/ciiu1.pdf#page=115 (turn856758search8). Three source codes directly observed, zero target definitions established, five pairs without code-specific evidence. No full PDF or dataset acquired. No official crosswalk or complete inclusion/exclusion comparison established. Local v2 is not authenticated. All eight pairs remain quarantined; no cross-version joins.
+
+| Historical source | Local candidate | Observed evidence | Cardinality | Semantic status |
+|---|---|---|---|---|
+| C1430.03 | C1430.04 | No code-specific excerpt retrieved | 1:1 candidate only | Unvalidated |
+| C1512.03 | C1512.04 | Official 4.1 p39 source code: contracted support for luggage and saddlery manufacturing; target not established | 1:1 candidate only | Unvalidated |
+| C1520.03 | C1520.06 | Official 4.1 p39 source code: contracted footwear manufacturing support; target not established | 1:1 candidate only | Unvalidated |
+| C2220.3 | C2220.4 | No code-specific excerpt retrieved; parent mapping cannot be inferred from child | 1:1 candidate only | Unvalidated |
+| C2220.30 | C2220.40 | No code-specific excerpt retrieved | 1:1 candidate only | Unvalidated |
+| C3211.06 | C3211.08 | No code-specific excerpt retrieved | 1:1 candidate only | Unvalidated |
+| C3212.02 | C3212.03 | No code-specific excerpt retrieved | 1:1 candidate only | Unvalidated |
+| G4641.32 | G4641.34 | Official 4.1 printed p120 PDF index page115 source code: wholesale fur-bearing leather articles; target not established | 1:1 candidate only | Unvalidated |
+
+See [checkpoint 46](../governance/reference-verification.md). Require both version-specific definitions and reviewed cardinality before acceptance.
