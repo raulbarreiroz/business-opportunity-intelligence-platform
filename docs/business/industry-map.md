@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-010
 title: Ecuador Industry Map
-version: 1.2.16
+version: 1.2.17
 status: proposed
 type: research
 owner: repository-maintainer
@@ -100,3 +100,6 @@ B04: [checkpoint 44](../governance/reference-verification.md) confirms national 
 
 
 B04.2: [checkpoint 45](../governance/reference-verification.md) supports official 4.0/4.1 publication labels and REEM 2023 establishment section 4.1; REEM 2024 enterprise historical series explicitly labels both 4.0 and 4.1. Catalog v2.1 is not classifier v2. No transition date, local workbook authenticity or semantic mapping established. Preserve version and vintage; no cross-version joins.
+
+
+B04.4: [checkpoint 48](../governance/reference-verification.md) confirms C322 and C3220 in both official classifier excerpts; historical missing group is inconsistent with a complete hierarchy. Source release discrepancies at descendant level reinforce semantic quarantine. Apply the [structural audit integration controls](ciiu-structural-audit.md) before any ingestion or aggregation; no automatic repair or cross-version joins.
