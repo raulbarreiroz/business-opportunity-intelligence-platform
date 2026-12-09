@@ -46,3 +46,5 @@ Context: [project](context/project-context.md), [technical](context/technical-co
 - [Strategy profiles](business/strategy-profiles.md)
 
 - [Retrospective knowledge audit](governance/retrospective-knowledge-audit.md)
+
+- [Incremental repository inspection protocol](governance/repository-inspection-protocol.md)

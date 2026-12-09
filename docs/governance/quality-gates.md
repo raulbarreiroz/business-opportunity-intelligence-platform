@@ -13,3 +13,6 @@ Naming CI validates PR title, branch, task ID and commit subjects; unit tests ex
 
 ## Technical and methodological knowledge gate
 Ready requires a scoped inventory of significant items, applicable explanation dimensions, canonical destinations and acceptance evidence. Before Ready for Review and Done, verify applicable dimensions against [knowledge standard](engineering-explanation-standard.md), review worked examples and source/claim correspondence, record reviewer, revision, findings and justified non-applicability. Missing required explanations or unsupported critical claims block readiness. Historical out-of-scope gaps are tracked separately. CI structural success is necessary but not semantic approval.
+
+## Inspection gate
+For exhaustive audits apply [inspection protocol](repository-inspection-protocol.md). Require complete scoped file coverage and applicable semantic coverage, persisted checkpoints and current diff review; incomplete reads block readiness.

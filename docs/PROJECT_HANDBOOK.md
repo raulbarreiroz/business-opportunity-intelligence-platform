@@ -65,3 +65,6 @@ The [expanded standard](governance/engineering-explanation-standard.md) requires
 
 ## Retrospective knowledge audit
 See [audit](governance/retrospective-knowledge-audit.md) for expanded foundations and remaining review scope.
+
+## Incremental inspection
+Use [inspection protocol](governance/repository-inspection-protocol.md) for bounded, recoverable repository audits.

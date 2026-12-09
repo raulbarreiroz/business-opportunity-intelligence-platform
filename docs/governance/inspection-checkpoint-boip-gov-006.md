@@ -1,0 +1,86 @@
+# BOIP-GOV-006 inspection checkpoint
+Frozen revision: 33508b41f2304c27107fd9272516595a0d7fcd57. Reviewer: ChatGPT. Scope: all 80 tracked paths at frozen revision; subsequent changes reviewed separately. Prior targeted review is not counted without per-path evidence. Initial batch: seven complete reads in this turn, before protocol adoption; findings below. No exclusions.
+| Path | Status | Finding |
+|---|---|---|
+| .agents/skills/business-hypotheses/SKILL.md | pending | Not yet recorded |
+| .agents/skills/business-research/SKILL.md | pending | Not yet recorded |
+| .agents/skills/context-loading/SKILL.md | reviewed | No batch recovery; add protocol. |
+| .agents/skills/customer-discovery/SKILL.md | pending | Not yet recorded |
+| .agents/skills/documentation/SKILL.md | pending | Not yet recorded |
+| .agents/skills/naming-conventions/SKILL.md | pending | Not yet recorded |
+| .agents/skills/opportunity-discovery/SKILL.md | pending | Not yet recorded |
+| .agents/skills/pull-request-workflow/SKILL.md | pending | Not yet recorded |
+| .agents/skills/session-handoff/SKILL.md | reviewed | No path coverage; add checkpoint. |
+| .agents/skills/task-execution/SKILL.md | reviewed | Knowledge gate present; add coverage. |
+| .github/ISSUE_TEMPLATE/task.yml | pending | Not yet recorded |
+| .github/PULL_REQUEST_TEMPLATE.md | pending | Not yet recorded |
+| .github/workflows/governance-ci.yml | pending | Not yet recorded |
+| .gitignore | pending | Not yet recorded |
+| AGENTS.md | reviewed | Requires current revision and explicit merge; add protocol. |
+| CONTRIBUTING.md | pending | Not yet recorded |
+| README.md | pending | Not yet recorded |
+| docs/PROJECT_HANDBOOK.md | pending | Not yet recorded |
+| docs/README.md | pending | Not yet recorded |
+| docs/architecture/decisions/ADR-0001-ci-first.md | pending | Not yet recorded |
+| docs/business/business-hypotheses-matrix.md | pending | Not yet recorded |
+| docs/business/business-research-framework.md | pending | Not yet recorded |
+| docs/business/customer-discovery-framework.md | pending | Not yet recorded |
+| docs/business/customer-discovery-privacy.md | pending | Not yet recorded |
+| docs/business/customer-experiment-matrix.md | pending | Not yet recorded |
+| docs/business/data-sources-catalog.md | pending | Not yet recorded |
+| docs/business/discovery-report.md | pending | Not yet recorded |
+| docs/business/industry-map.md | pending | Not yet recorded |
+| docs/business/opportunity-discovery-framework.md | pending | Not yet recorded |
+| docs/business/product-vision.md | pending | Not yet recorded |
+| docs/business/research-methodologies.md | pending | Not yet recorded |
+| docs/business/strategy-profiles.md | pending | Not yet recorded |
+| docs/business/swing-weighting.md | pending | Not yet recorded |
+| docs/context/constraints.md | pending | Not yet recorded |
+| docs/context/project-context.md | pending | Not yet recorded |
+| docs/context/project-state.md | pending | Not yet recorded |
+| docs/context/technical-context.md | pending | Not yet recorded |
+| docs/governance/development-workflow.md | pending | Not yet recorded |
+| docs/governance/documentation-standard.md | pending | Not yet recorded |
+| docs/governance/engineering-explanation-standard.md | reviewed | Eight dimensions defined; source verification separate. |
+| docs/governance/engineering-methodology.md | pending | Not yet recorded |
+| docs/governance/governance-validation.md | pending | Not yet recorded |
+| docs/governance/knowledge-management.md | pending | Not yet recorded |
+| docs/governance/naming-conventions.md | pending | Not yet recorded |
+| docs/governance/phase-00a-review.md | pending | Not yet recorded |
+| docs/governance/project-charter.md | pending | Not yet recorded |
+| docs/governance/quality-gates.md | reviewed | Semantic gate present; add inspection gate. |
+| docs/governance/retrospective-knowledge-audit.md | reviewed | Explicit incomplete historical coverage. |
+| docs/governance/technical-debt.md | pending | Not yet recorded |
+| docs/governance/traceability-standard.md | pending | Not yet recorded |
+| docs/governance/working-agreements.md | pending | Not yet recorded |
+| docs/roadmap/phase-00b-business-discovery.md | pending | Not yet recorded |
+| docs/roadmap/roadmap.md | pending | Not yet recorded |
+| scripts/governance-required.txt | pending | Not yet recorded |
+| scripts/test_validate_governance.py | pending | Not yet recorded |
+| scripts/test_validate_naming.py | pending | Not yet recorded |
+| scripts/test_validate_swing_weighting.py | pending | Not yet recorded |
+| scripts/validate_governance.py | pending | Not yet recorded |
+| scripts/validate_naming.py | pending | Not yet recorded |
+| scripts/validate_swing_weighting.py | pending | Not yet recorded |
+| templates/business-hypothesis.md | pending | Not yet recorded |
+| templates/competitive-analysis.md | pending | Not yet recorded |
+| templates/customer-experiment.md | pending | Not yet recorded |
+| templates/customer-interview.md | pending | Not yet recorded |
+| templates/customer-privacy-notice.md | pending | Not yet recorded |
+| templates/data-source-record.md | pending | Not yet recorded |
+| templates/decision-record.md | pending | Not yet recorded |
+| templates/document.md | pending | Not yet recorded |
+| templates/evidence-record.md | pending | Not yet recorded |
+| templates/explanation.md | pending | Not yet recorded |
+| templates/handoff.md | pending | Not yet recorded |
+| templates/implementation-plan.md | pending | Not yet recorded |
+| templates/market-analysis.md | pending | Not yet recorded |
+| templates/opportunity-assessment.md | pending | Not yet recorded |
+| templates/pricing-validation.md | pending | Not yet recorded |
+| templates/research-report.md | pending | Not yet recorded |
+| templates/rfc.md | pending | Not yet recorded |
+| templates/specification.md | pending | Not yet recorded |
+| templates/task.yaml | pending | Not yet recorded |
+| templates/validation-report.md | pending | Not yet recorded |
+
+Coverage: 7/80 frozen paths. Semantic coverage incomplete. Next: skills and templates, then remaining domains. New/changed artifacts require final diff review.
