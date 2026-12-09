@@ -38,3 +38,5 @@ Context: [project](context/project-context.md), [technical](context/technical-co
 
 - [Customer discovery privacy protocol](business/customer-discovery-privacy.md)
 - [Privacy notice checklist](../templates/customer-privacy-notice.md)
+
+- [Governance validation](governance/governance-validation.md)

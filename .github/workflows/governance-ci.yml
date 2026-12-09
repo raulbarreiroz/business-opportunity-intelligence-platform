@@ -13,10 +13,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
           fetch-depth: 0
       - run: python3 scripts/validate_governance.py
-      - run: python3 -m unittest discover -s scripts -p 'test_validate_naming.py'
+      - run: python3 -m unittest discover -s scripts -p 'test_validate_*.py'
       - run: python3 scripts/validate_naming.py
