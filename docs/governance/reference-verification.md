@@ -127,3 +127,13 @@ Reviewer ChatGPT, 2026-12-09; register and BOIP-DOC-010 read at b965d7a54cc1dbce
 | REF-036 | BCE, [IEM 2095](https://contenido.bce.fin.ec/documentos/PublicacionesNotas/Catalogo/IEMensual/m2095/IEM2095.pdf#page=100), 2026-09-30, p.100 table 4.3.3 and note (p), rendered page | Supported IM-E06 aggregate subset: 2024 provisional GDP 123802.4, GVA 115113.4, other elements 8689.0 USD million. Ratio 92.98155770808967%. Historical growth and quarterly contributions not rechecked. |
 
 36 unique registered records. Corrected actual discrepancy in IM-E05 and arithmetic explanation. IM-E03, remaining IM-E06, IM-E07–10 and detailed CIIU concordance pending. No data acquisition or reuse clearance. Earlier evidence caveats retained. No executable changes.
+
+## Checkpoint 11 — retry classification metadata
+Reviewer ChatGPT, 2026-12-09; register and industry map read at efbfa312d3654e64dd3fb79d83b61d93ba680fc2. Direct opens of ANDA 1103/related-materials and 1314/F19/V1221 failed. Indexed search returned actual text of the latter exact URL and alternative official sources; not live direct access.
+| ID | Source / locator | Claim / disposition |
+|---|---|---|
+| REF-034 update | INEC [CIIU 4.1 cover](https://aplicaciones2.ecuadorencifras.gob.ec/SIN/descargas/ciiu1.pdf#page=1), July 2023; [ANDA exact variable](https://anda.inec.gob.ec/anda5/index.php/catalog/1314/variable/F19/V1221?name=codigo_seccion), definition and categories, modified 2026-06-30 | Supported for July 2023 document date (not exact availability date), main activity, A–U and blank labels T/X/Z. Blank labels do not establish zero activity. Original catalog 1103 and complete concordance remain unverified. |
+| REF-037 | INEC [establishment dictionary](https://anda.inec.gob.ec/anda5/index.php/catalog/1314/data-dictionary/F19?file_name=ESTABLECIMIENTOS_2024), file description and variables, modified 2026-06-30 | Supported: full file 1465933 records, 17 variables; documentation sample 146682 records, described as 10%; separate enterprise and local-unit identifiers, section/division/class codes; rural parish not publishable. No uniqueness or join validation. |
+| REF-038 | INEC [REEM 2025 provisional catalog](https://anda.inec.gob.ec/anda5/index.php/catalog/1314), abstract, universe and release notes | Supported: formal-sector scope, administrative sources, provisional 2025 without sales, 2024 semi-definitive RIMPE undercoverage and definitive recovery. Not a license clearance or proof of comparable individual records. |
+
+38 unique records; one updated and two new. Indexed source text inspected; direct access limitation retained. No acquisition. Full concordance, IM-E03 numeric shares, remaining macro and rights claims pending. Earlier evidence caveats retained.
