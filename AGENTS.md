@@ -5,3 +5,5 @@ Never invent evidence, expose secrets, copy employer IP, change unrelated files,
 Read [documentation standard](docs/governance/documentation-standard.md) and [handbook](docs/PROJECT_HANDBOOK.md). Update affected canonical documentation in the same PR; explain purpose, rationale, operation, limitations and evidence. Never leave relevant decisions only in chat.
 
 Apply [naming conventions](docs/governance/naming-conventions.md) to branches, commits and PRs; include the matching Task ID.
+
+Read [technical debt register](docs/governance/technical-debt.md) during planning and handoff; record newly discovered debt and closure evidence within approved scope.
