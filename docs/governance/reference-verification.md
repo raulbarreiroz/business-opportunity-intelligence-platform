@@ -226,3 +226,15 @@ Four claim-specific reconciliations and one partial; 44 unique records unchanged
 | REF-019 | Palantir careers, direct page returned only sitemap/iframe; search did not return relevant role evidence | Unverified in this increment; prior partial claim not independently reconciled. P2 for external role characterization, owner repository maintainer; resolve before portfolio role comparison or phase06 pilot design with official role description. BOIP pilot objectives remain local proposals, not claims of Palantir practice. |
 
 44 unique records unchanged. Three claim-specific reconciliations and one unresolved. No new dependencies, no phase authorization. Prior unresolved BPMN semantics remain open. No global audit coverage claim.
+
+## Checkpoint 21 — REF-020–024 reconciliation
+2026-12-09; reviewer ChatGPT; prior head 78c411a0040adf26ac33541085e48b2fd3751882 CI success. Exact registered pages reopened and substantive text inspected, including Porter PDF slide 5.
+| ID | Locator | Disposition |
+|---|---|---|
+| REF-020 | CIPD factsheet 21 March 2025, definition and disadvantages | Supported: six external factors and diagnostic use; warns against excessive collection and unsupported assumptions. Practitioner source, not original attribution. |
+| REF-021 | HBS Five Forces, overview and five named sections | Supported: competitive structure, entry, substitutes, supplier/buyer power and rivalry; institutional attribution to 1979 article, original not read. |
+| REF-022 | HBS Value Chain overview; Porter Agrivision 19 June 2013 slide 5 | Supported: activities and competitive advantage, primary/support distinction explicitly present. Original book not read; slide reproduction restricted, no diagram copied. |
+| REF-023 | Christensen Institute, Definition | Supported: progress in circumstances and functional/social/emotional dimensions; local interview protocol not prescribed. |
+| REF-024 | Lean Startup Methodology, Develop an MVP and Validated Learning | Supported: experimental learning and build-measure-learn; no proof of BOIP demand or guaranteed success. |
+
+44 unique references unchanged. Five claim-specific dispositions reconciled. No new dependencies or phase authorization. Earlier unresolved evidence outside this batch remains open.

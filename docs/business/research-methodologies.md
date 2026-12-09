@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-007
 title: Research Methodologies
-version: 1.1.2
+version: 1.1.3
 status: proposed
 type: reference
 owner: repository-maintainer
@@ -32,3 +32,6 @@ Market sizing: define annual buyers N and annual spend p (USD/buyer/year). TAM=N
 Source correspondence for PESTEL, Five Forces, value chain, JTBD and Lean Startup: REF-020–024 in [reference verification](../governance/reference-verification.md). Institutional/practitioner explanations consulted 2026-12-09; original books and value-chain primary/support taxonomy remain unverified. No market validation inferred.
 
 REF-025–029 verify Customer Development, Canvas, CRISP-DM, market sizing and basic break-even concepts; REF-022 update verifies primary/support taxonomy from Porter's 2013 slide. See [reference verification](../governance/reference-verification.md). Original books remain bibliographic starting points. No universal interview thresholds, market forecast or empirical validation inferred.
+
+## Checkpoint 21 reconciliation
+REF-020–024 directly rechecked on 2026-12-09; Porter Agrivision slide 5 explicitly distinguishes primary and support activities, resolving the earlier pending taxonomy note. CIPD also warns against excessive data collection and unsupported assumptions. See [reference verification](../governance/reference-verification.md). No empirical demand evidence or reproduction permission inferred.
