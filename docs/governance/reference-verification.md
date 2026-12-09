@@ -28,3 +28,15 @@ Consulted 2026-12-09 via web retrieval; reviewer ChatGPT. Canonical claim paths 
 | REF-005 | Conventional Commits contributors, [specification 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/), specification items 1–5,11–15 | BOIP-DOC-002: type, optional scope, description and breaking-change notation | Supported; required scope, lowercase, imperative wording, branch and PR syntax are local extensions, not upstream mandates. |
 
 Five claim-source records dispositioned; overall denominator pending. Other methodology and GitHub Actions references remain pending. Conceptual and validation evidence recorded; no new mathematical model or executable implementation. Engineering/business relevance is maintainability and traceability, not observed impact. Learning: distinguish upstream specification from local policy.
+
+## Checkpoint 3 — workflow and engineering methods
+Consulted 2026-12-09; reviewer ChatGPT; canonical methodology, workflow and handbook read at 017ff8439079854757dda52f018c020426815c85.
+| ID | Source / locator | Claim | Disposition / limitation |
+|---|---|---|---|
+| REF-006 | [Manifesto for Agile Software Development](https://agilemanifesto.org/), authors, 2001, four values | Adaptation and working software prioritized | Supported for values; specific batch size and HAEF lifecycle local, not mandated. |
+| REF-007 | [The Kanban Guide](https://kanbanguides.org/the-kanban-guide/2025.5/), contributors, May 2025, definition and practices | Workflow visualization and active flow management | Supported for those practices; BOIP has no formal flow measurement; no full Kanban compliance. CC BY-SA 4.0. |
+| REF-008 | Martin Fowler, [Test Driven Development](https://martinfowler.com/bliki/TestDrivenDevelopment.html), 2023-12-11, three steps | Test first, passing implementation, refactoring | Supported by practitioner explanation; secondary to Kent Beck's original work; no historical red-green evidence inferred. |
+| REF-009 | GitHub Docs, [GitHub flow](https://docs.github.com/en/get-started/using-github/github-flow), following GitHub flow | Branch, changes, PR, review and merge | Supported; mandatory draft and explicit owner authorization are local additions. |
+| REF-010 | GitHub Docs, [Understanding GitHub Actions](https://docs.github.com/en/actions/get-started/understand-github-actions), overview and components | Event-triggered YAML workflows, jobs, runners and steps | Supported; actual BOIP execution evidenced by repository CI, not this source; pricing and security configuration not verified here. |
+
+Correction to evidence handling: REF-001–005 were recorded in prior increment; their retrieval evidence is not available in this execution context, so independent recheck remains required before final acceptance. REF-006–010 directly consulted in this increment. SDD, ADR, BPMN, Mermaid, FDE and other origins remain pending. No new numerical model or executable behavior; source correspondence and local policy distinction are the applicable knowledge outcomes.

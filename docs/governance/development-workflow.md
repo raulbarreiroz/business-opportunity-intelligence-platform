@@ -24,3 +24,5 @@ Use [naming conventions](naming-conventions.md) for every new branch, commit and
 At steps 1–3 plan and maintain the explanation inventory; at steps 5–7 review semantic coverage against current diff and evidence, including representative recalculation where feasible. Record gaps and justified non-applicability in the PR. Apply the [knowledge standard](engineering-explanation-standard.md) and quality gates; new revisions require renewed applicable review. No relaxation of CI or owner authorization.
 
 For multi-batch repository audits, apply the [repository inspection protocol](repository-inspection-protocol.md), including frozen scope, durable checkpoints and invalidation of changed evidence.
+
+GitHub Flow and Actions conceptual references: REF-009–010 in [reference verification](reference-verification.md). Local mandatory gates remain unchanged.
