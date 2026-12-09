@@ -12,3 +12,7 @@ Context: [project](context/project-context.md), [technical](context/technical-co
 - [Research Methodologies](business/research-methodologies.md)
 - Research templates: [report](../templates/research-report.md), [evidence](../templates/evidence-record.md), [market analysis](../templates/market-analysis.md)
 - [Business research skill](../.agents/skills/business-research/SKILL.md)
+
+- [Phase 00A review](governance/phase-00a-review.md)
+- [Technical debt register](governance/technical-debt.md)
+- [Ecuador Industry Map](business/industry-map.md)

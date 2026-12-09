@@ -1,0 +1,19 @@
+---
+id: BOIP-DOC-009
+title: Technical Debt Register
+version: 1.0.0
+status: proposed
+type: register
+owner: repository-maintainer
+---
+# Technical debt register
+Canonical backlog for known engineering and documentation gaps. IDs TD-NNN are local to this register, not task IDs. Priority P1 high, P2 medium, P3 low; proposed relative urgency, not a deadline. Status open/deferred/in-progress/resolved. Owner repository-maintainer unless assigned. Review at task planning, handoff and phase gates; owner may schedule a dedicated approved maintenance PR at any time. Record new debt, reason, impact, mitigation, dependencies, acceptance evidence and closure PR; preserve resolved history. Do not close on intent alone.
+| ID | Priority/status | Evidence and impact | Remediation and closure evidence |
+|---|---|---|---|
+| TD-001 | P1 deferred | master protected=false at baseline 154c988; owner deferred; direct pushes not technically prevented | Owner configures PR requirement, governance check, up-to-date branch, no bypass/force push/deletion; verify actual rules and successful compliant PR. Until then retain manual PR/CI/authorization. |
+| TD-002 | P2 open | [PR5 CI](https://github.com/raulbarreiroz/business-opportunity-intelligence-platform/actions/runs/48215248164) warns checkout v4 Node 20 deprecated; future compatibility risk | Verify supported checkout version and runner compatibility, update in dedicated CI PR, inspect logs and preserve permissions and checks. |
+| TD-003 | P2 open | Documentation and research references are starting points, not fully verified | Verify primary references, editions, links and applicability; record access dates and corrections before formal reliance. |
+| TD-004 | P2 open | Structural validator hardcodes six skills, omits business-research header check and does not require newer deliverables; incomplete coverage | Add appropriate discovery/required-file checks and positive/negative tests, without weakening existing gates. |
+| TD-005 | P3 open | Project state can lag merge; proposed metadata remains after acceptance | Define reconciliation process using actual GitHub merge evidence, avoid self-referential SHA; test handoff and document lifecycle. |
+| TD-006 | P3 open | Original KnowtrAI workflow not available for comparison; portability unverified | Obtain original authorized document, compare differences and run a cross-repository dry run; no employer IP. |
+No remediation is implemented by recording debt. TD-001 needs owner/admin capability; other items need separately approved scope. No paid services.
