@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-023
 title: External Reference Verification and State Reconciliation
-version: 0.1.7
+version: 0.1.8
 status: proposed
 type: review
 owner: repository-maintainer
@@ -451,3 +451,11 @@ B04.3 partial; REF-034/039 not semantically accepted. TD-003/005 open. CI pendin
 | G4641.32 | G4641.34 | Wholesale fur-bearing leather articles | [INEC](https://aplicaciones2.ecuadorencifras.gob.ec/SIN/resul_correspondencia.php?ciiu=12&id=G4641.32) | 61156.00.01 | Target unverified; 1:1 candidate only |
 
 8/8 origin definitions supported, 0/8 targets supported, 0/8 semantic equivalences accepted. All mappings quarantined. REF-034/039 remain scoped; TD-003/005 open. No dataset acquisition, merge or deployment. CI pending.
+
+
+## Checkpoint 48 — B04.4 hierarchy integrity
+Parent 951184079421f90087a219d271853fa9adb10e51; CI 48402669904 success. 2026-12-09 actual indexed primary-source excerpts observed: [INEC ANDA CIIU 4.0 p87](https://anda.inec.gob.ec/anda/index.php/catalog/586/download/9347#page=87) (turn967148search4), [INEC SIN CIIU 4.1 p89](https://aplicaciones2.ecuadorencifras.gob.ec/SIN/descargas/ciiu1.pdf#page=89) (turn967148search7), [INEC CIIU 4.0/CPC 2.0 p274–275](https://aplicaciones2.ecuadorencifras.gob.ec/SIN/descargas/ciiu4-cpc2.pdf#page=274) (turn967148search6, turn967148search8). Both classifier excerpts explicitly contain group C322, class C3220 and subclass C3220.0. Historical audit reports C322 missing in both target columns while C3220 remains; not rerun this turn. Thus historical omission conflicts with complete official hierarchy; orphan class if treated as complete classifier. Cause and workbook provenance unknown; no automatic repair. ANDA 4.0 vs SIN 4.1 descriptions differ for C3220.03–06 and .09 (accordion vs wind including accordion; wind vs percussion; percussion vs parts; electronic vs support; other vs other including electronic). SIN CPC correspondence labeled 4.0 p275 instead aligns with several 4.1 descriptions; exact release identity unresolved. Do not infer version-wide mappings or accept semantic equivalence.
+
+Proposed mandatory integration controls (not implemented): immutable source manifest with publisher, resource URL, release/vintage, hash and rights; unique non-null (release_id, code), explicit level and parent relation from authenticated release; validate parent existence in same release, allowed adjacent level, acyclicity and root reachability; distinguish intentionally partial extracts from full classifiers and require explicit coverage manifest; reject or quarantine orphan nodes and descendants before aggregation, never silently synthesize parents; reconcile counts by level, record exceptions and evidence, require reviewer/owner approval for derived corrections with lineage and unchanged raw bytes; test duplicate, missing parent, wrong level, cross-release parent, cycle, valid root and partial extract cases; no cross-version joins without validated mapping and allocation evidence.
+
+REF-034 scoped hierarchy support; REF-039 historical anomaly corroborated against official hierarchy, not byte authentication. B04.4 documentary diagnosis complete; root cause and remediation pending. B04.5 next. TD-003/005 open. No acquisition, merge or deployment. CI pending.
