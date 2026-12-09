@@ -56,3 +56,6 @@ The [matrix](business/business-hypotheses-matrix.md) records 20 unvalidated hypo
 
 ## Customer discovery
 The [framework](business/customer-discovery-framework.md) and [experiment matrix](business/customer-experiment-matrix.md) define buyer interviews, alternatives, manual experiments, pricing, privacy and stage gates for all 20 hypotheses. Proposed thresholds are not calibrated; no outreach or execution authorized.
+
+## Discovery synthesis and strategic profiles
+See [T008 report](business/discovery-report.md), [founder profile](business/swing-weighting.md) and [future strategy profile requirements](business/strategy-profiles.md). No commercial validation or phase 01 authorization implied.
