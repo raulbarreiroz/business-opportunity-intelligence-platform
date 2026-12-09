@@ -160,3 +160,19 @@ Reviewer ChatGPT, 2026-12-09; register and industry map read at efbfa312d3654e64
 | REF-044 | INEC [ENESEM 2024 interviewer manual](https://www.ecuadorencifras.gob.ec/documentos/web-inec/Estadisticas_Economicas/Encuesta_Estructural_Empresarial/2024/2024_ENESEM_Manual_Entrevistador_Critica.pdf#page=18), p.18 confidentiality | Supported via official manual quoting Article 21: individual statistical data reserved, aggregate/impersonal disclosure. Primary statute and resource-specific commercial terms not verified by this source. |
 
 44 registered records, not all fully verified. Remaining quarterly contributions, WDI/UN numeric values, INEC resource terms and prior evidence reconciliation pending. No blanket commercial clearance.
+
+## Checkpoint 15 — risk-based verification policy
+2026-12-09. Owner requested continuation after proposed risk-based adjustment. Proposed BOIP-DOC-020 extension; no waiver of existing acceptance or merge requirements. Previous head ff483a0d39101212e2a70f098a6705e9efddb25b CI success. No new external source consulted in this increment. Register count remains 44. All significant claims still require disposition; deferred items must be explicitly qualified in canonical documents before closure. Evidence integrity reconciliation is mandatory: prior assertions of consultation or local execution without independently inspectable evidence are not accepted as verified until reproduced or downgraded. No global coverage percentage until inventory reconciled.
+
+| Pending item | Priority | Blocked operation / target | Resolution criterion |
+|---|---|---|---|
+| SCVS access and rights | P0 | Acquisition/reuse; PR17 | Official resource-specific terms and permitted purpose, access constraints documented; unresolved means stop |
+| CIIU semantic concordance | P1 | Cross-version integration; phase01 before join | Version-specific authoritative mapping or reviewed semantic crosswalk, unresolved mappings excluded |
+| INEC resource licenses | P1 | INEC ingestion/reuse; before use (P0 if legal prerequisite) | Resource-specific permission and confidentiality assessment |
+| WDI numeric observations | P2 | WDI quantitative analysis | Exact indicator, vintage, unit and values retrieved |
+| BCE quarterly contributions | P2 | Quarterly contribution analysis | Official table and period/units verified |
+| UN numeric observations | P3 | UN comparative analysis | Exact series, classification, units and vintage verified |
+| Prior verification evidence | P1 | PR15 acceptance and reliance | Reproduce evidence or downgrade and qualify canonical claims; reconcile inventory |
+| Scoring empirical calibration | P1 | Operational calibrated scoring; phase04 | Prospective validation against predefined outcomes and comparators |
+
+Accountable owner for each: repository maintainer. Review at PR15 final reconciliation, relevant phase planning and before affected operation; escalate when risk or scope changes. This table is initial triage, not exhaustive inventory or final closure. Existing TD-003/005/007 statuses unchanged. No phase01 authorization. Next: reconcile earlier evidence and remaining claim inventory, then disposition by dependency.

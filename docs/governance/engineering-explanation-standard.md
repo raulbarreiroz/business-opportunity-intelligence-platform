@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-020
 title: Technical and Methodological Knowledge Standard
-version: 2.0.0
+version: 2.1.0
 status: proposed
 type: governance
 owner: repository-maintainer
@@ -27,3 +27,6 @@ Ready: inventory explanation items, applicable dimensions, canonical destination
 Normalize positive relative points v_i by w_i = 100*v_i/sum(v). This preserves ratios and yields sum(w)=100 by distributivity; require nonnegative values and positive total. With 100,90 and seven 80s, sum=750, first weight=40/3 percent. Display rounding is distinct from decision arithmetic. Rational arithmetic can preserve exact inclusive thresholds; binary float is approximate, Decimal has configurable precision and repeating fractions require rounding. This example demonstrates expected depth, not a replacement for the canonical [founder profile](../business/swing-weighting.md) or its forthcoming detailed audit.
 ## Operational use
 Use [explanation template](../../templates/explanation.md), [documentation skill](../../.agents/skills/documentation/SKILL.md), [quality gates](quality-gates.md) and [handbook](../PROJECT_HANDBOOK.md). The approved consolidation plan schedules retrospective 00A/00B audit separately; this standard does not certify historical coverage, close TD-003/005/007 or authorize Data Foundation. No new dependency or cost.
+
+## Risk-based reference verification
+Prioritize verification by dependency and consequence, not ease of retrieval. P0: legal, security or technical prerequisite; resolve before affected operation. P1: material reliability claim; resolve before reliance. P2: secondary analysis; resolve before that analysis. P3: supplementary context; resolve before substantive use. These are local verification priorities, not technical-debt severity or evidence statuses. Unknown remains unknown. Record claim, canonical location, evidence status, priority, rationale, accountable owner, blocked operation, target phase, resolution criteria and review trigger. Deferral is not acceptance of a claim, permission to use data, or waiver of required explanation. No unsupported claim may be presented as established fact. Correct or qualify affected canonical text. Review at planning, phase gates and before use; escalate on changed scope or risk. Owner approval required for changed acceptance criteria and merge. No change to CI, legal/privacy gates or empirical validation requirements.
