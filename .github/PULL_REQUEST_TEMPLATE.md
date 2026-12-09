@@ -27,6 +27,10 @@ Merge authorization: pending (owner must explicitly authorize current revision).
 - Traceability links / reason not applicable:
 - [ ] Documentation updated or non-applicability explained
 
+## Inspection coverage (when applicable)
+- Frozen revision / checkpoint / reviewed versus scoped paths:
+- Invalidations / final diff review / unresolved coverage:
+
 ## Technical and methodological knowledge review
 - Significant items / canonical explanations:
 - Applicable dimensions / justified non-applicability:
