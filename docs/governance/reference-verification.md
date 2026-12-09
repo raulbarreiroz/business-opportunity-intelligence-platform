@@ -191,3 +191,15 @@ Accountable owner for each: repository maintainer. Review at PR15 final reconcil
 | REF-005 | Conventional Commits 1.0.0, specification items 1–5 and 11–15 | Supported: type, optional scope, description, breaking change syntax; local mandatory scope and naming rules are extensions. |
 
 No new unique references; register remains 44. Prior head 7e4ea27ca6513e4f12c8985212c39f48e69d8fd0 CI success. Remaining historical consultation evidence not reconciled by this batch. No new dependencies or phase authorization.
+
+## Checkpoint 18 — direct evidence reconciliation, REF-006–010
+2026-12-09, reviewer ChatGPT. Exact registered URLs reopened; retrieved source text inspected. Claim-specific dispositions:
+| ID | Locator | Disposition |
+|---|---|---|
+| REF-006 | [Agile Manifesto](https://agilemanifesto.org/), four values and copyright notice | Supported: adaptation, collaboration and working software prioritized without denying value of documentation or plans. Local lifecycle not prescribed. Copying notice requires entirety; paraphrase here. |
+| REF-007 | [Kanban Guide May 2025](https://kanbanguides.org/the-kanban-guide/2025.5/), definition, practices, preface license | Supported: workflow definition/visualization, active management and improvement; updated May 1 2025, CC BY-SA 4.0. No full BOIP compliance established. |
+| REF-008 | [Fowler TDD](https://martinfowler.com/bliki/TestDrivenDevelopment.html), three steps and revisions | Supported: test-first, passing code, refactor; credits Kent Beck; original 2005, updated December 11 2023. Practitioner account, not original Beck publication or evidence of BOIP test-first history. |
+| REF-009 | [GitHub flow](https://docs.github.com/en/get-started/using-github/github-flow), following GitHub flow | Supported: branch, changes, PR, feedback and merge. Draft optional upstream; mandatory locally. |
+| REF-010 | [Understanding GitHub Actions](https://docs.github.com/en/actions/get-started/understand-github-actions), overview and components | Supported: event-triggered YAML workflows, jobs, runners and steps. Pricing, repository security and actual execution not established by source. |
+
+No new unique references; count remains 44. Prior head c9a6afe5153b1f093b6c43000d43d71cd6f8e47b check status [{"status":"completed","conclusion":"success"}]. Remaining historical evidence requires reconciliation; no global coverage claim. No new dependencies, executable changes or phase authorization.
