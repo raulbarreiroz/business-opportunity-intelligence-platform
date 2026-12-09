@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-024
 title: CIIU Structural Audit
-version: 1.0.5
+version: 1.0.6
 status: proposed
 type: report
 owner: repository-maintainer
@@ -90,3 +90,29 @@ See [checkpoint 46](../governance/reference-verification.md). Require both versi
 Proposed mandatory integration controls (not implemented): immutable source manifest with publisher, resource URL, release/vintage, hash and rights; unique non-null (release_id, code), explicit level and parent relation from authenticated release; validate parent existence in same release, allowed adjacent level, acyclicity and root reachability; distinguish intentionally partial extracts from full classifiers and require explicit coverage manifest; reject or quarantine orphan nodes and descendants before aggregation, never silently synthesize parents; reconcile counts by level, record exceptions and evidence, require reviewer/owner approval for derived corrections with lineage and unchanged raw bytes; test duplicate, missing parent, wrong level, cross-release parent, cycle, valid root and partial extract cases; no cross-version joins without validated mapping and allocation evidence.
 
 See [checkpoint 48](../governance/reference-verification.md).
+
+
+## B04.5 — semantic acceptance protocol (proposed, mandatory gate upon approval)
+
+Purpose: prevent false equivalence and double counting when comparing economic activities across releases. Applies to every mapping, including unchanged labels. Canonical location: BOIP-DOC-024; evidence history: BOIP-DOC-023. No new external retrieval or workbook reproduction in this increment; earlier source assertions are historical records, not independently authenticated here.
+
+### Evidence and decision contract
+Record mapping ID, source and target publisher/resource/release IDs, vintage, hashes or authenticated publication identifiers, codes, levels, parent paths, definitions and inclusion/exclusion notes with exact page/section locators and access dates, official correspondence if available, direction, complete mapping group and cardinality, scope comparison rationale, conflicting evidence, reviewer/date, decision/status, permitted use, and supersession history. A missing official crosswalk requires documented comparison of both authenticated definitions and boundaries and independent review; identical code/label, CPC correspondence or search absence alone is insufficient. Keep raw evidence immutable and distinguish local labels from publisher releases.
+
+| State | Entry criterion | Permitted use |
+|---|---|---|
+| Candidate | Structural or documentary hypothesis | Review only |
+| Quarantined | Missing, conflicting or unauthenticated evidence, invalid hierarchy or unknown cardinality | No cross-release join |
+| Rejected | Positive evidence contradicts proposed relation | Preserve reason; no join |
+| Semantically accepted | Authenticated endpoints, complete scope and cardinality review, hierarchy valid, independent reviewer and owner approval | Conceptual correspondence only |
+| Operationally approved | Semantic acceptance plus resource rights, intended use, quantitative allocation where needed, reconciliation tests and separate owner authorization | Only approved use |
+| Superseded | New release or evidence invalidates prior decision | Historical audit only; re-review dependent uses |
+
+### Cardinality and quantitative safeguards
+1:1 requires equal scope in both directions, not just matching labels. 1:N split, N:1 merge and N:M redistribution require explicit mapping groups and coverage of all affected activities; partial overlap must be labeled, never treated as equivalence. New/retired activities may be unmapped only with positive evidence; unknown is distinct from no correspondence. A conceptual split does not supply allocation weights. Quantitative allocation requires measure-specific, vintage-specific evidence, compatible units/grain, nonnegative weights summing to one per source for exhaustive allocation, explicit residuals for partial coverage, and reconciliation of totals within a documented tolerance. Never sum duplicated source measures after a many-to-many join. No default equal weights.
+
+### Conflicting publications and validation
+Compare exact release identifiers, dates, errata, scope and publisher statements; do not prefer a newer file merely by filename or date. Preserve both claims and quarantine affected mapping until authoritative clarification or documented review resolves conflict. Apply B04.4 hierarchy controls before mapping; do not synthesize C322. Test missing endpoint, duplicate mapping edge, invalid level, cross-release parent, incomplete split, contradictory scope, missing weights, duplicated measures, residuals and superseded mapping. Tests are specifications, not implemented software. Independent review and owner approval remain pending; CI validates repository governance, not semantic truth.
+
+### B04 consolidation and exit
+B04.1–4 historical findings retained with their stated limitations; B04.5 protocol documented. REF-034 publication evidence and REF-039 structural evidence remain scoped, not definitive acceptance. Eight recodings remain quarantined (historically reported 8 origin definitions, 0 target definitions; 0 accepted); all other unreviewed mappings remain unvalidated. Local v2 provenance, official national crosswalk, resource rights, C322 root cause/remediation and conflicting descendant definitions remain open. No new evidence authentication in this increment. TD-003/005 remain open. B05 documentary research may proceed after CI success without lifting any operational gate. No acquisition, implementation, deployment or merge authorized.
