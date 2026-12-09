@@ -81,3 +81,15 @@ Reviewer ChatGPT; 2026-12-09; register, methodology, documentation standard and 
 | REF-014 update | OMG BPMN 2.0.2, January 2014, [normative PDF section 8.4.9](https://www.omg.org/spec/BPMN/2.0.2/PDF/#page=118), [8.4.13](https://www.omg.org/spec/BPMN/2.0.2/PDF/#page=125), [10.6](https://www.omg.org/spec/BPMN/2.0.2/PDF#page=316) | Supported for gateways controlling divergence/convergence and sequence flows ordering flow elements; not a full notation or handoff semantics audit. Supersedes partial disposition for these specific claims. |
 
 19 unique records registered; four new, one updated. Global denominator unknown. Previous evidence caveat retained; no repeated counts. No new executable behavior. Conceptual/engineering/validation/learning applicable; mathematical model not introduced. FDE fuller role evidence and remaining external claims pending.
+
+## Checkpoint 7 — business methods, first increment
+Reviewer ChatGPT; 2026-12-09; BOIP-DOC-006/007 read at c155c96b08cb6a2ad7916494ba9f52d6471d0034. Actual web search excerpts inspected, not full original books.
+| ID | Source / locator | Claim / disposition |
+|---|---|---|
+| REF-020 | CIPD, [PESTLE analysis](https://www.cipd.org/en/knowledge/factsheets/pestle-analysis-factsheet/), 2025-03-21, definition and six factors | Supported: external political, economic, social, technological, legal and environmental factors. Practitioner secondary source, not original attribution; no demand forecast. |
+| REF-021 | Harvard Business School Institute for Strategy and Competitiveness, [The Five Forces](https://www.isc.hbs.edu/strategy/business-strategy/Pages/the-five-forces.aspx?v=3bdjeBDHdrM), overview and five-force diagram | Supported: rivalry, entry, substitutes, buyer and supplier power. Institutional explanation credits Porter's 1979 article; original article/book not inspected. |
+| REF-022 | Harvard Business School Institute for Strategy and Competitiveness, [The Value Chain](https://www.isc.hbs.edu/strategy/business-strategy/Pages/the-value-chain.aspx), overview and key concepts | Supported for strategically relevant activities, costs and value creation; primary/support taxonomy not explicitly verified in excerpt, remains pending. |
+| REF-023 | Christensen Institute, [Jobs to Be Done Theory](https://www.christenseninstitute.org/theory/jobs-to-be-done/?trk=public_post_comment-text), definition | Supported: progress in circumstances, functional/social/emotional dimensions. Specific interview protocol is BOIP adaptation; original book not inspected. |
+| REF-024 | The Lean Startup, [Methodology](https://theleanstartup.com/principles?level=1), principles 3 and 5 | Supported: validated learning through experiments and build-measure-learn feedback. Manual MVP and approval gates are local choices; original book not inspected. |
+
+Five new records, 24 registered total; REF-022 taxonomy subclaim pending. No market evidence or customer experiment. Source correspondence and limitations applicable; no new mathematics or code. Prior evidence caveats retained. Next: Customer Development, BMC, CRISP-DM, market sizing and unit economics.
