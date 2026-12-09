@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-010
 title: Ecuador Industry Map
-version: 1.2.18
+version: 1.2.19
 status: proposed
 type: research
 owner: repository-maintainer
@@ -106,3 +106,6 @@ B04.4: [checkpoint 48](../governance/reference-verification.md) confirms C322 an
 
 
 B04.5: use the [semantic acceptance protocol](ciiu-structural-audit.md) as canonical gate for every cross-release mapping. Conceptual acceptance is distinct from operational approval; quantitative splits require measure-specific allocation and reconciliation. All unreviewed mappings and eight historical recodings remain blocked. See [checkpoint 49](../governance/reference-verification.md). No phase authorization.
+
+
+B05.1: [checkpoint 50](../governance/reference-verification.md) revalidates IM-E02 totals and CIIU transition for REEM, establishment grain and resource-specific IM-E08 restrictions. 2024 definitive 1,196,545 enterprises vs 2025 semi-definitive 1,241,279; sales 205,107 vs 218,369 million constant 2018 USD; positions 2,931,610 vs 2,983,381. 2024 semi-definitive revision +123,021 and 2025 provisional revision +37,003 are not growth. BOIP use gate: candidate aggregate sector/territory denominators only after resource-specific rights review; enterprise and establishment grains separate; no SCVS population equivalence, individual linkage, commercial profiling or resale. Preserve reference year, release ID/status, coverage rule, CIIU release, geography basis, measure definition, unit/price base and deflator vintage. Missing sales is not zero; provisional and revised values not growth; registered positions not unique persons or total employment; establishment ENESEM fields not assumed complete. No physical file validation, key uniqueness, full dictionary or current 2025 terms review. B04 mapping quarantine unchanged.
