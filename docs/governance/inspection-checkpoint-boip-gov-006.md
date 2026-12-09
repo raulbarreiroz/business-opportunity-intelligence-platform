@@ -8,8 +8,8 @@ Frozen revision: 33508b41f2304c27107fd9272516595a0d7fcd57. Reviewer: ChatGPT. Sc
 | .agents/skills/customer-discovery/SKILL.md | reviewed | Pre-registration, privacy and synthetic storage checks; no contact. |
 | .agents/skills/documentation/SKILL.md | reviewed | Eight dimensions and source correspondence; missing explanations block. |
 | .agents/skills/naming-conventions/SKILL.md | reviewed | Task ID and type matching; no history rewrite. |
-| .agents/skills/opportunity-discovery/SKILL.md | pending | Not yet recorded |
-| .agents/skills/pull-request-workflow/SKILL.md | pending | Not yet recorded |
+| .agents/skills/opportunity-discovery/SKILL.md | reviewed | Gates before scoring; exact bounds and experimental calibration. |
+| .agents/skills/pull-request-workflow/SKILL.md | reviewed | Current CI, semantic review and owner approval. |
 | .agents/skills/session-handoff/SKILL.md | reviewed | No path coverage; add checkpoint. |
 | .agents/skills/task-execution/SKILL.md | reviewed | Knowledge gate present; add coverage. |
 | .github/ISSUE_TEMPLATE/task.yml | pending | Not yet recorded |
@@ -62,9 +62,9 @@ Frozen revision: 33508b41f2304c27107fd9272516595a0d7fcd57. Reviewer: ChatGPT. Sc
 | scripts/validate_governance.py | pending | Not yet recorded |
 | scripts/validate_naming.py | pending | Not yet recorded |
 | scripts/validate_swing_weighting.py | pending | Not yet recorded |
-| templates/business-hypothesis.md | pending | Not yet recorded |
-| templates/competitive-analysis.md | pending | Not yet recorded |
-| templates/customer-experiment.md | pending | Not yet recorded |
+| templates/business-hypothesis.md | reviewed | Evidence, falsifier, rights and version fields. |
+| templates/competitive-analysis.md | reviewed | Comparable alternatives, price dates and missing evidence. |
+| templates/customer-experiment.md | reviewed | Cohort, metric units, baseline, guards and missingness. |
 | templates/customer-interview.md | pending | Not yet recorded |
 | templates/customer-privacy-notice.md | pending | Not yet recorded |
 | templates/data-source-record.md | pending | Not yet recorded |
@@ -83,4 +83,4 @@ Frozen revision: 33508b41f2304c27107fd9272516595a0d7fcd57. Reviewer: ChatGPT. Sc
 | templates/task.yaml | pending | Not yet recorded |
 | templates/validation-report.md | pending | Not yet recorded |
 
-Coverage: 12/80 frozen paths. Semantic coverage incomplete. Next: remaining two skills, templates and other domains. Batch 2: five full skill reads at frozen revision; no new gaps requiring skill changes identified; semantic matrix still pending. New/changed artifacts require final diff review.
+Coverage: 17/80 frozen paths. Semantic coverage incomplete. Next: remaining templates starting customer-interview.md, then other domains. Batch 3: five complete reads; all ten frozen skills now reviewed. Batch 2: five full skill reads at frozen revision; no new gaps requiring skill changes identified; semantic matrix still pending. New/changed artifacts require final diff review.
