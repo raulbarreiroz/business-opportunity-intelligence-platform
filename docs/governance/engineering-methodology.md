@@ -1,4 +1,4 @@
-# Human–AI Engineering Framework (HAEF) v1.0.0
+# Human–AI Engineering Framework (HAEF) v1.1.0
 Internal, provider-neutral methodology; not an industry standard. Human-directed, AI-assisted, specification-driven, evidence-based and reproducibly validated. Model outputs are not assumed deterministic.
 
 ## Principles
@@ -28,3 +28,6 @@ Reference correspondence: Agile, Kanban and TDD descriptions are bounded by REF-
 SDD and ADR references REF-011/012 and RFC distinction REF-013: see [reference verification](reference-verification.md). Internal RFC proposals are not IETF publications; no Spec Kit adoption implied.
 
 Security integration, context retrieval and human oversight are supported by REF-016–018; FDE customer proximity is partially supported by REF-019. Bounded pilots and measured outcomes remain BOIP objectives, not a universal role definition. See [reference verification](reference-verification.md).
+
+## Resilient incremental execution
+HAEF adopts adaptive batching, tool budget management, content-identity-based review reuse, checkpoint/resume, idempotent retries and fail-safe execution as local engineering principles. Apply the [repository inspection protocol](repository-inspection-protocol.md) proportionally to code, data and documentation tasks. Unknown tool capacity is a constraint, not a numeric assumption; evidence and authorization gates are unchanged. No productivity improvement is asserted without measurement.

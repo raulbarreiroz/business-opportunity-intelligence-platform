@@ -26,3 +26,6 @@ At steps 1–3 plan and maintain the explanation inventory; at steps 5–7 revie
 For multi-batch repository audits, apply the [repository inspection protocol](repository-inspection-protocol.md), including frozen scope, durable checkpoints and invalidation of changed evidence.
 
 GitHub Flow and Actions conceptual references: REF-009–010 in [reference verification](reference-verification.md). Local mandatory gates remain unchanged.
+
+## Tool-constrained execution
+Apply adaptive batching and tool-budget rules in the [repository inspection protocol](repository-inspection-protocol.md) to multi-step work, not only audits. Separate bounded retrieval from persistence, reserve mutation/readback capacity, reconcile ambiguous writes before retry, and record last confirmed remote HEAD. No tool limit waives evidence, CI or authorization gates.
