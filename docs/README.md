@@ -7,3 +7,8 @@ Context: [project](context/project-context.md), [technical](context/technical-co
 - [Project Charter](governance/project-charter.md)
 - [Product Vision and Commercialization](business/product-vision.md)
 - [Phase 00B plan](roadmap/phase-00b-business-discovery.md)
+
+- [Business Research Framework](business/business-research-framework.md)
+- [Research Methodologies](business/research-methodologies.md)
+- Research templates: [report](../templates/research-report.md), [evidence](../templates/evidence-record.md), [market analysis](../templates/market-analysis.md)
+- [Business research skill](../.agents/skills/business-research/SKILL.md)

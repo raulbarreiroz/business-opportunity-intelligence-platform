@@ -1,7 +1,7 @@
 # BOIP Project Handbook
 A living explanatory guide, not a substitute for binding policies or actual repository state. Read the [index](README.md) for canonical records.
 ## 1. Project overview
-BOIP is intended to discover, validate and develop business opportunities in Ecuador using data, business research, software and AI. It also serves as an FDE learning portfolio. The initial additional budget is zero; income and pilot outcomes are goals, not achieved results. The charter is the next business deliverable.
+BOIP is intended to discover, validate and develop business opportunities in Ecuador using data, business research, software and AI. It also serves as an FDE learning portfolio. The initial additional budget is zero; income and pilot outcomes are goals, not achieved results. The charter was integrated in PR #4.
 ## 2. Business foundations
 Start with economic and industry context, company economics, value chains and customer problems. Public financial signals generate hypotheses, not proof of demand. Interviews and willingness-to-pay evidence precede product investment. Porter, Lean Startup, Jobs to Be Done and business model analysis are candidate frameworks.
 ## 3. Engineering methodology
@@ -38,3 +38,6 @@ Reference starting points: [Diátaxis](https://diataxis.fr/), [arc42](https://ar
 
 ## Product vision and commercialization
 The [Project Charter](governance/project-charter.md) and [Product Vision](business/product-vision.md) define BOIP as an internal opportunity engine with an explicit independent commercial product option. Separate solutions may also emerge. Commercial readiness requires customer evidence, lawful reuse, viable economics and security; proposed modules and stack are not implemented. See [phase 00B plan](roadmap/phase-00b-business-discovery.md).
+
+## Business research framework
+The [research framework](business/business-research-framework.md) connects macro, industry, company, customer and commercial questions to evidence and decisions for both product paths. [Methodologies](business/research-methodologies.md) explain selection and limitations. Reusable templates and the business-research skill support repeatability; synthetic examples are not market evidence. Branch protection is deferred by owner, not enabled.
