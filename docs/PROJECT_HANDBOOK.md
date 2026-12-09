@@ -47,3 +47,6 @@ See [phase 00A review](governance/phase-00a-review.md) and [technical debt regis
 
 ## Data source catalog
 The [catalog](business/data-sources-catalog.md) documents seven candidate publishers and acquisition gates. SCVS official CSV downloads take precedence over HTML scraping. No ingestion or commercial clearance yet.
+
+## Opportunity discovery
+The [framework](business/opportunity-discovery-framework.md) defines versioned weighted scoring, eligibility gates, uncertainty bounds and sensitivity. It prioritizes research, not validated commercial outcomes. The future engine is not implemented.
