@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-006
 title: Business Research Framework
-version: 1.0.0
+version: 1.1.0
 status: proposed
 type: framework
 owner: repository-maintainer
@@ -37,3 +37,6 @@ A: hypothesis that analysts pay for faster company comparisons. Unknown: current
 B: hypothetical revenue rises from 100 to 120 units and operating profit falls from 20 to 18; margin falls from 20% to 15%. Observation only within synthetic data; possible explanations include input prices, product mix or inefficient processes. Hypothesis: a specific administrative bottleneck increases cost; test with process evidence and buyer interviews. Decision: investigate, not build automation. Neither example is Ecuador market evidence.
 ## Traceability, validation and handoff
 Link objective → question → evidence → hypothesis → experiment → decision → future requirement/task. Use unique stable record IDs within each research report and qualify with report ID; no new global naming policy. Keep private interview material out of public GitHub; publish only safe aggregates. Review templates and skill against both synthetic paths, verify links and governance CI. Structural CI cannot establish research accuracy. Next T003 Industry Map; T004 source catalog, T005 scoring, T006 hypothesis matrix, T007 customer discovery, T008 synthesis. See [phase plan](../roadmap/phase-00b-business-discovery.md).
+
+## Analytical foundations
+Operating margin is operating profit divided by revenue for the same period and accounting scope, multiplied by 100 for percent; undefined when revenue is zero. In the synthetic example 20/100 = 20%, 18/120 = 15%, a decline of five percentage points (25% relative decline). Revenue growth is (120-100)/100 = 20%. Neither ratio identifies a causal mechanism. Compare consistent accounting definitions and inspect costs and process evidence before attributing changes. Independent corroboration requires distinct underlying observations, not multiple articles reproducing one filing. Evidence adequacy is question-specific; missing evidence remains unknown rather than a zero score. These calculations are illustrative, not a company analysis.

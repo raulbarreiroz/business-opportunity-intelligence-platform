@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-004
 title: BOIP Product Vision and Commercialization Options
-version: 1.0.0
+version: 1.1.0
 status: proposed
 type: product-vision
 owner: repository-maintainer
@@ -56,3 +56,6 @@ Test subscription tiers, one-off reports, research-as-a-service, enterprise lice
 Public availability does not establish commercial reuse rights. Track source terms, attribution, redistribution and retention restrictions before ingestion or sale. Keep private interviews, customer data, credentials and restricted datasets outside the public repository. Review licensing, intellectual property and whether a separate commercial repository or service is needed before external release; no license or repository split is decided here.
 ## Evidence and decision gates
 Record source/date/limitations, interview evidence without personal identifiers, experiment design, outcome, willingness to pay, cost model and decision. Use [charter](../governance/project-charter.md) objectives and [roadmap](../roadmap/roadmap.md). No market research, data ingestion, application, pilot, revenue or product-market fit is claimed. The vision is owner-directed planning, not external market evidence.
+
+## Candidate technology and commercial tradeoffs
+Python supports data processing, SQL declarative relational queries, PostgreSQL relational constraints and transactions, and Jupyter exploratory reproducible analysis when execution order and inputs are controlled. A notebook or manual report avoids premature web infrastructure; FastAPI would expose typed API interfaces, Next.js and TypeScript support a web interface, Tailwind and shadcn/ui styling and components, and ECharts interactive charts. Pytest and Playwright would test Python behavior and browser workflows respectively; Docker could package runtime dependencies. MCP would standardize selected tool interfaces only if integration needs justify its security and operational overhead. None is an approved dependency or implemented architecture. Compare simpler scripts, SQL views and static reports before adding services. Subscription requires repeat value and ongoing support; one-off reports test discrete demand; research services trade scalability for direct learning; licensing adds contractual and rights obligations. Compare contribution after delivery costs and owner time using the customer discovery framework, not hypothetical revenue alone. Selection requires validated requirements, zero-budget feasibility and an approved decision record.
