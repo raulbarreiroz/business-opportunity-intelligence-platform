@@ -52,13 +52,13 @@ Frozen revision: 33508b41f2304c27107fd9272516595a0d7fcd57. Reviewer: ChatGPT. Sc
 | docs/governance/retrospective-knowledge-audit.md | reviewed | Explicit incomplete historical coverage. |
 | docs/governance/technical-debt.md | reviewed | Seven tracked debts; bounded validator limitations remain explicit; no closure by intent. |
 | docs/governance/traceability-standard.md | reviewed | Stable identifiers and evidence chain; add worked trace and distinction between linkage and proof. |
-| docs/governance/working-agreements.md | pending | Not yet recorded |
-| docs/roadmap/phase-00b-business-discovery.md | pending | Not yet recorded |
-| docs/roadmap/roadmap.md | pending | Not yet recorded |
-| scripts/governance-required.txt | pending | Not yet recorded |
+| docs/governance/working-agreements.md | reviewed | Autonomy A0–A5 and consequential approvals explicit; routine scope bounded. |
+| docs/roadmap/phase-00b-business-discovery.md | reviewed | Eight deliverables and evidence-based exit; owner phase01 approval separate. |
+| docs/roadmap/roadmap.md | reviewed | Nine phases, no guaranteed dates or revenue; two commercial paths. |
+| scripts/governance-required.txt | reviewed | 79 frozen mandatory paths, excludes gitignore; new artifacts require manifest update. |
 | scripts/test_validate_governance.py | pending | Not yet recorded |
 | scripts/test_validate_naming.py | pending | Not yet recorded |
-| scripts/test_validate_swing_weighting.py | pending | Not yet recorded |
+| scripts/test_validate_swing_weighting.py | reviewed | One unittest delegates exact fixture assertions to verify; not production engine coverage. |
 | scripts/validate_governance.py | pending | Not yet recorded |
 | scripts/validate_naming.py | pending | Not yet recorded |
 | scripts/validate_swing_weighting.py | pending | Not yet recorded |
@@ -83,7 +83,7 @@ Frozen revision: 33508b41f2304c27107fd9272516595a0d7fcd57. Reviewer: ChatGPT. Sc
 | templates/task.yaml | reviewed | Structured scope, approval, checks and knowledge fields. |
 | templates/validation-report.md | reviewed | Exact tested revision, actual checks and separate semantic review. |
 
-Coverage: 57/80 frozen paths. Semantic coverage incomplete. Next: remaining templates starting customer-interview.md, then other domains. Batch 3: five complete reads; all ten frozen skills now reviewed. Batch 2: five full skill reads at frozen revision; no new gaps requiring skill changes identified; semantic matrix still pending. New/changed artifacts require final diff review.
+Coverage: 62/80 frozen paths. Semantic coverage incomplete. Next: remaining templates starting customer-interview.md, then other domains. Batch 3: five complete reads; all ten frozen skills now reviewed. Batch 2: five full skill reads at frozen revision; no new gaps requiring skill changes identified; semantic matrix still pending. New/changed artifacts require final diff review.
 
 Batch 4: five full template reads; next evidence-record.md. No additional template gaps identified in this batch.
 
@@ -98,3 +98,5 @@ Batch 8: seven complete context/index/ADR reads. State reconciliation remains PR
 Batch 9: five complete governance reads. Next naming conventions, phase review, charter, debt and traceability.
 
 Batch 10: five complete governance reads. Next working agreements, roadmaps and scripts.
+
+Batch 11: five complete reads. Next remaining five validator/test scripts, then business documents.
