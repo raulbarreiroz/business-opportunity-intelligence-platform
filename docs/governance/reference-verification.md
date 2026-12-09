@@ -140,3 +140,13 @@ Reviewer ChatGPT, 2026-12-09; register and industry map read at efbfa312d3654e64
 
 ## Checkpoint 12 — supplied classifier comparison
 2026-12-09. REF-039: two user-supplied workbooks inspected locally; structural counts reproduced, hashes and limitations recorded in [CIIU structural audit](../business/ciiu-structural-audit.md). Supported for file-specific observations only; official provenance, rights and semantic concordance unverified. 39 registered records. No raw files published.
+
+## Checkpoint 13 — macroeconomic vintage and resource-specific rights
+2026-12-09, reviewer ChatGPT. Direct source text retrieved and inspected in this increment.
+| ID | Source / locator | Disposition |
+|---|---|---|
+| REF-040 | BCE [Q4 2024 national accounts report](https://contenido.bce.fin.ec/documentos/informacioneconomica/cuentasnacionales/trimestrales/Informe_CNTIVTrim2024.pdf), pp.2,7 | Supported: preliminary annual 2024 real GDP contraction 2.0%; document reproduction permitted with source attribution. Other industry rates and quarterly contributions not checked in this increment. No blanket dataset license inferred. |
+| REF-041 | World Bank [NV.SRV.TOTL.ZS Ecuador](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=EC), indicator metadata | Supported: services value added as percentage of GDP, CC BY 4.0, displayed series coverage 1960–2025. Numeric observations not exposed in retrieved text; 57.0% remains unverified. |
+| REF-042 | World Bank [Terms and Conditions](https://www.worldbank.org/ext/en/legal/terms-conditions), notice July 25 2025 and specific-materials clauses | Supported: dataset-specific terms distinguished from general materials; general materials subject to commercial restrictions absent permission. Dataset-specific terms and third-party exceptions still require review. |
+
+42 registered records, not 42 fully verified claims. No raw acquisition. Earlier source evidence and CIIU local execution claims require independently reproducible evidence before final acceptance. Remaining IM-E03, IM-E06 industry rates/contributions, IM-E07 numerical WDI/UN, IM-E08–09 specific rights and dataset terms remain open. No phase 01 authorization.

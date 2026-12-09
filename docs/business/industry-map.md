@@ -77,3 +77,6 @@ REF-034–036 in [reference verification](../governance/reference-verification.m
 REF-034 update and REF-037–038 in [reference verification](../governance/reference-verification.md): indexed official text recovered despite failed direct opens. CIIU 4.1 cover dated July 2023; exact metadata confirms main activity and blank labels T/X/Z, not zero counts. Establishment file has 1,465,933 records and 17 variables; documentation sample 146,682 records. Separate enterprise/local-unit identifiers are candidate keys, not validated uniqueness or join contracts. Rural parish is not publishable. Full concordance and original catalog 1103 remain unverified. No raw data downloaded.
 
 PR15 structural comparison of supplied classifiers: [CIIU structural audit](ciiu-structural-audit.md). Cross-version joins remain blocked pending semantic mapping.
+
+## PR15 macro and rights increment
+REF-040–042 in [reference verification](../governance/reference-verification.md), directly consulted 2026-12-09: BCE preliminary 2024 real GDP change -2.0% and document-specific reproduction with attribution; WDI services indicator CC BY 4.0, numeric value not recovered; World Bank general terms distinguish datasets from other materials. Do not infer blanket commercial clearance. Preserve release vintage and resource-specific rights. Remaining numerical and rights claims pending.
