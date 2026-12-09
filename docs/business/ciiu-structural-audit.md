@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-024
 title: CIIU Structural Audit
-version: 1.0.3
+version: 1.0.4
 status: proposed
 type: report
 owner: repository-maintainer
@@ -65,3 +65,20 @@ Actual search results inspected 2026-12-09: INEC SIN https://aplicaciones2.ecuad
 | G4641.32 | G4641.34 | Official 4.1 printed p120 PDF index page115 source code: wholesale fur-bearing leather articles; target not established | 1:1 candidate only | Unvalidated |
 
 See [checkpoint 46](../governance/reference-verification.md). Require both version-specific definitions and reviewed cardinality before acceptance.
+
+
+## Checkpoint 47 — B04.3 individual search follow-up
+2026-12-09; parent d359c2d0f5346febe1472bf8142df3b574f7cd53; Governance CI 48402173932 success. Actual web batch of 16 individual exact-code searches restricted to ecuadorencifras.gob.ec returned official 4.0 origin evidence for all eight (SIN correspondence or CPC technical sheets). No target definition retrieved; absence from results is not proof of nonexistence. CPC links are product correspondences, not cross-version activity mappings. No full inclusion/exclusion comparison. G4641.32 has matching scope in official [4.0 PDF](https://www.ecuadorencifras.gob.ec/wp-content/uploads/downloads/2022/05/ciiu-1.pdf#page=121) and [4.1 PDF](https://aplicaciones2.ecuadorencifras.gob.ec/SIN/descargas/ciiu1.pdf#page=115), with class-level exclusion G4649.94 observed in both. This challenges the local recoding but does not authenticate v2. C2220.3 parent and C2220.30 child require separate validation. [4.0 CPC correspondence PDF](https://aplicaciones2.ecuadorencifras.gob.ec/SIN/descargas/ciiu4-cpc2.pdf#page=274) also explicitly lists C322 and C3220; this is preliminary evidence for B04.4, not a repair authorization.
+
+| Origin 4.0 | Local target | Origin scope (paraphrase) | Official evidence | CPC 2.0 | Disposition |
+|---|---|---|---|---|---|
+| C1430.03 | C1430.04 | Knitwear contract support | [INEC](https://aplicaciones2.ecuadorencifras.gob.ec/SIN/co_apo_manufactura.php?id=88223.00.00) | 88223.00.00 | Target unverified; 1:1 candidate only |
+| C1512.03 | C1512.04 | Luggage and handbag manufacturing support | [INEC](https://aplicaciones2.ecuadorencifras.gob.ec/SIN/co_apo_manufactura.php?id=88232.00.00) | 88232.00.00 | Target unverified; 1:1 candidate only |
+| C1520.03 | C1520.06 | Footwear manufacturing support | [INEC](https://aplicaciones2.ecuadorencifras.gob.ec/SIN/resul_correspondencia.php?ciiu=12&id=C1520.03) | 88233.00.00 | Target unverified; 1:1 candidate only |
+| C2220.3 | C2220.4 | Plastic manufacturing support parent category | [INEC](https://aplicaciones2.ecuadorencifras.gob.ec/SIN/resul_correspondencia.php?ciiu=12&id=C2220.3) | None listed | Target unverified; 1:1 candidate only |
+| C2220.30 | C2220.40 | Contract plastic manufacturing support | [INEC](https://aplicaciones2.ecuadorencifras.gob.ec/SIN/resul_correspondencia.php?ciiu=12&id=C2220.30) | 88520.00.00; 89200.00.01–04 | Target unverified; 1:1 candidate only |
+| C3211.06 | C3211.08 | Jewelry manufacturing support including engraving | [INEC](https://aplicaciones2.ecuadorencifras.gob.ec/SIN/resul_correspondencia.php?ciiu=12&id=C3211.06) | 88902.00.00 | Target unverified; 1:1 candidate only |
+| C3212.02 | C3212.03 | Imitation jewelry manufacturing support | [INEC](https://aplicaciones2.ecuadorencifras.gob.ec/SIN/resul_correspondencia.php?ciiu=12&id=C3212.02) | 88903.00.00 | Target unverified; 1:1 candidate only |
+| G4641.32 | G4641.34 | Wholesale fur-bearing leather articles | [INEC](https://aplicaciones2.ecuadorencifras.gob.ec/SIN/resul_correspondencia.php?ciiu=12&id=G4641.32) | 61156.00.01 | Target unverified; 1:1 candidate only |
+
+8/8 origin definitions supported, 0/8 targets supported, 0/8 semantic equivalences accepted. All mappings quarantined. REF-034/039 remain scoped; TD-003/005 open. No dataset acquisition, merge or deployment. CI pending.
