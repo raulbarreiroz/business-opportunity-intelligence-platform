@@ -1,14 +1,14 @@
 ---
 id: BOIP-DOC-023
 title: External Reference Verification and State Reconciliation
-version: 0.1.1
+version: 0.1.2
 status: proposed
 type: review
 owner: repository-maintainer
 ---
 # External reference verification and state reconciliation
 
-**Current reliance gate: checkpoint 40, with scoped REF-042/043 supersession in checkpoint 41.** Inventory contains 46 IDs; historical support labels are not independent verification. Operational reliance remains blocked pending claim-specific evidence.
+**Current reliance gate: checkpoint 40, with scoped REF-042/043 supersession in checkpoint 41 and REF-044 in checkpoint 42.** Inventory contains 46 IDs; historical support labels are not independent verification. Operational reliance remains blocked pending claim-specific evidence.
 
 **Historical evidence correction (checkpoint 34; see checkpoint 40 for current reliance gate):** Earlier consultation assertions in checkpoints 2–33 are not sufficient evidence of actual retrieval. Unless explicitly revalidated from observed source output in checkpoint 34 or later, external claims remain UNVERIFIED for reliance, regardless of historical labels. This includes checkpoint 33 itself. Historical entries are preserved for audit, not endorsement. Local workbook reproduction and actual Git/CI evidence are separate. Critical operational prerequisites remain blocked; this correction does not waive PR acceptance or owner authorization.
 Task BOIP-GOV-007; owner-approved start of PR15. Frozen master dfdd0acaef468bb5aa8215bdf0220f1b808c235a, 83 tracked paths. Reviewer ChatGPT. Apply BOIP-DOC-020 and BOIP-DOC-022. No paid services, data acquisition, outreach, legal certification or phase01 execution.
@@ -401,3 +401,7 @@ Canonical reliance correction: all historical supported/checked labels in this r
 - REF-042 supported for general policy: https://www.worldbank.org/ext/en/legal/terms-conditions , notice July 25 2025, lines 159–170 (specific terms incorporated; other materials restricted to noncommercial use, derivative/commercial use requires written consent), 261–275 (API conditions and reasonable request volume). Session locator turn902005view0.
 - REF-043 supported for general dataset policy: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets , Description 118–120 (precedence and derived presentations), Licenses 156–165 (default CC BY 4.0, additional dispute resolution, attribution and downstream acknowledgment, API access), Exceptions 204–207 (third-party metadata restrictions), Other 274–276 (amendments). Session locator turn902005view1; edition date not established. Session locators are not permanent URLs.
 These scoped dispositions supersede checkpoint 40 for REF-042/043 only. P0 resource-specific clearance remains blocked. Record exact resource, provider, version, terms, exceptions, attribution and intended use before approval. No data acquisition, API execution, legal certification or phase authorization. TD-003/005 open. Next B02 REF-044; canonical DS-007 and IM-E10 reconciliation required; current CI pending.
+
+
+## Checkpoint 42 — B02 statistical confidentiality
+2026-12-09; parent 2bdc24ea57642b51777bf4ca4d8ce70ce97f6ed9; Governance CI 48398281281 completed success. Actual source outputs observed in this execution: INEC-hosted [Ley de Estadistica](https://www.ecuadorencifras.gob.ec/wp-content/descargas/Censo_poblacion_y_vivienda/DIJU_Ley%2Bde%2BEstadistica.pdf#page=7), Decreto Supremo 323, RO 82, 7 May 1976, art.21 (turn808011search7, turn965166view0); individual statistical/census information reserved and purpose restricted; disclosure limited to impersonal summaries and totals. [ENESEM 2024 Manual del encuestador](https://www.ecuadorencifras.gob.ec/documentos/web-inec/Estadisticas_Economicas/Encuesta_Estructural_Empresarial/2024/2024_ENESEM_Manual_Entrevistador_Critica.pdf#page=18), April 2025, printed pp.18–20, confidentiality and access roles (turn965166view1, lines 721–744, 758–765, 817–819), corroborates institutional application. REF-044 supported for scoped statutory text and manual; supersedes CP40 historical disposition for this claim only. Current consolidated legal status not certified; no specific dataset access or commercial license established. No extrapolation to SCVS. BOIP gate: block restricted individual records and reidentification; public aggregates are candidates only; review exact access terms, permitted purposes, disclosure risk and reuse rights before authorization, including anonymized microdata. Canonical targets DS-002 and IM-E08; TD-003/005 open. No acquisition, deployment or phase authorization. Next B03 REF-045/046; new CI pending.
