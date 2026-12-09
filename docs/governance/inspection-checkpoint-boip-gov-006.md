@@ -286,3 +286,93 @@ Reviewer ChatGPT; source revision 815a4027405226e30e7aaaff0dab77428b94da9c.
 | K35 Debt and residual risk governance | [debt](technical-debt.md) | A/N/N/A/A/A/A/A | Priorities categorical, closure evidence required, TD-001/003/005/006/007/008 unresolved. No quantitative risk score or automated debt engine. |
 
 Inventory reconciliation: frozen 80 blobs, 80 recorded reviewed rows; missing paths: ; current 83 blobs. Added since freeze: docs/governance/inspection-checkpoint-boip-gov-006.md, docs/governance/repository-inspection-protocol.md, templates/inspection-checkpoint.md. PR diff 35 paths. CI check 148445352034 success for source revision. The 35-item ledger supersedes preliminary category labels as significant-item review; final acceptance still requires checking remaining changed artifacts and ledger consistency. No claim that all individual templates were re-read in this increment.
+
+## Final ledger consistency and path correspondence
+Reviewed revision 3b88000956fd27f25cafc4313e02c1c68dc4558f; 35 unique items, 280 dispositions: 244 A, 36 N, zero O. These are documentation dispositions, not operational tests. The following path-to-item index is a navigation crosswalk based on the frozen inspection and canonical ledger, not a second independent semantic review of each file. Historical batch next-step notes are superseded by later increments. The preliminary category matrix is retained only as historical working notes.
+| Current path | Related significant items |
+|---|---|
+| .agents/skills/business-hypotheses/SKILL.md | K31 |
+| .agents/skills/business-research/SKILL.md | K13–16 |
+| .agents/skills/context-loading/SKILL.md | K02 |
+| .agents/skills/customer-discovery/SKILL.md | K25–28 |
+| .agents/skills/documentation/SKILL.md | K07,K34 |
+| .agents/skills/naming-conventions/SKILL.md | K09 |
+| .agents/skills/opportunity-discovery/SKILL.md | K20–24 |
+| .agents/skills/pull-request-workflow/SKILL.md | K01 |
+| .agents/skills/session-handoff/SKILL.md | K02 |
+| .agents/skills/task-execution/SKILL.md | K07,K34 |
+| .github/ISSUE_TEMPLATE/task.yml | K07,K34 |
+| .github/PULL_REQUEST_TEMPLATE.md | K07,K34 |
+| .github/workflows/governance-ci.yml | K04,K10 |
+| .gitignore | K04,K28 |
+| AGENTS.md | K01,K02,K12 |
+| CONTRIBUTING.md | K01 |
+| README.md | K11,K32 |
+| docs/PROJECT_HANDBOOK.md | K07,K34 |
+| docs/README.md | K07,K34 |
+| docs/architecture/decisions/ADR-0001-ci-first.md | K04,K10 |
+| docs/business/business-hypotheses-matrix.md | K31 |
+| docs/business/business-research-framework.md | K13–16 |
+| docs/business/customer-discovery-framework.md | K25–28 |
+| docs/business/customer-discovery-privacy.md | K25–28 |
+| docs/business/customer-experiment-matrix.md | K25–28 |
+| docs/business/data-sources-catalog.md | K18–19 |
+| docs/business/discovery-report.md | K30 |
+| docs/business/industry-map.md | K17 |
+| docs/business/opportunity-discovery-framework.md | K20–24 |
+| docs/business/product-vision.md | K29 |
+| docs/business/research-methodologies.md | K13–16 |
+| docs/business/strategy-profiles.md | K20–24 |
+| docs/business/swing-weighting.md | K20–24 |
+| docs/context/constraints.md | K12 |
+| docs/context/project-context.md | K33 |
+| docs/context/project-state.md | K33 |
+| docs/context/technical-context.md | K33 |
+| docs/governance/development-workflow.md | K01 |
+| docs/governance/documentation-standard.md | K07,K34 |
+| docs/governance/engineering-explanation-standard.md | K07,K34 |
+| docs/governance/engineering-methodology.md | K01 |
+| docs/governance/governance-validation.md | K05 |
+| docs/governance/inspection-checkpoint-boip-gov-006.md | K06 |
+| docs/governance/knowledge-management.md | K02 |
+| docs/governance/naming-conventions.md | K09 |
+| docs/governance/phase-00a-review.md | K35 |
+| docs/governance/project-charter.md | K11 |
+| docs/governance/quality-gates.md | K12 |
+| docs/governance/repository-inspection-protocol.md | K06 |
+| docs/governance/retrospective-knowledge-audit.md | K06,K34 |
+| docs/governance/technical-debt.md | K35 |
+| docs/governance/traceability-standard.md | K03 |
+| docs/governance/working-agreements.md | K08 |
+| docs/roadmap/phase-00b-business-discovery.md | K32 |
+| docs/roadmap/roadmap.md | K32 |
+| scripts/governance-required.txt | K05 |
+| scripts/test_validate_governance.py | K05 |
+| scripts/test_validate_naming.py | K05 |
+| scripts/test_validate_swing_weighting.py | K20–24 |
+| scripts/validate_governance.py | K05 |
+| scripts/validate_naming.py | K05 |
+| scripts/validate_swing_weighting.py | K20–24 |
+| templates/business-hypothesis.md | K31 |
+| templates/competitive-analysis.md | K25–28 |
+| templates/customer-experiment.md | K25–28 |
+| templates/customer-interview.md | K25–28 |
+| templates/customer-privacy-notice.md | K25–28 |
+| templates/data-source-record.md | K18–19 |
+| templates/decision-record.md | K07,K34 |
+| templates/document.md | K07,K34 |
+| templates/evidence-record.md | K13–16 |
+| templates/explanation.md | K07,K34 |
+| templates/handoff.md | K02 |
+| templates/implementation-plan.md | K07,K34 |
+| templates/inspection-checkpoint.md | K06 |
+| templates/market-analysis.md | K13–16 |
+| templates/opportunity-assessment.md | K20–24 |
+| templates/pricing-validation.md | K25–28 |
+| templates/research-report.md | K13–16 |
+| templates/rfc.md | K07,K34 |
+| templates/specification.md | K07,K34 |
+| templates/task.yaml | K07,K34 |
+| templates/validation-report.md | K07,K34 |
+
+All 83 current paths mapped. Prior CI check 148446453142 successful. Final report and this crosswalk require current revision CI and read-back; no merge authorization. External source verification and actual implementation remain out of scope.
