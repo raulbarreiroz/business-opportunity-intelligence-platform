@@ -39,12 +39,12 @@ Frozen revision: 33508b41f2304c27107fd9272516595a0d7fcd57. Reviewer: ChatGPT. Sc
 | docs/context/project-context.md | reviewed | Both paths require validation; no premature implementation. |
 | docs/context/project-state.md | reviewed | T008 stale proposed status; PR15 reconciliation explicitly pending. |
 | docs/context/technical-context.md | reviewed | Candidate stack distinct from implemented standard-library CI. |
-| docs/governance/development-workflow.md | pending | Not yet recorded |
-| docs/governance/documentation-standard.md | pending | Not yet recorded |
+| docs/governance/development-workflow.md | reviewed | CI-first lifecycle, current revision and authorization; link inspection protocol. |
+| docs/governance/documentation-standard.md | reviewed | Diataxis, arc42, C4, contracts and alternatives explained; external verification PR15. |
 | docs/governance/engineering-explanation-standard.md | reviewed | Eight dimensions defined; source verification separate. |
-| docs/governance/engineering-methodology.md | pending | Not yet recorded |
-| docs/governance/governance-validation.md | pending | Not yet recorded |
-| docs/governance/knowledge-management.md | pending | Not yet recorded |
+| docs/governance/engineering-methodology.md | reviewed | SDD, TDD, HAEF, FDE and limitations explained; no productivity claim. |
+| docs/governance/governance-validation.md | reviewed | Algorithms, complexity, test scope and limitations explained; verify against scripts in later batch. |
+| docs/governance/knowledge-management.md | reviewed | Authority distinctions, canonical links and supersession; add inspection recovery linkage. |
 | docs/governance/naming-conventions.md | pending | Not yet recorded |
 | docs/governance/phase-00a-review.md | pending | Not yet recorded |
 | docs/governance/project-charter.md | pending | Not yet recorded |
@@ -83,7 +83,7 @@ Frozen revision: 33508b41f2304c27107fd9272516595a0d7fcd57. Reviewer: ChatGPT. Sc
 | templates/task.yaml | reviewed | Structured scope, approval, checks and knowledge fields. |
 | templates/validation-report.md | reviewed | Exact tested revision, actual checks and separate semantic review. |
 
-Coverage: 47/80 frozen paths. Semantic coverage incomplete. Next: remaining templates starting customer-interview.md, then other domains. Batch 3: five complete reads; all ten frozen skills now reviewed. Batch 2: five full skill reads at frozen revision; no new gaps requiring skill changes identified; semantic matrix still pending. New/changed artifacts require final diff review.
+Coverage: 52/80 frozen paths. Semantic coverage incomplete. Next: remaining templates starting customer-interview.md, then other domains. Batch 3: five complete reads; all ten frozen skills now reviewed. Batch 2: five full skill reads at frozen revision; no new gaps requiring skill changes identified; semantic matrix still pending. New/changed artifacts require final diff review.
 
 Batch 4: five full template reads; next evidence-record.md. No additional template gaps identified in this batch.
 
@@ -94,3 +94,5 @@ Batch 6: seven complete template reads; all 20 frozen templates reviewed. Next r
 Batch 7: six complete root/configuration reads. Next handbook, index, ADR and business records.
 
 Batch 8: seven complete context/index/ADR reads. State reconciliation remains PR15. Next governance and business documents.
+
+Batch 9: five complete governance reads. Next naming conventions, phase review, charter, debt and traceability.
