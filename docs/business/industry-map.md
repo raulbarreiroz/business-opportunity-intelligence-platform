@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-010
 title: Ecuador Industry Map
-version: 1.2.13
+version: 1.2.14
 status: proposed
 type: research
 owner: repository-maintainer
@@ -91,3 +91,6 @@ B01 (2026-12-09): [checkpoint 41](../governance/reference-verification.md) reval
 
 
 B02 (2026-12-09): [checkpoint 42](../governance/reference-verification.md) supports IM-E08 statutory confidentiality only, from INEC-hosted Article 21 and ENESEM manual. Published impersonal aggregates are candidates, not automatically licensed for commercial reuse. Exact REEM catalog access terms remain unverified in this increment; no restricted microdata acquisition, reidentification or individual linkage. No inference about SCVS rights or current consolidated statute.
+
+
+B03 privacy boundary: [checkpoint 43](../governance/reference-verification.md) distinguishes corporate identifiers from natural-person information and conditional anonymity. Prefer aggregate sector analytics; BOIP proposed gate: classify legal-entity versus identifiable natural-person fields; exclude unnecessary personal fields by default; record purpose, lawful basis, source, notice obligations, retention and deletion, rights-request workflow, risk/security review and owner approval before processing. Public professional contacts are limited by art.2 scope; public access is not blanket permission. Pseudonymization is not proof of anonymity. Block personal profiling, linkage and outreach pending specific legal review, including applicable SPDP secondary rules. No processing authorized. No personal scoring or enrichment authorized.
