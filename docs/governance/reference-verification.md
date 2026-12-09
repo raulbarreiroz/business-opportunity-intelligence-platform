@@ -137,3 +137,6 @@ Reviewer ChatGPT, 2026-12-09; register and industry map read at efbfa312d3654e64
 | REF-038 | INEC [REEM 2025 provisional catalog](https://anda.inec.gob.ec/anda5/index.php/catalog/1314), abstract, universe and release notes | Supported: formal-sector scope, administrative sources, provisional 2025 without sales, 2024 semi-definitive RIMPE undercoverage and definitive recovery. Not a license clearance or proof of comparable individual records. |
 
 38 unique records; one updated and two new. Indexed source text inspected; direct access limitation retained. No acquisition. Full concordance, IM-E03 numeric shares, remaining macro and rights claims pending. Earlier evidence caveats retained.
+
+## Checkpoint 12 — supplied classifier comparison
+2026-12-09. REF-039: two user-supplied workbooks inspected locally; structural counts reproduced, hashes and limitations recorded in [CIIU structural audit](../business/ciiu-structural-audit.md). Supported for file-specific observations only; official provenance, rights and semantic concordance unverified. 39 registered records. No raw files published.

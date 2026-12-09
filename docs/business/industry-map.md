@@ -75,3 +75,5 @@ REF-034–036 in [reference verification](../governance/reference-verification.m
 
 ## PR15 classification retry
 REF-034 update and REF-037–038 in [reference verification](../governance/reference-verification.md): indexed official text recovered despite failed direct opens. CIIU 4.1 cover dated July 2023; exact metadata confirms main activity and blank labels T/X/Z, not zero counts. Establishment file has 1,465,933 records and 17 variables; documentation sample 146,682 records. Separate enterprise/local-unit identifiers are candidate keys, not validated uniqueness or join contracts. Rural parish is not publishable. Full concordance and original catalog 1103 remain unverified. No raw data downloaded.
+
+PR15 structural comparison of supplied classifiers: [CIIU structural audit](ciiu-structural-audit.md). Cross-version joins remain blocked pending semantic mapping.
