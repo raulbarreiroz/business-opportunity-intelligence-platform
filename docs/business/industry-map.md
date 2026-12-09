@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-010
 title: Ecuador Industry Map
-version: 1.2.0
+version: 1.2.1
 status: proposed
 type: research
 owner: repository-maintainer
@@ -66,3 +66,6 @@ CIIU classifies economic activity, not buyer jobs or market demand. Section aggr
 
 ## Reproducible arithmetic checks
 The displayed definitive enterprise shares sum to 100.1%, consistent with rounding but not proof of source accuracy. Using the reported totals only, the enterprise count change is 100*(1241279-1196545)/1196545, approximately 3.74%; this compares different release vintages and is not a verified like-for-like growth estimate. GVA/GDP is 100*115113.4/123802.4, approximately 92.98%. The remaining GDP elements are 8689.0 million by subtraction. These are arithmetic checks of inherited figures, not independent source verification. Preserve original values and round only presentation.
+
+## PR15 source recheck — national totals and survey scope
+REF-030–033 in [reference verification](../governance/reference-verification.md), consulted 2026-12-09, support IM-E02 and IM-E04. The earlier 2025 provisional bulletin reports 1,204,276 enterprises; semi-definitive 1,241,279 differs by 37,003 (3.07% of provisional count), a revision not economic growth. Preserve reference period and release vintage separately. ENESEM sample 5,030 and effective 4,630 differ from reported universe 17,325; sampling frame and post-stratification universe also differ. ENESEM covers selected large/medium firms and CIIU Rev4 sections, not all REEM entities; its business aggregates cannot be directly compared to national accounts. Other evidence records remain pending recheck; no raw acquisition or rights clearance.
