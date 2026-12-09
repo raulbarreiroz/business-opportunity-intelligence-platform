@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-022
 title: Incremental Repository Inspection and Context Management Protocol
-version: 1.0.0
+version: 1.0.1
 status: proposed
 type: governance
 owner: repository-maintainer
@@ -21,3 +21,5 @@ For N>0 in-scope unique paths and R fully inspected current paths, C=100*R/N per
 Whole-repository reads are simple but may exceed tool/context limits; targeted reads are efficient but cannot establish exhaustive coverage. Batches add bookkeeping and Git commits but enable recovery and auditability. Do not assume a fixed provider quota or promise background continuation. On failure persist successful records, report exact pending paths and resume only when tools available. Owner authorization and CI gates unchanged.
 ## Validation and learning
 Use the [checkpoint template](../../templates/inspection-checkpoint.md); test the procedure in the current retrospective audit. Evidence is actual reviewed content, revision and persisted findings, not merely a successful fetch. Learn batching, state management, reproducibility and fault recovery. External methodological references are not relied on for this local policy; no measured productivity claim.
+
+Conceptual correspondence: REF-017 in [reference verification](reference-verification.md) supports selective retrieval and persistent notes. Frozen Git inventories, coverage accounting and checkpoint gates are local design; no empirical productivity claim.

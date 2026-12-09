@@ -26,3 +26,5 @@ Context engineering selects versioned relevant instructions, facts, constraints 
 Reference correspondence: Agile, Kanban and TDD descriptions are bounded by REF-006–008 in [reference verification](reference-verification.md). The local HAEF lifecycle is not an upstream requirement. Other origins remain pending.
 
 SDD and ADR references REF-011/012 and RFC distinction REF-013: see [reference verification](reference-verification.md). Internal RFC proposals are not IETF publications; no Spec Kit adoption implied.
+
+Security integration, context retrieval and human oversight are supported by REF-016–018; FDE customer proximity is partially supported by REF-019. Bounded pilots and measured outcomes remain BOIP objectives, not a universal role definition. See [reference verification](reference-verification.md).
