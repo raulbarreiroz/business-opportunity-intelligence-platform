@@ -12,3 +12,5 @@ No unsupported ratings, no gate override, no commercial validation implied.
 
 Weight elicitation status / swing judgments / anchor definitions / stakeholder disagreements:
 Equal-weight and joint endpoint sensitivity / rating uncertainty / calibration status:
+
+Profile revision / criterion schema / evidence snapshot / gate state / threshold version / engine version / sensitivity settings (when applicable):

@@ -75,16 +75,18 @@ Frozen revision: 33508b41f2304c27107fd9272516595a0d7fcd57. Reviewer: ChatGPT. Sc
 | templates/handoff.md | reviewed | Basic revision and next action present; add explicit checkpoint link. |
 | templates/implementation-plan.md | reviewed | Knowledge deliverables, validation and rollback included. |
 | templates/market-analysis.md | reviewed | Consistent annual units, unknown inputs and economics; no demand inference. |
-| templates/opportunity-assessment.md | pending | Not yet recorded |
-| templates/pricing-validation.md | pending | Not yet recorded |
-| templates/research-report.md | pending | Not yet recorded |
-| templates/rfc.md | pending | Not yet recorded |
-| templates/specification.md | pending | Not yet recorded |
-| templates/task.yaml | pending | Not yet recorded |
-| templates/validation-report.md | pending | Not yet recorded |
+| templates/opportunity-assessment.md | reviewed | Bounds, gates, sensitivity, evidence and elicitation captured; add profile revision field. |
+| templates/pricing-validation.md | reviewed | Separates payment, acceptance and cost scenarios. |
+| templates/research-report.md | reviewed | Reproducible methods, rights, claim classes and falsifiers. |
+| templates/rfc.md | reviewed | Options, costs, validation and ADR linkage. |
+| templates/specification.md | reviewed | Knowledge acceptance and source correspondence. |
+| templates/task.yaml | reviewed | Structured scope, approval, checks and knowledge fields. |
+| templates/validation-report.md | reviewed | Exact tested revision, actual checks and separate semantic review. |
 
-Coverage: 27/80 frozen paths. Semantic coverage incomplete. Next: remaining templates starting customer-interview.md, then other domains. Batch 3: five complete reads; all ten frozen skills now reviewed. Batch 2: five full skill reads at frozen revision; no new gaps requiring skill changes identified; semantic matrix still pending. New/changed artifacts require final diff review.
+Coverage: 34/80 frozen paths. Semantic coverage incomplete. Next: remaining templates starting customer-interview.md, then other domains. Batch 3: five complete reads; all ten frozen skills now reviewed. Batch 2: five full skill reads at frozen revision; no new gaps requiring skill changes identified; semantic matrix still pending. New/changed artifacts require final diff review.
 
 Batch 4: five full template reads; next evidence-record.md. No additional template gaps identified in this batch.
 
 Batch 5: five full template reads. Handoff template needs explicit inspection checkpoint fields; added on task branch. Next opportunity-assessment.md.
+
+Batch 6: seven complete template reads; all 20 frozen templates reviewed. Next root/configuration. Profile revision fields added to assessment template.
