@@ -56,12 +56,12 @@ Frozen revision: 33508b41f2304c27107fd9272516595a0d7fcd57. Reviewer: ChatGPT. Sc
 | docs/roadmap/phase-00b-business-discovery.md | reviewed | Eight deliverables and evidence-based exit; owner phase01 approval separate. |
 | docs/roadmap/roadmap.md | reviewed | Nine phases, no guaranteed dates or revenue; two commercial paths. |
 | scripts/governance-required.txt | reviewed | 79 frozen mandatory paths, excludes gitignore; new artifacts require manifest update. |
-| scripts/test_validate_governance.py | pending | Not yet recorded |
-| scripts/test_validate_naming.py | pending | Not yet recorded |
+| scripts/test_validate_governance.py | reviewed | 11 isolated tests match documented scope; no full parser or metadata removal test. |
+| scripts/test_validate_naming.py | reviewed | Seven tests match documented scope; no duplicate malformed ID or main event integration fixture. |
 | scripts/test_validate_swing_weighting.py | reviewed | One unittest delegates exact fixture assertions to verify; not production engine coverage. |
-| scripts/validate_governance.py | pending | Not yet recorded |
-| scripts/validate_naming.py | pending | Not yet recorded |
-| scripts/validate_swing_weighting.py | pending | Not yet recorded |
+| scripts/validate_governance.py | reviewed | Confirmed flat metadata, manifest, dynamic skills, list membership and regex limitations; unused urlsplit import. |
+| scripts/validate_naming.py | reviewed | Confirmed fullmatch, task matching, NUL-separated history and merge exemption; malformed duplicate Task ID lines not counted. |
+| scripts/validate_swing_weighting.py | reviewed | Confirmed Fraction, 18/512 scenarios, exact counts, zip truncation and printed-only ranges; no production engine. |
 | templates/business-hypothesis.md | reviewed | Evidence, falsifier, rights and version fields. |
 | templates/competitive-analysis.md | reviewed | Comparable alternatives, price dates and missing evidence. |
 | templates/customer-experiment.md | reviewed | Cohort, metric units, baseline, guards and missingness. |
@@ -83,7 +83,7 @@ Frozen revision: 33508b41f2304c27107fd9272516595a0d7fcd57. Reviewer: ChatGPT. Sc
 | templates/task.yaml | reviewed | Structured scope, approval, checks and knowledge fields. |
 | templates/validation-report.md | reviewed | Exact tested revision, actual checks and separate semantic review. |
 
-Coverage: 62/80 frozen paths. Semantic coverage incomplete. Next: remaining templates starting customer-interview.md, then other domains. Batch 3: five complete reads; all ten frozen skills now reviewed. Batch 2: five full skill reads at frozen revision; no new gaps requiring skill changes identified; semantic matrix still pending. New/changed artifacts require final diff review.
+Coverage: 67/80 frozen paths. Semantic coverage incomplete. Next: remaining templates starting customer-interview.md, then other domains. Batch 3: five complete reads; all ten frozen skills now reviewed. Batch 2: five full skill reads at frozen revision; no new gaps requiring skill changes identified; semantic matrix still pending. New/changed artifacts require final diff review.
 
 Batch 4: five full template reads; next evidence-record.md. No additional template gaps identified in this batch.
 
@@ -100,3 +100,5 @@ Batch 9: five complete governance reads. Next naming conventions, phase review, 
 Batch 10: five complete governance reads. Next working agreements, roadmaps and scripts.
 
 Batch 11: five complete reads. Next remaining five validator/test scripts, then business documents.
+
+Batch 12: five complete executable/test reads; static correspondence confirmed. CI execution remains pending. Next 13 business documents.
