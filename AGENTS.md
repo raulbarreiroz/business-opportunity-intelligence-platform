@@ -9,3 +9,5 @@ Apply [naming conventions](docs/governance/naming-conventions.md) to branches, c
 Read [technical debt register](docs/governance/technical-debt.md) during planning and handoff; record newly discovered debt and closure evidence within approved scope.
 
 Apply the [Technical and Methodological Knowledge Standard](docs/governance/engineering-explanation-standard.md). Inventory significant concepts, formulas, algorithms, technologies and business rules; plan applicable explanations and review them against code/evidence before readiness. Record justified non-applicability and gaps; do not equate CI with semantic completeness.
+
+For repository inspection apply [incremental protocol](docs/governance/repository-inspection-protocol.md); persist checkpoints and never claim unread files reviewed.

@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-012
 title: Opportunity Discovery Framework
-version: 1.2.0
+version: 1.3.0
 status: proposed
 type: framework
 owner: repository-maintainer
@@ -47,3 +47,8 @@ Thresholds 55/75, coverage 80 and adequate evidence 60 remain provisional policy
 
 ## Owner experimental profile
 See [founder swing weighting](swing-weighting.md) for approved experimental preferences and exact synthetic verification; retain original baseline above and equal weights. Thresholds and gates unchanged. [Strategy profile requirements](strategy-profiles.md) govern future configurable implementation. No operational ranking or empirical calibration implied.
+
+## Foundations and interpretation
+MCDA structures trade-offs among competing criteria; additive value scoring is a compensatory model, unlike hard eligibility gates. AHP elicits pairwise judgments and checks consistency; outranking compares alternatives with preference/veto rules. Weighted sum is simpler to inspect and reproduce with sparse evidence, but assumes comparable value scales and preferential independence; correlated criteria may double count. Equal intervals between ordinal anchors are provisional, not demonstrated.
+Let I be known criteria, J unknown, E subset of I with adequate evidence. With positive weights summing to 100 and ratings r_i in [0,5], normalized value r_i/5 is dimensionless. L=sum over I of w_i*r_i/5, U=L+sum over J of w_i, K=sum over I of w_i, A=sum over E of w_i. Thus 0<=L<=U<=100, 0<=A<=K<=100, U-L=100-K. Unknown is not zero: its contribution may range from zero to its full weight. For uncertain known ratings use lower and upper endpoints in the corresponding sums. Example B baseline: K=75, L=60, U=85, A=0; known-only 100*60/75=80 would conceal missing evidence and cannot rank. Coverage is weight mass, not a sample confidence level. With all known and all 5, score=100; all unknown yields [0,100]. A zero-weight criterion policy is not yet approved.
+Thresholds 55/75, K80 and A60 are local heuristics for bounded research; no statistical derivation or universal cutoff claimed. Eligibility and evidence requirements limit compensation but do not guarantee profitable choices. In phase 04 predefine true outcome and horizon; precision=TP/(TP+FP), recall=TP/(TP+FN), undefined for zero denominators. False positives waste investigation effort; false negatives miss viable ideas. Compare held-out/prospective decisions against equal and original weights, retain negative cases, avoid fitting and evaluating on same data. Ranking agreement measures ordering, not economic value; decision cost requires explicit error-cost assumptions. No empirical observations yet. See [founder arithmetic](swing-weighting.md) for implementation limits.

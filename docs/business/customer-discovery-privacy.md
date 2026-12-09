@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-016
 title: Customer Discovery Privacy and Storage Protocol
-version: 1.0.0
+version: 1.1.0
 status: proposed
 type: protocol
 owner: repository-maintainer
@@ -12,3 +12,6 @@ T007 design only. Official sources reviewed 2026-12-08: [SPDP normative overview
 Use [notice and consent checklist](../../templates/customer-privacy-notice.md) before collection. Establish rights channel and response deadlines per applicable law; log requests privately, verify identity proportionately, escalate incidents and assess notification duties. No automated individual decisions, recordings by default, sensitive data or unapproved transfers. Consent must be freely given and revocable when relied on; refusal has no penalty. Separate optional follow-up and recording. Do not treat public availability as permission.
 ## Storage decision proposal
 Local encrypted storage outside repository and synced folders, on owner-controlled device, is preferred at zero incremental cash assuming existing suitable equipment. Private GitHub is not a personal-data vault; cloud storage requires processor/transfer review; local database adds unnecessary complexity now. Separate identity/consent mapping from coded notes, least privilege, device lock, encryption at rest, protected recovery keys and encrypted backup. No raw notes in AI services, logs, commits or public issues. Verify encryption enabled, access denial, backup restore and deletion using synthetic files before approval. No device access or actual configuration performed here. Retain only as necessary; proposed maximum 30 days after synthesis subject to justified legal retention and approved notice, review periodically and securely delete or anonymize including backups on documented expiry schedule. Publish only reviewed non-identifying aggregates; assess reidentification risk. No collection until owner approves controller identity/contact, notice, lawful basis, risk review, storage tests and outreach scope.
+
+## Threat model and verification rationale
+Assets include identity mappings, consent records and coded notes. Threats include device theft, unauthorized local access, accidental synchronization or publication, lost recovery keys and reidentification through small aggregates. Encryption at rest reduces exposure from offline device theft but does not protect an unlocked compromised session; separation and least privilege reduce linkage and access risk. Coded notes remain potentially personal data when reidentification is possible. Before collection, use synthetic records to test unauthorized access denial, authorized restore and deletion including backup expiry; record expected and actual outcomes, device configuration and reviewer privately. No specific encryption product or algorithm is selected, no test has been executed, and legal references require PR15 verification. Residual risk requires owner review before outreach.

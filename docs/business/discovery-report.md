@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-017
 title: Business Discovery Report
-version: 1.0.0
+version: 1.1.0
 status: proposed
 type: research
 owner: repository-maintainer
@@ -30,3 +30,6 @@ Documentary context motivates questions, not proof of buyer pain, preference, re
 Priority reflects dependencies and information value, not commercial attractiveness. No scraping fallback without terms review and separate justification.
 ## Phase gate
 Recommend accepting the planning deliverables after review and authorized merge. Known access risks are recorded, research questions prioritized; phase 01 requires explicit owner authorization distinct from this PR. Initial phase 01 scope proposal: rights/access review then bounded sample and reproducible profiling, with stop conditions for unclear rights, paid requirements, privacy or access failures. No full ingestion, customer contact, commercial release or expenditure authorized. Track TD-001/003/005/006/007 in [debt register](../governance/technical-debt.md). TD-002/004 remediation merged in PR11; residual validator limitations remain documented. T008 merge does not itself authorize phase 01.
+
+## Decision rationale
+Prioritize access and rights before profiling because a failed permission gate invalidates downstream acquisition work. Profile before designing joins because unverified grain can multiply records and distort financial measures. This is dependency ordering, not a quantified value-of-information estimate. Customer evidence remains a separate prerequisite for commercial decisions. The documentary acceptance of E00.01–08 does not imply operational readiness; historical merge and source reconciliation belongs to PR15.

@@ -39,11 +39,14 @@ docs/governance/documentation-standard.md
 docs/governance/engineering-explanation-standard.md
 docs/governance/engineering-methodology.md
 docs/governance/governance-validation.md
+docs/governance/inspection-checkpoint-boip-gov-006.md
 docs/governance/knowledge-management.md
 docs/governance/naming-conventions.md
 docs/governance/phase-00a-review.md
 docs/governance/project-charter.md
 docs/governance/quality-gates.md
+docs/governance/repository-inspection-protocol.md
+docs/governance/retrospective-knowledge-audit.md
 docs/governance/technical-debt.md
 docs/governance/traceability-standard.md
 docs/governance/working-agreements.md
@@ -68,6 +71,7 @@ templates/evidence-record.md
 templates/explanation.md
 templates/handoff.md
 templates/implementation-plan.md
+templates/inspection-checkpoint.md
 templates/market-analysis.md
 templates/opportunity-assessment.md
 templates/pricing-validation.md
