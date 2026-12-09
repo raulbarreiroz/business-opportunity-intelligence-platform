@@ -176,3 +176,6 @@ Reviewer ChatGPT, 2026-12-09; register and industry map read at efbfa312d3654e64
 | Scoring empirical calibration | P1 | Operational calibrated scoring; phase04 | Prospective validation against predefined outcomes and comparators |
 
 Accountable owner for each: repository maintainer. Review at PR15 final reconciliation, relevant phase planning and before affected operation; escalate when risk or scope changes. This table is initial triage, not exhaustive inventory or final closure. Existing TD-003/005/007 statuses unchanged. No phase01 authorization. Next: reconcile earlier evidence and remaining claim inventory, then disposition by dependency.
+
+## Checkpoint 16 — CIIU evidence reconciliation
+2026-12-09. REF-039 file-specific structural observations independently reproduced using a second parser (Python standard library XML/ZIP), actual attached bytes and SHA-256. Both hashes and all six comparison metrics, observation histogram, eight reused pairs and C322 anomaly agree with checkpoint 12. See [structural audit](../business/ciiu-structural-audit.md). Same reviewer, no independent human certification. Source version designation, semantic crosswalk and rights remain unverified. No external source consultation in this increment. Register remains 44; other historical source consultation claims still require reconciliation. No phase01 authorization.

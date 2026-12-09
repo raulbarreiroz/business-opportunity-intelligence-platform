@@ -25,3 +25,6 @@ Actual local recalculation confirmed these counts, C322 absent in both target co
 
 ## Decision
 Preserve version plus code as candidate unique key; versioned many-to-many crosswalk with evidence and validation status. Block cross-version joins until mapping validated. Do not repair C322 automatically. Official concordance, full semantic review, provenance and rights pending. No data ingestion or schema implementation authorized. Learning: hashing, set comparison, hierarchy integrity and semantic drift.
+
+## Independent reproduction — checkpoint 16
+2026-12-09: actual second execution using Python standard library zipfile, xml.etree.ElementTree, unicodedata and collections. Read xl/sharedStrings.xml and xl/worksheets/sheet1.xml, resolve shared string cells by index, skip header, map columns by cell reference. SHA-256 independently recalculated with sha256sum: both match table above. Physical row counts including header 3044 and 3102. Recomputed all six table metrics for both target columns, observation histogram, C322 absence/C3220 presence, and all eight reused-code pairs: exact agreement. This is independent parser reproduction by the same reviewer, not independent human review. No upstream provenance, semantic equivalence or redistribution clearance established. No permanent executable script added in this increment.
