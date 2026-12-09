@@ -179,3 +179,15 @@ Accountable owner for each: repository maintainer. Review at PR15 final reconcil
 
 ## Checkpoint 16 — CIIU evidence reconciliation
 2026-12-09. REF-039 file-specific structural observations independently reproduced using a second parser (Python standard library XML/ZIP), actual attached bytes and SHA-256. Both hashes and all six comparison metrics, observation histogram, eight reused pairs and C322 anomaly agree with checkpoint 12. See [structural audit](../business/ciiu-structural-audit.md). Same reviewer, no independent human certification. Source version designation, semantic crosswalk and rights remain unverified. No external source consultation in this increment. Register remains 44; other historical source consultation claims still require reconciliation. No phase01 authorization.
+
+## Checkpoint 17 — direct evidence reconciliation, REF-001–005
+2026-12-09, reviewer ChatGPT. Reopened exact five URLs registered in checkpoint 2; actual retrieved text inspected. This supersedes the evidence caveat for the following specific claims only, not the entire register.
+| ID | Retrieved locator | Disposition |
+|---|---|---|
+| REF-001 | Docs as code, definition and tool list; footer | Supported: Git, text markup, review and automated tests; CC BY-NC-SA 4.0 footer. Local workflow not mandated. |
+| REF-002 | Diátaxis homepage, introductory paragraphs | Supported: four documentation forms based on user needs, no implementation constraints; copyright Daniele Procida. |
+| REF-003 | arc42 at a glance, twelve sections and footer | Supported: adaptable architecture template, creators Hruschka and Starke, CC BY-SA 4.0. |
+| REF-004 | C4 homepage, numbered overview and license notice | Supported: four abstraction/diagram levels, notation and tooling independence, site and example diagrams CC BY 4.0. |
+| REF-005 | Conventional Commits 1.0.0, specification items 1–5 and 11–15 | Supported: type, optional scope, description, breaking change syntax; local mandatory scope and naming rules are extensions. |
+
+No new unique references; register remains 44. Prior head 7e4ea27ca6513e4f12c8985212c39f48e69d8fd0 CI success. Remaining historical consultation evidence not reconciled by this batch. No new dependencies or phase authorization.
