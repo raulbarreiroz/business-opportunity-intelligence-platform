@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-015
 title: Customer Experiment Matrix
-version: 1.0.0
+version: 1.1.0
 status: proposed
 type: plan
 owner: repository-maintainer
@@ -31,3 +31,6 @@ All H01–H20 from [T006](business-hypotheses-matrix.md). Proposed thresholds, n
 | H19 | Small supplier | Tender checklist trial | 20% less preparation time; no missing mandatory item |
 | H20 | Recyclable material business | Authorized partner matching simulation | At least one lawful feasible match with positive modeled contribution; no handling or transport |
 For simulations, a qualifying opportunity is not a completed sale; subsequent real-world pilot required. For cost diagnostics, verify baseline and feasible intervention assumptions; modeled savings are not realized savings. For H12/H15/H18/H20 verify both sides of market separately, permissions and applicable sector rules. H05 repeat-use claim requires subsequent cycle observation, not a single trial. H02 qualified prospect definition agreed before test. All rows unvalidated, no ranking; owner selects contrasting cohorts before outreach.
+
+## Measurement definitions and reproducibility
+For H01/H03/H04/H05/H07/H16/H17/H19 use elapsed minutes for equivalent task scope, including review where applicable; reduction = 100*(baseline-new)/baseline. H10 uses comparable idle minutes with service and safety guards. H02 uses qualified prospects divided by elapsed hours, with increase = 100*(new rate-baseline rate)/baseline rate. Zero or missing denominator is inconclusive. H13 net savings = 100*(comparable baseline delivered cost-new delivered cost-fee)/baseline delivered cost; equivalent quality and delivery required. H06/H08/H09/H11/H14 require documented actionable avoidable cost in USD over a preregistered period, compared with delivery cost over that same period; do not equate gross variance with recoverable savings. H12/H15/H18/H20 count incremental eligible feasible matches and model contribution as net revenue less variable delivery costs including owner time, applicable logistics and spoilage; no realized revenue implied. Example: 50 to 40 minutes is 20% reduction; baseline quote USD 100, alternative USD 90 and fee USD 5 gives 5% net savings. Synthetic examples only. Record exact baseline, quality guard, units, evidence, assumptions and missingness before applying the common three-trial gate. No threshold or authorization changed.

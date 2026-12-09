@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-013
 title: Business Hypotheses Matrix
-version: 1.0.0
+version: 1.1.0
 status: proposed
 type: research
 owner: repository-maintainer
@@ -44,3 +44,6 @@ Each row proposes that the named buyer has a material recurring job/pain and wou
 Apply [framework v1.1](opportunity-discovery-framework.md). For every H01–H20 all nine ratings null, K=0, A=0, L=0, U=100, no complete score. Context evidence does not justify a criterion rating. Equal weights, 18 individual and 512 joint endpoint scenarios preserve [0,100], K=A=0; no comparative ranking or stable continuation. Gate status for customer experiments: owner authorization unknown/not granted, practical access unknown, specific data rights unknown where applicable, privacy/security and zero cash feasibility not yet demonstrated. Defer execution for all; retain hypotheses for research design. No score overrides gates. No TAM, prices, conversion, margin or CAC estimates. For each offer test price and contribution including owner time, delivery, acquisition and applicable taxes/fees; no inventory purchases, paid tools or customer commitments without approval.
 ## Handoff
 T007 design interview and experiment protocol for both paths; use [hypothesis record](../../templates/business-hypothesis.md) and [assessment](../../templates/opportunity-assessment.md). Start with contrasting buyer types and low-cost manual tests, not a ranked shortlist; owner approves cohort, thresholds and outreach. T008 synthesize gaps and phase decision. Phase 01 verify lawful source access; phase 03/04 update ratings only with evidence, elicit weights and calibrate under TD-007. Preserve rejected and inconclusive records. No business validated.
+
+## Hypothesis design rationale
+The 5/15 split is a purposive portfolio of questions, not a probability sample or evidence that path B is three times as attractive. Each row links buyer, job, offer, alternative and falsifier; a contextual source can motivate a question without supporting its mechanism. All-null ratings imply L=0, U=100 and K=A=0 under any normalized nonnegative profile. The historical v1.1 assessment is preserved; the later experimental founder profile does not change these bounds. The experiment matrix operationalizes the directional falsifiers; a failed mechanism or offer is not proof that an entire sector lacks demand. External source claims and historical access statements remain subject to PR15 verification.
