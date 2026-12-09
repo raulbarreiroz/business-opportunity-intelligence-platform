@@ -27,3 +27,14 @@ Context: [project](context/project-context.md), [technical](context/technical-co
 - [Business Hypotheses Matrix](business/business-hypotheses-matrix.md)
 - [Business hypothesis template](../templates/business-hypothesis.md)
 - [Business hypotheses skill](../.agents/skills/business-hypotheses/SKILL.md)
+
+- [Customer Discovery Framework](business/customer-discovery-framework.md)
+- [Customer experiment matrix](business/customer-experiment-matrix.md)
+- [Interview template](../templates/customer-interview.md)
+- [Experiment template](../templates/customer-experiment.md)
+- [Competitive analysis template](../templates/competitive-analysis.md)
+- [Pricing validation template](../templates/pricing-validation.md)
+- [Customer discovery skill](../.agents/skills/customer-discovery/SKILL.md)
+
+- [Customer discovery privacy protocol](business/customer-discovery-privacy.md)
+- [Privacy notice checklist](../templates/customer-privacy-notice.md)

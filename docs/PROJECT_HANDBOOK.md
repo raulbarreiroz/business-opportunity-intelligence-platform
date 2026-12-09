@@ -53,3 +53,6 @@ The [framework](business/opportunity-discovery-framework.md) defines versioned w
 
 ## Business hypotheses
 The [matrix](business/business-hypotheses-matrix.md) records 20 unvalidated hypotheses for both paths with contextual evidence, alternatives and proposed falsifiers. No ranking or customer validation; T007 designs tests.
+
+## Customer discovery
+The [framework](business/customer-discovery-framework.md) and [experiment matrix](business/customer-experiment-matrix.md) define buyer interviews, alternatives, manual experiments, pricing, privacy and stage gates for all 20 hypotheses. Proposed thresholds are not calibrated; no outreach or execution authorized.
