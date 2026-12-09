@@ -203,3 +203,15 @@ No new unique references; register remains 44. Prior head 7e4ea27ca6513e4f12c898
 | REF-010 | [Understanding GitHub Actions](https://docs.github.com/en/actions/get-started/understand-github-actions), overview and components | Supported: event-triggered YAML workflows, jobs, runners and steps. Pricing, repository security and actual execution not established by source. |
 
 No new unique references; count remains 44. Prior head c9a6afe5153b1f093b6c43000d43d71cd6f8e47b check status [{"status":"completed","conclusion":"success"}]. Remaining historical evidence requires reconciliation; no global coverage claim. No new dependencies, executable changes or phase authorization.
+
+## Checkpoint 19 — REF-011–015 evidence reconciliation
+2026-12-09; reviewer ChatGPT; exact registered URLs reopened and retrieved text inspected. Prior head 6972644e5c639ef74e4a1a974df5f0ed778d5e0c CI success.
+| ID | Locator | Disposition |
+|---|---|---|
+| REF-011 | GitHub Spec Kit article, definition and four phases (Specify, Plan, Tasks, Implement) | Supported for specification-led implementation and human verification; not evidence of measured benefits or toolkit adoption in BOIP. |
+| REF-012 | Nygard, 2011, Decision section and copyright notice | Supported: significant decisions, context, decision, status, consequences, retained superseded records. Local alternatives/review triggers are extensions. |
+| REF-013 | IETF About RFCs, Introduction, Structure, Statuses and Availability | Supported for historical name and technical series; internal BOIP proposals are an analogy, not IETF RFCs. Modification restrictions noted. |
+| REF-014 | OMG BPMN 2.0.2, Specification Documents, formal/13-12-09 | Partial: standard identity and normative PDF listing verified; gateway and sequence-flow semantics not independently rechecked in this increment. Prior detailed evidence remains pending reconciliation before reliance. |
+| REF-015 | Mermaid About, introduction, displayed version 12.4.1 | Supported: JavaScript rendering of text definitions; displayed version not installed version. No rendering test performed. |
+
+Four claim-specific reconciliations and one partial; 44 unique records unchanged. No global audit percentage, new dependencies or phase authorization.
