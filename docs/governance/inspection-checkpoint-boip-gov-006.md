@@ -2,12 +2,12 @@
 Frozen revision: 33508b41f2304c27107fd9272516595a0d7fcd57. Reviewer: ChatGPT. Scope: all 80 tracked paths at frozen revision; subsequent changes reviewed separately. Prior targeted review is not counted without per-path evidence. Initial batch: seven complete reads in this turn, before protocol adoption; findings below. No exclusions.
 | Path | Status | Finding |
 |---|---|---|
-| .agents/skills/business-hypotheses/SKILL.md | pending | Not yet recorded |
-| .agents/skills/business-research/SKILL.md | pending | Not yet recorded |
+| .agents/skills/business-hypotheses/SKILL.md | reviewed | Separates context and demand; null ratings and no outreach. |
+| .agents/skills/business-research/SKILL.md | reviewed | Defines scope, rights, claim classes and counterevidence. |
 | .agents/skills/context-loading/SKILL.md | reviewed | No batch recovery; add protocol. |
-| .agents/skills/customer-discovery/SKILL.md | pending | Not yet recorded |
-| .agents/skills/documentation/SKILL.md | pending | Not yet recorded |
-| .agents/skills/naming-conventions/SKILL.md | pending | Not yet recorded |
+| .agents/skills/customer-discovery/SKILL.md | reviewed | Pre-registration, privacy and synthetic storage checks; no contact. |
+| .agents/skills/documentation/SKILL.md | reviewed | Eight dimensions and source correspondence; missing explanations block. |
+| .agents/skills/naming-conventions/SKILL.md | reviewed | Task ID and type matching; no history rewrite. |
 | .agents/skills/opportunity-discovery/SKILL.md | pending | Not yet recorded |
 | .agents/skills/pull-request-workflow/SKILL.md | pending | Not yet recorded |
 | .agents/skills/session-handoff/SKILL.md | reviewed | No path coverage; add checkpoint. |
@@ -83,4 +83,4 @@ Frozen revision: 33508b41f2304c27107fd9272516595a0d7fcd57. Reviewer: ChatGPT. Sc
 | templates/task.yaml | pending | Not yet recorded |
 | templates/validation-report.md | pending | Not yet recorded |
 
-Coverage: 7/80 frozen paths. Semantic coverage incomplete. Next: skills and templates, then remaining domains. New/changed artifacts require final diff review.
+Coverage: 12/80 frozen paths. Semantic coverage incomplete. Next: remaining two skills, templates and other domains. Batch 2: five full skill reads at frozen revision; no new gaps requiring skill changes identified; semantic matrix still pending. New/changed artifacts require final diff review.
