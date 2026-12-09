@@ -50,3 +50,4 @@ Context: [project](context/project-context.md), [technical](context/technical-co
 - [Incremental repository inspection protocol](governance/repository-inspection-protocol.md)
 
 - [External reference verification](governance/reference-verification.md)
+- [CIIU structural audit](business/ciiu-structural-audit.md)

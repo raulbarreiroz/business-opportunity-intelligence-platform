@@ -1,3 +1,12 @@
+---
+id: BOIP-DOC-024
+title: CIIU Structural Audit
+version: 1.0.0
+status: proposed
+type: report
+owner: repository-maintainer
+---
+
 # CIIU structural comparison — BOIP-GOV-007
 
 2026-12-09. User-supplied workbooks, locally inspected with Python/openpyxl; no upstream authenticity or redistribution clearance. No raw files committed.
@@ -28,3 +37,6 @@ Preserve version plus code as candidate unique key; versioned many-to-many cross
 
 ## Independent reproduction — checkpoint 16
 2026-12-09: actual second execution using Python standard library zipfile, xml.etree.ElementTree, unicodedata and collections. Read xl/sharedStrings.xml and xl/worksheets/sheet1.xml, resolve shared string cells by index, skip header, map columns by cell reference. SHA-256 independently recalculated with sha256sum: both match table above. Physical row counts including header 3044 and 3102. Recomputed all six table metrics for both target columns, observation histogram, C322 absence/C3220 presence, and all eight reused-code pairs: exact agreement. This is independent parser reproduction by the same reviewer, not independent human review. No upstream provenance, semantic equivalence or redistribution clearance established. No permanent executable script added in this increment.
+
+## Integration prerequisites
+Before integration verify publisher release identity, resource-specific rights, uniqueness of version/code keys, hierarchy integrity and reviewed mapping cardinalities. Quarantine unresolved mappings and reconcile counts before and after joins. Candidate official source locators for later verification: https://aplicaciones2.ecuadorencifras.gob.ec/SIN/ and https://anda.inec.gob.ec/anda5/index.php/catalog/1103/related-materials . Not retrieved in this increment; no authenticity or license inferred. See [reference verification](../governance/reference-verification.md).
