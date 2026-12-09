@@ -23,10 +23,13 @@ docs/business/customer-discovery-framework.md
 docs/business/customer-discovery-privacy.md
 docs/business/customer-experiment-matrix.md
 docs/business/data-sources-catalog.md
+docs/business/discovery-report.md
 docs/business/industry-map.md
 docs/business/opportunity-discovery-framework.md
 docs/business/product-vision.md
 docs/business/research-methodologies.md
+docs/business/strategy-profiles.md
+docs/business/swing-weighting.md
 docs/context/constraints.md
 docs/context/project-context.md
 docs/context/project-state.md
@@ -49,8 +52,10 @@ docs/roadmap/roadmap.md
 scripts/governance-required.txt
 scripts/test_validate_governance.py
 scripts/test_validate_naming.py
+scripts/test_validate_swing_weighting.py
 scripts/validate_governance.py
 scripts/validate_naming.py
+scripts/validate_swing_weighting.py
 templates/business-hypothesis.md
 templates/competitive-analysis.md
 templates/customer-experiment.md

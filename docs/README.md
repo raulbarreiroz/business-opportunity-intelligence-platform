@@ -40,3 +40,7 @@ Context: [project](context/project-context.md), [technical](context/technical-co
 - [Privacy notice checklist](../templates/customer-privacy-notice.md)
 
 - [Governance validation](governance/governance-validation.md)
+
+- [Discovery report](business/discovery-report.md)
+- [Founder swing weighting](business/swing-weighting.md)
+- [Strategy profiles](business/strategy-profiles.md)

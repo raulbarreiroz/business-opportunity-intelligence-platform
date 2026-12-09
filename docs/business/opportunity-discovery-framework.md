@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-012
 title: Opportunity Discovery Framework
-version: 1.1.0
+version: 1.2.0
 status: proposed
 type: framework
 owner: repository-maintainer
@@ -44,3 +44,6 @@ Consulted official excerpts: UK [MCDA manual, 2009](https://www.gov.uk/governmen
 Before operational ranking, elicit swing weights with owner and relevant stakeholders: define fixed 0 and 5 performance anchors and common decision context; compare hypothetical improvements from all-worst baseline to best on one criterion, rank swings, assign largest 100 and rate others relative to it; normalize to 100, record individual judgments, disagreements, rationale and approved version. Check preferential independence and equal-interval value assumption; revise overlapping criteria or use nonlinear value functions if needed. Do not infer stakeholder agreement from AI output. Until then use baseline only for exploratory scenarios, not definitive rankings or automatic rejection.
 In addition to individual perturbations, test equal weights and all 2^9=512 simultaneous endpoint combinations (0.8 or 1.2 multiplier per weight, renormalized), plus rating intervals. Require baseline and all specified sensitivity scenarios to satisfy continuation criteria for a robust exploratory recommendation; this is a bounded stress test, not probability or exhaustive model uncertainty. A synthetic fixture: equal weights 75.56; joint endpoints 75.11–78.55; reducing problem intensity 4 to 3 gives 73.00 at baseline, demonstrating rating sensitivity. Record uncertainty in anchors and alternate aggregation when warranted. Do not present stable weights as proof of valid ratings.
 Thresholds 55/75, coverage 80 and adequate evidence 60 remain provisional policy choices. For T006 retain all evidence-linked hypotheses regardless of score; T007 define buyer/problem evidence and pre-register outcome criteria. Phase 04 collect prospective outcomes (e.g. verified buyer pain, paid pilot acceptance, positive contribution) separately by path and decision stage, including failures and deferred cases where feasible; avoid selection bias. Before tuning define outcome, horizon, sample rationale, error costs, candidate thresholds and evaluation metrics (precision/recall for binary outcomes, ranking agreement, decision cost), compare equal-weight and elicited baselines, use held-out or prospective evaluation, report uncertainty and sample limitations. No minimum sample or accuracy invented; if insufficient data, keep experimental status. Owner approves version changes; preserve prior results. No automatic commercial decision until evidence and gates support it.
+
+## Owner experimental profile
+See [founder swing weighting](swing-weighting.md) for approved experimental preferences and exact synthetic verification; retain original baseline above and equal weights. Thresholds and gates unchanged. [Strategy profile requirements](strategy-profiles.md) govern future configurable implementation. No operational ranking or empirical calibration implied.
