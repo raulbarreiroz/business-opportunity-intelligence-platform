@@ -267,3 +267,13 @@ Reviewer ChatGPT; source revision c6f0491508c6519a3bf94bc48ce337680b6afc81. Five
 | K30 Discovery synthesis and dependency ordering | [report](../business/discovery-report.md) | A/N/A/A/A/A/A/A | Rights before acquisition, profiling before joins, separate customer evidence; no quantified value-of-information claim. Historical state reconciliation PR15. |
 
 Remaining: direct review of hypothesis register, phase roadmap/context and template/skill correspondence; reconcile ledger with frozen inventory and changed artifacts. No global acceptance yet.
+
+## Significant-item acceptance ledger — increment 6
+Reviewer ChatGPT; source revision 59ad36f3cea91a7203a8508f24736bd38f3611dc. Five complete canonical reads.
+| Item | Canonical evidence | C/M/P/E/B/I/V/L | Findings and rationale |
+|---|---|---|---|
+| K31 Hypothesis portfolio and falsifiers | [register](../business/business-hypotheses-matrix.md), K26 | A/A/A/A/A/A/A/A | H01–H20, 5 A/15 B, all-null bounds invariant; contextual evidence not demand, directional falsifiers operationalized in matrix. No actual ranking or experiment. |
+| K32 Phase dependencies and exit gates | [roadmap](../roadmap/roadmap.md), [phase plan](../roadmap/phase-00b-business-discovery.md) | A/N/A/A/A/A/A/A | Eight deliverables and nine phases with evidence-dependent progression; manual dependency ordering, no numerical schedule or revenue forecast. Owner authorization separate. |
+| K33 Technical context and state authority | [technical context](../context/technical-context.md), [project state](../context/project-state.md) | A/N/N/A/A/A/A/A | Candidate stack distinct from implemented CI; historical state explicitly stale (T008 proposed), TD-005/PR15. No quantitative model or executable state engine. Do not use stale state as current evidence. |
+
+Remaining: template/skill correspondence and final inventory/diff reconciliation. No global acceptance claim.
