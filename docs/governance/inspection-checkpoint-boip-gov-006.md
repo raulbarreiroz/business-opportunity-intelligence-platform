@@ -83,7 +83,7 @@ Frozen revision: 33508b41f2304c27107fd9272516595a0d7fcd57. Reviewer: ChatGPT. Sc
 | templates/task.yaml | reviewed | Structured scope, approval, checks and knowledge fields. |
 | templates/validation-report.md | reviewed | Exact tested revision, actual checks and separate semantic review. |
 
-Coverage: 80/80 frozen paths. Semantic coverage incomplete. Next: remaining templates starting customer-interview.md, then other domains. Batch 3: five complete reads; all ten frozen skills now reviewed. Batch 2: five full skill reads at frozen revision; no new gaps requiring skill changes identified; semantic matrix still pending. New/changed artifacts require final diff review.
+Coverage: 80/80 frozen paths; zero pending reads. Semantic assessment below is provisional until changed-artifact review. Historical batch notes retained for traceability; their Next statements are superseded.
 
 Batch 4: five full template reads; next evidence-record.md. No additional template gaps identified in this batch.
 
@@ -112,3 +112,90 @@ Batch 15: three complete business reads, dependency rationale and arithmetic/pro
 Batch 16: three complete business reads; next customer discovery and opportunity discovery frameworks.
 
 Batch 17: final two frozen business documents read. Frozen inventory reading complete; semantic matrix, changed/new artifact review and current CI still pending.
+
+## Per-path semantic applicability assessment
+Frozen revision and reviewer are inherited from the header; depth: complete content read with recorded finding above. C conceptual, M mathematical, P computational, E engineering, B business, I implementation, V validation, L learning. R = relevant and reviewed at frozen scope (not a claim of complete remediation); N = not applicable to the artifact's role; D = relevant but deferred evidence or implementation. Canonical explanations are linked in the audit report. Templates and skills prescribe work rather than demonstrate executed outcomes.
+| Path | C | M | P | E | B | I | V | L | Applicability rationale |
+|---|---|---|---|---|---|---|---|---|---|
+| .agents/skills/business-hypotheses/SKILL.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| .agents/skills/business-research/SKILL.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| .agents/skills/context-loading/SKILL.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| .agents/skills/customer-discovery/SKILL.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| .agents/skills/documentation/SKILL.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| .agents/skills/naming-conventions/SKILL.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| .agents/skills/opportunity-discovery/SKILL.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| .agents/skills/pull-request-workflow/SKILL.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| .agents/skills/session-handoff/SKILL.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| .agents/skills/task-execution/SKILL.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| .github/ISSUE_TEMPLATE/task.yml | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| .github/PULL_REQUEST_TEMPLATE.md | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| .github/workflows/governance-ci.yml | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| .gitignore | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| AGENTS.md | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| CONTRIBUTING.md | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| README.md | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| docs/PROJECT_HANDBOOK.md | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| docs/README.md | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| docs/architecture/decisions/ADR-0001-ci-first.md | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| docs/business/business-hypotheses-matrix.md | R | R | R | R | R | D | D | R | Research/design scope; operational implementation and empirical evidence deferred. |
+| docs/business/business-research-framework.md | R | R | R | R | R | D | D | R | Research/design scope; operational implementation and empirical evidence deferred. |
+| docs/business/customer-discovery-framework.md | R | R | R | R | R | D | D | R | Research/design scope; operational implementation and empirical evidence deferred. |
+| docs/business/customer-discovery-privacy.md | R | R | R | R | R | D | D | R | Research/design scope; operational implementation and empirical evidence deferred. |
+| docs/business/customer-experiment-matrix.md | R | R | R | R | R | D | D | R | Research/design scope; operational implementation and empirical evidence deferred. |
+| docs/business/data-sources-catalog.md | R | R | R | R | R | D | D | R | Research/design scope; operational implementation and empirical evidence deferred. |
+| docs/business/discovery-report.md | R | R | R | R | R | D | D | R | Research/design scope; operational implementation and empirical evidence deferred. |
+| docs/business/industry-map.md | R | R | R | R | R | D | D | R | Research/design scope; operational implementation and empirical evidence deferred. |
+| docs/business/opportunity-discovery-framework.md | R | R | R | R | R | R | D | R | Synthetic fixture and mathematical model reviewed; production and empirical validation deferred. |
+| docs/business/product-vision.md | R | R | R | R | R | D | D | R | Research/design scope; operational implementation and empirical evidence deferred. |
+| docs/business/research-methodologies.md | R | R | R | R | R | D | D | R | Research/design scope; operational implementation and empirical evidence deferred. |
+| docs/business/strategy-profiles.md | R | R | R | R | R | D | D | R | Research/design scope; operational implementation and empirical evidence deferred. |
+| docs/business/swing-weighting.md | R | R | R | R | R | R | D | R | Synthetic fixture and mathematical model reviewed; production and empirical validation deferred. |
+| docs/context/constraints.md | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| docs/context/project-context.md | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| docs/context/project-state.md | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| docs/context/technical-context.md | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| docs/governance/development-workflow.md | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| docs/governance/documentation-standard.md | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| docs/governance/engineering-explanation-standard.md | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| docs/governance/engineering-methodology.md | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| docs/governance/governance-validation.md | R | R | R | R | N | R | R | R | Technical governance algorithms and checks; no commercial outcome. |
+| docs/governance/knowledge-management.md | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| docs/governance/naming-conventions.md | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| docs/governance/phase-00a-review.md | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| docs/governance/project-charter.md | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| docs/governance/quality-gates.md | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| docs/governance/retrospective-knowledge-audit.md | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| docs/governance/technical-debt.md | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| docs/governance/traceability-standard.md | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| docs/governance/working-agreements.md | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| docs/roadmap/phase-00b-business-discovery.md | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| docs/roadmap/roadmap.md | R | N | N | R | R | R | R | R | Governance/context role; standalone mathematical or algorithm derivation not required except linked technical policy. |
+| scripts/governance-required.txt | R | R | R | R | N | R | R | R | Executable governance or fixture scope; business outcomes not tested. |
+| scripts/test_validate_governance.py | R | R | R | R | N | R | R | R | Executable governance or fixture scope; business outcomes not tested. |
+| scripts/test_validate_naming.py | R | R | R | R | N | R | R | R | Executable governance or fixture scope; business outcomes not tested. |
+| scripts/test_validate_swing_weighting.py | R | R | R | R | N | R | R | R | Executable governance or fixture scope; business outcomes not tested. |
+| scripts/validate_governance.py | R | R | R | R | N | R | R | R | Executable governance or fixture scope; business outcomes not tested. |
+| scripts/validate_naming.py | R | R | R | R | N | R | R | R | Executable governance or fixture scope; business outcomes not tested. |
+| scripts/validate_swing_weighting.py | R | R | R | R | N | R | R | R | Executable governance or fixture scope; business outcomes not tested. |
+| templates/business-hypothesis.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| templates/competitive-analysis.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| templates/customer-experiment.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| templates/customer-interview.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| templates/customer-privacy-notice.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| templates/data-source-record.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| templates/decision-record.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| templates/document.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| templates/evidence-record.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| templates/explanation.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| templates/handoff.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| templates/implementation-plan.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| templates/market-analysis.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| templates/opportunity-assessment.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| templates/pricing-validation.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| templates/research-report.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| templates/rfc.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| templates/specification.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| templates/task.yaml | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+| templates/validation-report.md | R | N | N | R | R | R | R | R | Instruction or record schema; numerical and algorithm derivations belong in canonical records when applicable. |
+
+This classification is a first applicability pass, not a completed semantic acceptance gate. Review exceptions and final changed blobs before readiness.
