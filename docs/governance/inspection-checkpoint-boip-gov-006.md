@@ -240,3 +240,17 @@ Reviewer ChatGPT; source revision 2c96852fb65c06435f6ecdac6bfa28a873d95b7a. Five
 | K17 Industrial taxonomy and descriptive statistics | [industry map](../business/industry-map.md) | A/A/N/A/A/A/A/A | CIIU A–U, entity grain, vintage, units, share/growth and GDP/GVA distinctions. Arithmetic verified in prior checkpoint; no implemented statistical pipeline. Historical source accuracy and rights TD-003/PR17, block reliance until verified. |
 
 Next: data engineering, scoring and customer discovery foundations. No global semantic acceptance claim.
+
+## Significant-item acceptance ledger — increment 4
+Reviewer ChatGPT; source revision 5e4cff58527b0cb9f82a9fd8b91a2347d6f97949. Five complete canonical reads.
+| Item | Canonical evidence | C/M/P/E/B/I/V/L | Findings and rationale |
+|---|---|---|---|
+| K18 Data grain, keys and joins | [catalog](../business/data-sources-catalog.md) | A/A/A/A/A/A/A/A | Candidate keys not verified; 2x3=6 fan-out example, cardinality and matching checks. Proposed profiling procedure only; actual acquisition gated. |
+| K19 Data quality and provenance | [catalog](../business/data-sources-catalog.md) | A/A/A/A/A/A/A/A | Missing 5/100, duplicate excess 5/95, empty denominators undefined; encoding, parser, SHA256 and snapshots explained. No observed quality results or rights clearance. |
+| K20 MCDA additive scoring and missingness | [framework](../business/opportunity-discovery-framework.md) | A/A/A/A/A/A/A/A | Bounds, coverage, adequate evidence, gates and alternative aggregation; B known-only 80 conceals unknowns. Model assumptions provisional; no production engine. |
+| K21 Swing normalization and precision | [swing](../business/swing-weighting.md), [fixture](../../scripts/validate_swing_weighting.py) | A/A/A/A/A/A/A/A | Exact 40/3,12,32/3 weights; Fraction versus float/Decimal, inclusive threshold and display rounding. Code matches described arithmetic. |
+| K22 Sensitivity and computational complexity | [swing](../business/swing-weighting.md), [fixture](../../scripts/validate_swing_weighting.py) | A/A/A/A/A/A/A/A | 18 individual,512 joint,307 inclusive; O(n²2^n) arithmetic and O(n2^n) materialization match code. Printed extrema not asserted, rating stress absent, TD-008; no probability claim. |
+| K23 Empirical calibration design | [framework](../business/opportunity-discovery-framework.md) | A/A/N/A/A/A/A/A | Precision/recall denominators, prospective outcomes, error costs and comparator designs specified; no selected executable calibration algorithm or observed performance. TD-007 remains open. |
+| K24 Versioned strategy profiles | [profiles](../business/strategy-profiles.md) | A/A/A/A/A/A/A/A | Normalization delegated to K21; immutable configuration/evidence separation, authorization, replay and future acceptance tests. Design only; no implementation claim. |
+
+Next: customer discovery, privacy, hypothesis metrics, economics, product vision and synthesis. Current ledger is not final acceptance.
