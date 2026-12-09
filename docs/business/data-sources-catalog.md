@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-011
 title: Data Sources Catalog
-version: 1.2.2
+version: 1.2.3
 status: proposed
 type: research
 owner: repository-maintainer
@@ -38,3 +38,7 @@ General World Bank policy directly reviewed 2026-12-09; see [checkpoint 41](../g
 
 ### DS-002 statistical confidentiality gate — B02
 [Checkpoint 42, REF-044](../governance/reference-verification.md) directly supports Article 21 reservation and purpose limitation for individual statistical/census information, and impersonal aggregate disclosure. Public availability is not a commercial license. Block restricted individual data and reidentification; require resource-specific access, purpose, disclosure risk and reuse assessment even for anonymized microdata or aggregates before operational approval. SCVS records require separate assessment. No acquisition authorized.
+
+
+### DS-001 and cross-source privacy gate — B03
+See [checkpoint 43](../governance/reference-verification.md), REF-045/046. BOIP proposed gate: classify legal-entity versus identifiable natural-person fields; exclude unnecessary personal fields by default; record purpose, lawful basis, source, notice obligations, retention and deletion, rights-request workflow, risk/security review and owner approval before processing. Public professional contacts are limited by art.2 scope; public access is not blanket permission. Pseudonymization is not proof of anonymity. Block personal profiling, linkage and outreach pending specific legal review, including applicable SPDP secondary rules. No processing authorized. Retention must be purpose-bound; implement secure deletion or applicable blocking/anonymization and rights-request records before operational approval. No claim of SCVS-specific permission or legal compliance.
