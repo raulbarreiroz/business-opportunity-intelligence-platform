@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-024
 title: CIIU Structural Audit
-version: 1.0.0
+version: 1.0.1
 status: proposed
 type: report
 owner: repository-maintainer
@@ -40,3 +40,7 @@ Preserve version plus code as candidate unique key; versioned many-to-many cross
 
 ## Integration prerequisites
 Before integration verify publisher release identity, resource-specific rights, uniqueness of version/code keys, hierarchy integrity and reviewed mapping cardinalities. Quarantine unresolved mappings and reconcile counts before and after joins. Candidate official source locators for later verification: https://aplicaciones2.ecuadorencifras.gob.ec/SIN/ and https://anda.inec.gob.ec/anda5/index.php/catalog/1103/related-materials . Not retrieved in this increment; no authenticity or license inferred. See [reference verification](../governance/reference-verification.md).
+
+
+## B04 — official-source contrast
+Observed indexed official sources 2026-12-09: INEC SIN https://aplicaciones2.ecuadorencifras.gob.ec/SIN/ciiu4.php (turn994916search2) lists national 4.0 and 4.1 PDF/Excel releases, not a separately labeled v2; INEC 4.1 cover https://aplicaciones2.ecuadorencifras.gob.ec/SIN/descargas/ciiu1.pdf#page=1 (turn994916search25) dated July 2023; REESS March 2024 guide table 6 p.14 https://www.ecuadorencifras.gob.ec/documentos/web-inec/Estadisticas_Economicas/Estadistica_empleo_seguridad_social/2024/Marzo/03_2024_REESS_Guia_uso_BDD.pdf#page=14 (turn994916search27) documents 4.1 variables at four aggregation levels, not REEM adoption. UNSD ISIC Rev.4 manual para195 https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/ISIC_Rev_4_publication_English.pdf#page=56 (turn994916search24) explains need for correspondence tables. UNSD Rev4–5 technical note 25 Oct 2024 paras1–2 https://unstats.un.org/unsd/classifications/Meetings/UNCEISC2024_2nd/Session_6_Bk_2_Technical_Note.pdf#page=1 (turn994916search26) describes class-level mapping, change types and content descriptions; international Rev5 is distinct from Ecuador 4.1. No national crosswalk retrieved, no workbook downloaded or rehashed, no rights clearance. Historical counts and hashes above were read from repository, not recalculated. Keep all local mapping candidates unvalidated, including equal code/label/level and eight reported recodings; C322 hierarchy anomaly remains unresolved. Require publisher/version identity, official definitions including inclusions/exclusions, direction/cardinality, evidence locator, reviewer and status for each mapping; splits/merges require allocation evidence before quantitative joins. Quarantine unknown mappings; no automatic hierarchy repair or cross-version joins. See [checkpoint 44](../governance/reference-verification.md).
