@@ -44,3 +44,6 @@ The [research framework](business/business-research-framework.md) connects macro
 
 ## Governance review and maintenance
 See [phase 00A review](governance/phase-00a-review.md) and [technical debt register](governance/technical-debt.md). The original governance baseline is delivered; enforcement and maintenance gaps remain tracked. The [industry map](business/industry-map.md) introduces sourced Ecuador section taxonomy and national context, with illustrative value-chain questions, not validated opportunities.
+
+## Data source catalog
+The [catalog](business/data-sources-catalog.md) documents seven candidate publishers and acquisition gates. SCVS official CSV downloads take precedence over HTML scraping. No ingestion or commercial clearance yet.

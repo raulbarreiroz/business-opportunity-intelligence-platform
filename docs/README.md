@@ -16,3 +16,6 @@ Context: [project](context/project-context.md), [technical](context/technical-co
 - [Phase 00A review](governance/phase-00a-review.md)
 - [Technical debt register](governance/technical-debt.md)
 - [Ecuador Industry Map](business/industry-map.md)
+
+- [Data Sources Catalog](business/data-sources-catalog.md)
+- [Data source record template](../templates/data-source-record.md)
