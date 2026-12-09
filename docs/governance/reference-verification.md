@@ -57,3 +57,15 @@ Reviewer ChatGPT, 2026-12-09, reviewed register at 7ec6bc9f2ab7b0bb4a37763c6659d
 | REF-010 | Understanding GitHub Actions, overview and components | Supported; event, YAML, jobs, steps and runners; no pricing or actual execution claim. |
 
 Ten of ten registered records now directly revalidated; overall external-claim denominator still unknown. No contradictions in scoped claims. Remaining method origins and other batches pending. No license clearance for datasets inferred.
+
+## Checkpoint 5 — specification and architecture references
+Reviewer ChatGPT, 2026-12-09; register, methodology and documentation standard read at 039b3d49cb4fde5f3e5cd95a2b09b6770d8ad14d. Actual web retrieval in this increment:
+| ID | Source and locator | Claim / disposition |
+|---|---|---|
+| REF-011 | Den Delimarsky, GitHub, [Spec-driven development with AI](https://github.blog/ai-and-ml/generative-ai/spec-driven-development-with-ai-get-started-with-a-new-open-source-toolkit/), 2025-09-02, definition and four phases | Supported: specification precedes implementation and guides validation. Primary account of Spec Kit, not origin of all SDD; BOIP does not adopt the toolkit or claim its benefits measured. |
+| REF-012 | Michael Nygard, [Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions), 2011-11-15, Decision section | Supported: significant decisions, context/status/consequences and supersession. BOIP alternatives and review triggers are local additions. |
+| REF-013 | IETF, [About RFCs](https://www.ietf.org/process/rfcs/), Introduction and Structure | Partially supported: historical name and technical publication series; BOIP uses RFC as internal proposal for discussion, not an IETF publication. RFC Editor about URL inaccessible in this retrieval; IETF alternative consulted. |
+| REF-014 | OMG, [BPMN 2.0.2](https://www.omg.org/spec/BPMN/2.0.2/), formal versions and normative documents, January 2014 | Partially supported: official standard identity and version confirmed; normative PDF opened but specific activity/gateway semantics not inspected in this increment. No compliance claim. |
+| REF-015 | Mermaid contributors, [About Mermaid](https://mermaid.js.org/intro/), introduction, displayed version 12.4.1 | Supported: text-based diagram definitions rendered by JavaScript; version displayed on docs is not installed BOIP version. |
+
+Evidence integrity: prior checkpoints 2–4 contain consultation assertions whose actual retrieval outputs are not present in the current context. Treat REF-001–010 as requiring direct source recheck before final acceptance, rather than relying on earlier assistant assertions. Five new records, three supported and two partial; 15 registered, global denominator unknown. No executable change. Pending FDE, DevSecOps, context engineering, human oversight and BPMN semantics.
