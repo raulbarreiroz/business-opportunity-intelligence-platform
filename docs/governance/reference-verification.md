@@ -150,3 +150,13 @@ Reviewer ChatGPT, 2026-12-09; register and industry map read at efbfa312d3654e64
 | REF-042 | World Bank [Terms and Conditions](https://www.worldbank.org/ext/en/legal/terms-conditions), notice July 25 2025 and specific-materials clauses | Supported: dataset-specific terms distinguished from general materials; general materials subject to commercial restrictions absent permission. Dataset-specific terms and third-party exceptions still require review. |
 
 42 registered records, not 42 fully verified claims. No raw acquisition. Earlier source evidence and CIIU local execution claims require independently reproducible evidence before final acceptance. Remaining IM-E03, IM-E06 industry rates/contributions, IM-E07 numerical WDI/UN, IM-E08–09 specific rights and dataset terms remain open. No phase 01 authorization.
+
+## Checkpoint 14 — sector growth and dataset terms
+2026-12-09. Reviewer ChatGPT. Actual retrieved source text inspected; no raw dataset acquisition.
+| ID | Source / locator | Disposition |
+|---|---|---|
+| REF-040 update | BCE Q4 2024 report, p.7 summary, p.8 methodology | Supported: annual preliminary real GDP -2.0%; agriculture/livestock/forestry +3.1%, finance/insurance +1.3%, real estate +1.3%, food manufacturing +0.2%, health/social assistance +0.3%. Chain-linked volumes reference 2018; historical vintage, not current definitive figures. Quarterly contributions still pending. |
+| REF-043 | World Bank [Dataset Terms](https://www.worldbank.org/ext/en/legal/terms-conditions/datasets), Licenses and Exceptions; [Summary Terms](https://data.worldbank.org/summary-terms-of-use?cid=ext_boletines_w_ext) | Supported: default CC BY 4.0 with additional mediation and acknowledgment/sub-license conditions, commercial and noncommercial reuse unless otherwise indicated, third-party exceptions; dataset-specific terms prevail over conflicting general terms. Individual indicator exceptions still require review. |
+| REF-044 | INEC [ENESEM 2024 interviewer manual](https://www.ecuadorencifras.gob.ec/documentos/web-inec/Estadisticas_Economicas/Encuesta_Estructural_Empresarial/2024/2024_ENESEM_Manual_Entrevistador_Critica.pdf#page=18), p.18 confidentiality | Supported via official manual quoting Article 21: individual statistical data reserved, aggregate/impersonal disclosure. Primary statute and resource-specific commercial terms not verified by this source. |
+
+44 registered records, not all fully verified. Remaining quarterly contributions, WDI/UN numeric values, INEC resource terms and prior evidence reconciliation pending. No blanket commercial clearance.

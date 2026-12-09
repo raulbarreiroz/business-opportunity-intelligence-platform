@@ -80,3 +80,6 @@ PR15 structural comparison of supplied classifiers: [CIIU structural audit](ciiu
 
 ## PR15 macro and rights increment
 REF-040–042 in [reference verification](../governance/reference-verification.md), directly consulted 2026-12-09: BCE preliminary 2024 real GDP change -2.0% and document-specific reproduction with attribution; WDI services indicator CC BY 4.0, numeric value not recovered; World Bank general terms distinguish datasets from other materials. Do not infer blanket commercial clearance. Preserve release vintage and resource-specific rights. Remaining numerical and rights claims pending.
+
+## PR15 sector growth and dataset terms
+REF-040 update confirms all five annual positive sector growth rates in IM-E06, historical preliminary 2024 vintage, chain-linked volumes reference 2018. REF-043 confirms World Bank default dataset CC BY 4.0 commercial reuse subject to additional conditions and exceptions. REF-044 supports statistical confidentiality via INEC official manual quoting Article 21, not a dataset commercial license. See [reference verification](../governance/reference-verification.md). Remaining quarterly contributions, numerical WDI/UN and resource-specific INEC terms pending.
