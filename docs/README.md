@@ -53,3 +53,5 @@ Context: [project](context/project-context.md), [technical](context/technical-co
 - [CIIU structural audit](business/ciiu-structural-audit.md)
 
 - [Phase 01 local CSV profiling (BOIP-P01-T001)](data/local-csv-profiling.md)
+
+- [DS-001 source validation (BOIP-P01-T002)](data/scvs-source-validation.md)

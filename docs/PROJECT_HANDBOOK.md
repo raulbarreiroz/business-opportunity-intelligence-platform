@@ -13,7 +13,7 @@ Start with economic and industry context, company economics, value chains and cu
 ## 5. Repository architecture
 Root README introduces the project; AGENTS.md instructs agents; CONTRIBUTING.md governs contributions. docs/governance holds rules, docs/context durable context, docs/architecture decisions and future designs, docs/roadmap planned outcomes. templates contains reusable contracts; .agents/skills provides portable procedures (explicit loading may be needed); .github holds issue/PR forms and CI; scripts contains executable validators. .gitignore excludes common local artifacts. New folders require a concrete responsibility, not empty scaffolding.
 ## 6. Technical architecture
-No application architecture has been implemented. Python, SQL and PostgreSQL are candidates for data work, not approved application decisions. API, frontend and AI components will be justified by validated needs. Document context, components, runtime, deployment, security, quality and trade-offs progressively using arc42/C4. Current implemented technical capability is governance validation.
+No application architecture has been implemented. Python, SQL and PostgreSQL are candidates for data work, not approved application decisions. API, frontend and AI components will be justified by validated needs. Document context, components, runtime, deployment, security, quality and trade-offs progressively using arc42/C4. Current implemented technical capabilities are governance validation and local CSV profiling.
 ## 7. Data engineering
 Planned: source catalog, lawful access, reproducible ingestion, raw provenance, schemas, transformations, contracts, quality checks and lineage. SUPERCIAS is a candidate, access and licensing not verified here. Preserve extraction dates and limitations; do not commit restricted or sensitive raw data.
 ## 8. Analytics and BI
@@ -71,5 +71,5 @@ See [audit](governance/retrospective-knowledge-audit.md) for expanded foundation
 ## Incremental inspection
 Use [inspection protocol](governance/repository-inspection-protocol.md) for bounded, recoverable repository audits.
 
-## Phase 01 first functional increment (unmerged Draft PR)
-The owner authorized beginning phase 01 on 2026-12-10. BOIP-P01-T001 introduces a bounded local CSV profiler and synthetic tests; see [BOIP-DOC-025](data/local-csv-profiling.md). This is not a verified real-source ingestion or a database. The DS-001 source rights, privacy, retrieval and schema controls continue to block acquisition. [Project state](context/project-state.md) records the reconciled PR #15 merge and task status; TD-003/005 remain open. The new functional work needs its own CI and explicit owner merge approval.
+## Phase 01 first functional increment (merged PR #16)
+The owner authorized beginning phase 01 on 2026-12-10. BOIP-P01-T001 introduces a bounded local CSV profiler and synthetic tests; see [BOIP-DOC-025](data/local-csv-profiling.md). This is not a verified real-source ingestion or a database. The DS-001 source rights, privacy, retrieval and schema controls continue to block acquisition. [Project state](context/project-state.md) records the reconciled PR #15 merge and task status; TD-003/005 remain open. T001 merged at `b8d1b3420b8aa6687a6edce671abbbf1de4b5f59`. [T002 documentary research](data/scvs-source-validation.md) is under review; real acquisition remains blocked.
