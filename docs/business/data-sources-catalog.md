@@ -1,12 +1,14 @@
 ---
 id: BOIP-DOC-011
 title: Data Sources Catalog
-version: 1.2.8
+version: 1.2.9
 status: proposed
 type: research
 owner: repository-maintainer
 ---
 # Data Sources Catalog
+
+**Controlling evidence status (PR #15, checkpoint 61):** External-source assertions, consultation dates, numeric observations and license descriptions in this document are historical provisional leads, not independently authenticated evidence. Earlier verification wording does not establish reliance. Apply the reference verification register before formal attribution, quantitative reliance or resource use. Local design rules remain in force; no operational authorization.
 BOIP-P00B-T004 / E00.04. Objective BOIP-OBJ-001/002. Ecuador; desk review 2026-12-08. Source documentation inspected, not file downloads or API execution. All sources are candidates; no ingestion authorized by this catalog. Priority is proposed engineering sequence, not market ranking.
 | ID | Publisher and official locator | Coverage, grain and freshness | Access and rights | Proposed use and gaps |
 |---|---|---|---|---|
