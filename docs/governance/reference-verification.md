@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-023
 title: External Reference Verification and State Reconciliation
-version: 0.1.17
+version: 0.1.18
 status: proposed
 type: review
 owner: repository-maintainer
@@ -560,4 +560,17 @@ Local evidence: engineering-methodology.md HAEF v1.1.0 and development-workflow.
 | REF-014 | [OMG BPMN 2.0.2](https://www.omg.org/spec/BPMN/2.0.2/), lines 89–115 | Partial: normative PDF and machine-readable schemas identified; gateway and sequence-flow semantics not freshly verified. Documentation standard prescribes BPMN for business processes; no actual model inspected. |
 | REF-015 | [Mermaid introduction](https://mermaid.js.org/intro/), lines 196–214 | Supports text-defined diagrams rendered by software. Documentation standard prefers Mermaid; no actual diagram rendering or runtime topology verified. |
 No external templates or code copied. Specific reuse licenses not verified; no reuse clearance implied. REF-011/012/015 scoped conceptual support; REF-013/014 partial, do not rely on unverified details. No new diagrams, tools or controls required for this documentary increment. Deferred detailed notation and rendering checks are applicability-dependent, not waived for future deliverables. TD-003/005 remain open. Historical claims not independently authenticated here remain provisional. No merge, acquisition or deployment. CI pending.
+
+
+
+## Checkpoint 58 — B06.4 bounded review
+2026-12-10; parent f1ffe94b439a90d6e441e6d4efd47cfcc94bbd77; CI 48556180181 success.
+| Ref | Direct retrieval and disposition | BOIP application and remaining limits |
+|---|---|---|
+| REF-016 | [NIST SP 800-218 v1.1](https://csrc.nist.gov/pubs/sp/800/218/final), February 2022, abstract lines 65–79: secure practices integrated into SDLC; scoped support | HAEF security integration policy; no SSDF control-by-control assessment or certification. |
+| REF-017 | [Anthropic Engineering](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents), 2025-09-29, lines 42–64, 71–75: selective context curation and finite attention; scoped support | HAEF versioned context and bounded retrieval; no measured productivity or deterministic output claim. |
+| REF-018 | [NCCoE introduction](https://pages.nist.gov/nccoe-devsecops/introduction.html): zero readable lines; unverified | Owner approval is local policy; no external oversight claim relied upon. |
+| REF-019 | [Palantir careers](https://www.palantir.com/careers/open-positions/): only sitemap and iframe returned; unverified | FDE is a local project objective, not verified universal role definition; no customer pilot claimed. |
+| REF-020 | [CIPD PESTLE](https://www.cipd.org/en/knowledge/factsheets/pestle-analysis-factsheet/), 2025-03-21, lines 286–329: six external factors and strategic context; scoped practitioner support | Research methodologies table and synthetic example directly read; no actual market evidence or demand forecast. |
+No reuse licenses independently checked; no external templates copied. REF-018/019 retrieval failures retained, not accepted; remove unsupported attribution from current methodology, retain historical record. Detailed control assessment and actual customer research deferred until applicable, mandatory security/privacy/authorization gates unchanged. TD-003/005 open. No new tools, acquisition, merge or deployment. CI pending.
 
