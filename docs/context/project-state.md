@@ -9,3 +9,6 @@ State reconciliation baseline: 2026-12-09, master dfdd0acaef468bb5aa8215bdf0220f
 
 
 PR15 checkpoint 61: 46 reference IDs dispositioned, historical external assertions provisional under the controlling evidence gate in [reference verification](../governance/reference-verification.md). TD-003/005 remain open. Final semantic/diff review and current CI required before readiness; no merge or phase 01 authorization. Next bounded action is final diff review, not another reference audit.
+
+
+Checkpoint 62: bounded final review completed for material changes; historical external evidence remains provisional. Await current CI and explicit owner acceptance of documentary qualification and merge authorization. Phase 01 requires separate authorization.
