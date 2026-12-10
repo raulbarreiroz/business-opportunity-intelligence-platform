@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-023
 title: External Reference Verification and State Reconciliation
-version: 0.1.13
+version: 0.1.14
 status: proposed
 type: review
 owner: repository-maintainer
@@ -500,3 +500,25 @@ Parent 1ad2d26f6c4babeb248b1de9eaecae9b7567efc9; CI 48442787333 success.
 
 BOIP gate: retain indicator code, economy, year, observation precision, release/retrieval date, unit, denominator, classification and source/license. Compare same year and compatible methodology; distinguish missing from zero; no forced sum to 100 or equal weighting of country shares; no direct mapping to national CIIU or ENESEM enterprise universe. CC BY-4.0 label is resource-specific evidence; verify attribution, exceptions and intended use before operational approval. No acquisition or implementation authorized.
 TD-003/005 open. B05.5 next; REF-035 and REF-040 remaining claim review not silently closed. CI pending.
+
+
+## Checkpoint 54 — B05.5 P1 consolidation
+Parent a8741515268dfa89410bd56f6836929329fd0c73; Governance CI 48553596847 success. Earlier empty run list resolved without workflow changes; cause unknown.
+2026-12-10 fresh primary PDF retrieval and visual inspection: [INEC REEM bulletin 01-2026](https://www.ecuadorencifras.gob.ec/documentos/web-inec/Estadisticas_Economicas/Registro_Empresas_Establecimientos/2025/Semestre_I/Boletin_REEM_2025.pdf#page=9), p9 figure4 (turn749187view0), 2024 enterprise shares services 52.3, commerce 34.0, manufacturing 8.6, agriculture 2.5, construction 2.5, mining 0.1, extraterritorial 0.0 percent (rounded); note20 RIMPE reporting change. [p10 figure7](https://www.ecuadorencifras.gob.ec/documentos/web-inec/Estadisticas_Economicas/Registro_Empresas_Establecimientos/2025/Semestre_I/Boletin_REEM_2025.pdf#page=10) (turn749187view1) sales shares commerce 36.4, services 26.9, manufacturing 20.2, agriculture 7.2, mining 6.9, construction 2.4. Table3 nominal growth 3.3% versus real -1.2%; note21 GDP deflator reference 2018. PDF text turn551457view0 lines56–70,125–139,188–214 also confirms 2024 definitive totals, 2025 provisional totals, inclusion, CIIU4.1 since 2023 and tax domicile.
+[BCE Q4 2024 report](https://contenido.bce.fin.ec/documentos/informacioneconomica/cuentasnacionales/trimestrales/Informe_CNTIVTrim2024.pdf#page=12) p12 figure3 (turn749187view2): agriculture 10.9% / 0.7 pp; commerce 2.6% / 0.4 pp; mining -8.1% / -0.7 pp; professional/technical -11.7% / -0.8 pp. Other GDP elements +0.3 pp. Q4 interannual, not annual. Chain volume reference 2018. PDF turn551457view1 lines13–15 and119–124 confirms document reproduction with attribution and preliminary annual -2.0%; no blanket dataset license.
+| Ref | Current evidence disposition | Remaining gate |
+|---|---|---|
+| REF-030 | 2024 totals freshly corroborated; 2025 semi-definitive historical only | latest vintage and aggregate rights |
+| REF-031 | provisional totals freshly corroborated | resource rights |
+| REF-032 | historical scoped results | independent retrieval and rights |
+| REF-033 | historical partial sampling evidence | discrepancies, weights and rights |
+| REF-034 | fresh CIIU transition and domicile evidence | concordance and provenance |
+| REF-035 | fresh visual support; prior 0.2 mining contradicted | aggregate rights |
+| REF-036 | historical partial nominal evidence | full sector table and rights |
+| REF-037 | historical partial metadata | physical validation and rights |
+| REF-038 | historical partial establishment metadata | keys, coverage and rights |
+| REF-039 | historical structural audit only | eight mappings quarantined, C322 and provenance |
+| REF-040 | fresh scoped report support | latest vintage, dataset rights |
+| REF-041 | historical scoped WDI evidence | exact series, exceptions and independent retrieval |
+Historical assertions are not newly authenticated by this consolidation. No global acceptance implied. REEM: separate grain/vintage, block identifying linkage, verify exact terms. ENESEM: weights/domain and rights gate. BCE: distinguish nominal/real/contributions, no additive chained volumes or direct ENESEM comparison. WDI: code/year/denominator/license exceptions. CIIU: B04 semantic and hierarchy gates unchanged. B05 documentary consolidation complete, substantive acceptance partial. TD-003/005 open. No acquisition, merge or deployment. CI pending.
+
