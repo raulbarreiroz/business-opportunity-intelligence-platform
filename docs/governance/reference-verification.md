@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-023
 title: External Reference Verification and State Reconciliation
-version: 0.1.19
+version: 0.1.20
 status: proposed
 type: review
 owner: repository-maintainer
@@ -587,4 +587,16 @@ Directly retrieved institutional/author pages on this date:
 | REF-024 | [Lean Startup methodology](https://theleanstartup.com/principles?level=1), Develop an MVP and Validated Learning, lines 23–33 | Scoped support for feedback loop, learning and pivot decisions. Local manual experiment and thresholds are adaptations, not upstream requirements. |
 | REF-025 | [Steve Blank, Customer Development Manifesto part 5](https://steveblank.com/2009/09/), September 17 2009, lines 349–379 | Scoped support for four iterative stages, discovery hypothesis testing and repeatable sales validation before scaling. Local interview and offer gates are uncalibrated learning rules, not proof of demand. |
 Directly inspected research-methodologies.md and customer-discovery-framework.md. No interviews, experiments, sales or actual value-chain analysis executed. Original books, diagram taxonomy and reproduction licenses not independently checked; no external diagrams/templates copied or reuse permission asserted. Keep detailed taxonomy provisional until needed; no additional audit solely for completeness. TD-003/005 remain open; TD-007 calibration unchanged. No acquisition, outreach, merge or deployment. CI pending.
+
+
+
+## Checkpoint 60 — B06.6 bounded review
+2026-12-10; parent 67183a3ad10316c13f7905c1b42c15d313545090; CI 48556673910 success.
+| Ref | Observed source and disposition | Local application |
+|---|---|---|
+| REF-026 | [Strategyzer official Canvas](https://www.strategyzer.com/library/the-business-model-canvas), lines 59–62, 109–119: nine blocks and revisable claims; scoped support. Lines 141–150 offer free download/team sharing, not blanket commercial redistribution permission. | Research methodologies lists nine blocks; synthetic example only. |
+| REF-027 | [IBM CRISP-DM](https://www.ibm.com/docs/en/cloud-paks/cp-data/5.4.x?topic=modeler-understanding-preparing-data): access failed; unverified in this batch. | Six-stage description remains provisional; local iterative analysis approach does not require formal CRISP-DM adoption. |
+| REF-028 | [Stripe market sizing](https://stripe.com/nz/resources/more/tam-sam-and-som), updated 2026-10-28, lines 297–350: nested markets and bottom-up buyer count times annual revenue; scoped practitioner support. | Synthetic 1000/200/20 buyers times USD120/year gives USD120000/24000/2400; no real market estimate. |
+| REF-029 | [SBA calculator](https://bec.www.sba.gov/): access failed; attribution unverified. | Algebra independently checked: q*(p-c)-F >= 0 implies q >= F/(p-c) for positive contribution; integer minimum ceil(F/(p-c)). Example p=30,c=12,F=90 gives 5 units. No actual profitability claim. |
+No templates downloaded or licenses independently verified. No additional retries solely for completeness. All 46 reference IDs now have documented batch dispositions, not 46 verified sources. Final consolidation must reconcile historical assertions against actual evidence, qualify unsupported claims, review final diff and TD-003/005; do not treat CI as semantic acceptance. No acquisition, merge or deployment. CI pending.
 
