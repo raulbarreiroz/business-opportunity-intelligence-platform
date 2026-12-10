@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-023
 title: External Reference Verification and State Reconciliation
-version: 0.1.14
+version: 0.1.15
 status: proposed
 type: review
 owner: repository-maintainer
@@ -521,4 +521,17 @@ Parent a8741515268dfa89410bd56f6836929329fd0c73; Governance CI 48553596847 succe
 | REF-040 | fresh scoped report support | latest vintage, dataset rights |
 | REF-041 | historical scoped WDI evidence | exact series, exceptions and independent retrieval |
 Historical assertions are not newly authenticated by this consolidation. No global acceptance implied. REEM: separate grain/vintage, block identifying linkage, verify exact terms. ENESEM: weights/domain and rights gate. BCE: distinguish nominal/real/contributions, no additive chained volumes or direct ENESEM comparison. WDI: code/year/denominator/license exceptions. CIIU: B04 semantic and hierarchy gates unchanged. B05 documentary consolidation complete, substantive acceptance partial. TD-003/005 open. No acquisition, merge or deployment. CI pending.
+
+
+
+## Checkpoint 55 — B06.1 documentation and naming methods
+2026-12-10; parent 29ac77b93fc6520658bd2edb27c0d34723a0eb27; prior CI 48553915835 success. Fresh direct primary page retrieval:
+| Ref | Source and observed locator | Scoped disposition and local application |
+|---|---|---|
+| REF-001 | [Write the Docs](https://www.writethedocs.org/guide/docs-as-code/) lines 47–70,176 | Supported: versioned text, review and tests; BOIP-DOC-001 requires PR/CI/owner approval locally. Actual Git writes and prior CI observed; semantic quality and branch protection not established. CC BY-NC-SA 4.0 footer; no copied template. |
+| REF-002 | [Diataxis](https://diataxis.fr/) lines 33–49,90 | Supported: four user-need forms, no implementation constraint. BOIP-DOC-001 defines them; corpus-wide fitness not audited. Copyright notice, no explicit reuse license observed on retrieved page. |
+| REF-003 | [arc42](https://arc42.org/overview/) lines 30–40,65 | Supported: twelve adaptable sections; progressive adoption local. No architecture completeness audit. CC BY-SA 4.0 footer. |
+| REF-004 | [C4](https://c4model.com/) lines 32–42,48–50 | Supported: four hierarchical views, notation/tool independence; Mermaid preference local. No runtime topology verified. Website/example diagrams CC BY 4.0. |
+| REF-005 | [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/) lines 50–70,120–136 | Supported: type/description, optional scope, breaking change syntax and case-insensitivity except breaking-change token. BOIP-DOC-002 adds scope, lowercase, imperative English, branch/PR rules. No upstream license determination in this increment. |
+Local standards read directly on parent: BOIP-DOC-001 v1.2.3 and BOIP-DOC-002 v1.0.1. Policy alignment is not certification or full implementation evidence. Pending: representative document purpose review, architecture view applicability and actual/proposed labels, naming validator coverage and branch protection. No new enforcement or tests implemented. No productivity claim. Five scoped claims supersede CP40 provisional disposition for these claims only. TD-003/005 open; no acquisition, merge or deployment. CI pending.
 
