@@ -1,4 +1,4 @@
-# Human–AI Engineering Framework (HAEF) v1.1.2
+# Human–AI Engineering Framework (HAEF) v1.1.3
 Internal, provider-neutral methodology; not an industry standard. Human-directed, AI-assisted, specification-driven, evidence-based and reproducibly validated. Model outputs are not assumed deterministic.
 
 ## Principles
@@ -27,7 +27,7 @@ Reference correspondence: Agile, Kanban and TDD descriptions are bounded by REF-
 
 SDD and ADR references REF-011/012 and RFC distinction REF-013: see [reference verification](reference-verification.md). Internal RFC proposals are not IETF publications; no Spec Kit adoption implied.
 
-Security integration, context retrieval and human oversight are supported by REF-016–018; FDE customer proximity is partially supported by REF-019. Bounded pilots and measured outcomes remain BOIP objectives, not a universal role definition. See [reference verification](reference-verification.md).
+Security integration and context selection have scoped support in REF-016/017. REF-018/019 remain unverified; human oversight and FDE objectives are local choices. Bounded pilots and measured outcomes remain BOIP objectives, not a universal role definition. See [reference verification](reference-verification.md).
 
 ## Resilient incremental execution
 HAEF adopts adaptive batching, tool budget management, content-identity-based review reuse, checkpoint/resume, idempotent retries and fail-safe execution as local engineering principles. Apply the [repository inspection protocol](repository-inspection-protocol.md) proportionally to code, data and documentation tasks. Unknown tool capacity is a constraint, not a numeric assumption; evidence and authorization gates are unchanged. No productivity improvement is asserted without measurement.
@@ -44,3 +44,7 @@ Classify unresolved findings: blocking (mandatory acceptance, material correctne
 Reuse valid evidence per inspection protocol; recheck only on material change, freshness requirement, missing evidence or explicit review need. After two consecutive batches without new decision-relevant evidence or reduction of a blocking risk, stop expanding the investigation, record the gap and propose a bounded alternative or owner decision. This is a review trigger, not permission to skip required coverage. Do not recursively audit audit artifacts beyond their applicable acceptance criteria.
 At each handoff report functional progress separately from documentation, commits, CI and reference coverage. Phase-count percentages are unweighted indicators, not effort estimates. Once scoped acceptance is met, stop polishing, request review and advance to the next authorized functional increment. For PR #15 finish the existing bounded audit, reconcile debt and request explicit merge authorization; phase 01 requires separate authorization. Prefer a minimal lawful reproducible data-engineering increment next, not another governance-only PR unless a concrete blocker warrants it. No acquisition, merge or deployment authorized by this lesson.
 
+
+
+## B06.4 boundary
+See [checkpoint 58](reference-verification.md). No SSDF certification, measured context improvement or external FDE role validation implied.
