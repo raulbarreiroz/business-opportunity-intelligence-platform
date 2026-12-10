@@ -90,6 +90,46 @@ class TestProfileCsv(unittest.TestCase):
             main([str(self.path), '--source-id', 'SYNTHETIC', '--release', 'v1', '--output', str(self.path)])
         self.assertEqual(self.path.read_bytes(), original)
 
+    def test_byte_limit(self):
+        self.write('company,year\nA,2025\n')
+        size = self.path.stat().st_size
+        self.assertEqual(self.run_profile(max_bytes=size)['input_bytes'], size)
+        with self.assertRaisesRegex(ValueError, 'byte limit'):
+            self.run_profile(max_bytes=size-1)
+
+    def test_key_limit(self):
+        self.write('company,year\nA,2025\nA,2025\nB,2025\n')
+        self.assertEqual(self.run_profile(max_keys=2)['key']['duplicate_excess'], 1)
+        with self.assertRaisesRegex(ValueError, 'key limit'):
+            self.run_profile(max_keys=1)
+
+    def test_duplicate_key_columns(self):
+        self.write('company,year\nA,2025\n')
+        with self.assertRaisesRegex(ValueError, 'Duplicate key'):
+            profile(self.path, source_id='SYNTHETIC', release='v1', key=['company','company'])
+
+    def test_existing_output_preserved(self):
+        self.write('company,year\nA,2025\n')
+        output = self.path.with_suffix('.json')
+        output.write_text('existing')
+        with self.assertRaises(FileExistsError):
+            main([str(self.path), '--source-id', 'SYNTHETIC', '--release', 'v1', '--output', str(output)])
+        self.assertEqual(output.read_text(), 'existing')
+
+    def test_snapshot_survives_source_replacement(self):
+        from unittest.mock import patch
+        import profile_csv
+        original = self.path.read_bytes() if self.path.exists() else b'company,year\nA,2025\n'
+        self.path.write_bytes(original)
+        wrapper = profile_csv.io.TextIOWrapper
+        def replace_source(*args, **kwargs):
+            self.write('company,year\nB,2025\nC,2025\n')
+            return wrapper(*args, **kwargs)
+        with patch.object(profile_csv.io, 'TextIOWrapper', side_effect=replace_source):
+            result = self.run_profile(expected_sha256=hashlib.sha256(original).hexdigest())
+        self.assertEqual(result['row_count'], 1)
+        self.assertEqual(result['sha256'], hashlib.sha256(original).hexdigest())
+
 
 if __name__ == '__main__':
     unittest.main()
