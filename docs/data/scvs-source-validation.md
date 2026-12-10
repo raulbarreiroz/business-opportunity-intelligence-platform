@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-026
 title: DS-001 SCVS source validation
-version: 0.1.6
+version: 0.1.7
 status: proposed
 type: specification
 owner: repository-maintainer
@@ -95,3 +95,14 @@ Transfer: approved HTTPS endpoint only, validate TLS, block unapproved redirects
 T001 integration: run existing local profiler against approved snapshot, reconcile report hash with manifest, fail on mismatch or profiler limits; profiler output may itself require restricted handling. Contract validation and semantic gates remain separate. No raw data in Git or CI. PostgreSQL staging requires separate approval and validated schema.
 Proposed synthetic acceptance cases ACQ-01 denied authorization causes zero network calls; ACQ-02 invalid TLS/redirect rejected; ACQ-03 interrupted/oversized transfer never published; ACQ-04 identical bytes deduplicate snapshot but retain event provenance; ACQ-05 changed bytes produce new snapshot; ACQ-06 concurrent attempts cannot overwrite; ACQ-07 hash mismatch blocks profiling/staging; ACQ-08 schema/privacy failure blocks downstream processing; ACQ-09 crash recovery detects orphan manifest/file and fails closed; ACQ-10 logs and CI contain no raw values or secrets. Not executed.
 L06 design recorded, implementation deferred. L07 must consolidate existing blockers rather than add speculative controls: direct endpoints, resource-specific rights, complete dictionary, formulas and revision policy, privacy review, retention and infrastructure limits. Empirical grain checks require separately authorized acquisition. TD-003/005 remain open. No merge authorization.
+
+
+## L07a — documentary blocker resolution (2026-12-10)
+E01 directly reopened: https://appscvsmovil.supercias.gob.ec/ranking/reporte.html . Documented field inventory (not observed CSV headers):
+R01 (6): expediente, ruc, nombre, tipo, pro_codigo, provincia.
+R03 (2): ciiu, descripcion.
+R04 (2): id_segmento, segmento.
+R02 (53): anio, expediente, posicion_general, cia_imvalores, id_estado_financiero, ingresos_ventas, activos, patrimonio, utilidad_an_imp, impuesto_renta, n_empleados, ingresos_totales, utilidad_ejercicio, utilidad_neta, cod_segmento, ciiu_n1, ciiu_n6, liquidez_corriente, prueba_acida, end_activo, end_patrimonial, end_activo_fijo, end_corto_plazo, end_largo_plazo, cobertura_interes, apalancamiento, apalancamiento_financiero, end_patrimonial_ct, end_patrimonial_nct, apalancamiento_c_l_plazo, rot_cartera, rot_activo_fijo, rot_ventas, per_med_cobranza, per_med_pago, impac_gasto_a_v, impac_carga_finan, margen_bruto, margen_operacional, rent_neta_ventas, rent_ope_patrimonio, rent_ope_activo, roe, roa, fortaleza_patrimonial, gastos_financieros, gastos_admin_ventas, depreciaciones, amortizaciones, costos_ventas_prod, deuda_total, deuda_total_c_plazo, total_gastos.
+cia_imvalores documented mapping 1=yes, 0=no. Physical token encoding unknown. Annual summary population described as active companies with submitted financial statements; historical status timing unresolved. No explicit resource license on inspected page; citation requested and personalized report purpose stated. No CSV link followed.
+E10: SCVS Dirección Nacional de Investigación y Estudios, https://appscvsmovil.supercias.gob.ec/ranking/recursos/referencia_indicadores.pdf , 16 pages, consulted 2026-12-10. R05 direct documentary URL confirmed. Page 1: ROE=net profit/equity; ROA=net profit/total assets; current ratio=current assets/current liabilities; gross margin=(sales-cost of sales)/sales; leverage=assets/equity. Formula evidence does not establish CSV scaling, rounding or actual implementation. Page 1 payment period denominator purchases conflicts with section 3.5 (PDF page 10) denominator inventories and mislabeled equation. Block reproduction of per_med_pago pending clarification. Page 2 footnote excludes zero indicators from branch/subbranch medians; do not generalize to all statistics or silently discard zeros. Preserve source methodology separately from BOIP metrics.
+L04 documentary inventory reconciled (63 fields across four resources); physical schema, privacy review and allowlist remain open. L05 selected formulas documented, discrepancy and revision/grain remain open. L01 R05 endpoint resolved; CSV endpoints still unresolved. L02 rights still unresolved. No real business records acquired. Next prioritize resource-specific terms and remaining endpoint metadata; no acquisition authorization. TD-003/005 open.
