@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-026
 title: DS-001 SCVS source validation
-version: 0.1.2
+version: 0.1.3
 status: proposed
 type: specification
 owner: repository-maintainer
@@ -41,3 +41,20 @@ Internal resource IDs: R01 bi_compania.csv; R02 bi_ranking.csv; R03 bi_ciiu.csv 
 All consulted 2026-12-10 via documentary search excerpts. No exhaustive amendment or legal review claimed.
 
 Rights matrix: documentary research permitted by owner; acquisition, local storage, transformation of real records remain blocked pending resource-specific review and owner authorization; aggregate publication, raw redistribution and commercial derived products unresolved and not authorized; natural-person profiling excluded. General statutory support is not proof of resource-specific licensing. No explicit SCVS resource license or terms verified in this batch. L02 partial, not legal clearance. Next: resource-specific terms and L03 field-level privacy/security design. No real records acquired. TD-003/005 unchanged.
+
+
+## L03 — privacy and security design (2026-12-10)
+Design only; no controls implemented or empirically verified. E05–E09 provide preliminary legal context, not resource-specific clearance.
+Field policy: deny by default. Candidate corporate expediente, verified corporate RUC, corporate financial measures, province, CIIU and aggregate employee count require explicit approval; company name requires review for natural-person information. Exclude personal identifiers, representatives, natural-person shareholders, private addresses and contacts. Unknown fields block ingestion. Corporate status cannot be inferred solely from identifier format. No personal profiling.
+Control / future acceptance test:
+- SEC-01: resource-specific approved HTTPS origin and endpoint; reject unapproved hosts, redirects, invalid certificates; test with synthetic transport.
+- SEC-02: explicit byte, time, disk and decompression limits; abort oversized or malformed inputs; test boundary and interrupted transfer. Numeric limits TBD, not inherited automatically from T001.
+- SEC-03: isolated restricted staging outside repository; no public raw artifacts, secrets or record values in logs; test access and artifact exclusions.
+- SEC-04: SHA-256 of exact acquired bytes, source URL, UTC retrieval timestamp, size and contract version; verify mismatch detection. Digest alone does not prove publisher authenticity.
+- SEC-05: approved header allowlist and field classification; reject unknown, duplicate or disallowed fields before downstream persistence; test synthetic schema drift. Initial transfer itself requires privacy clearance; filtering is not a substitute.
+- SEC-06: least-privilege DB roles and parameterized loading; test unauthorized reads/writes and hostile CSV values. No DB implementation in T002.
+- SEC-07: retention, deletion and incident procedure approved before acquisition; minimize temporary copies; test cleanup on failure; do not promise secure erasure. Retention period TBD.
+- SEC-08: no external transmission of raw data or personal fields; synthetic fixtures only in CI; test logging and export boundaries, review aggregate disclosure risk before publication.
+- SEC-09: acquisition authorization gate defaults closed; fail if resource rights, privacy, storage and owner approval are absent; test negative cases.
+- SEC-10: verify storage encryption and key management against actual deployment threat model before real data; TLS in transit does not replace at-rest protection. No FDE or TLS implementation claim.
+No raw quarantine is authorized; if unexpected personal data is encountered in a future authorized transfer, stop processing, restrict access, follow approved incident/deletion procedure. L03 design recorded; actual field inventory, retention, infrastructure and tests unresolved. L01 direct endpoints and L02 resource-specific rights remain open. Research-only conditional GO unchanged; TD-003/005 open.
