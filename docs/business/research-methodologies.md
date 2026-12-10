@@ -1,12 +1,14 @@
 ---
 id: BOIP-DOC-007
 title: Research Methodologies
-version: 1.1.7
+version: 1.1.8
 status: proposed
 type: reference
 owner: repository-maintainer
 ---
 # Research methodologies
+
+**Controlling evidence status (PR #15, checkpoint 61):** External-source assertions, consultation dates, numeric observations and license descriptions in this document are historical provisional leads, not independently authenticated evidence. Earlier verification wording does not establish reliance. Apply the reference verification register before formal attribution, quantitative reliance or resource use. Local design rules remain in force; no operational authorization.
 Use the smallest useful combination, not a mandatory checklist. These are BOIP adaptations of established approaches, not claims of certification or exact upstream compliance.
 | Method | What and why | When/how | Output and limitation |
 |---|---|---|---|
