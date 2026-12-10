@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-023
 title: External Reference Verification and State Reconciliation
-version: 0.1.16
+version: 0.1.17
 status: proposed
 type: review
 owner: repository-maintainer
@@ -547,4 +547,17 @@ Local standards read directly on parent: BOIP-DOC-001 v1.2.3 and BOIP-DOC-002 v1
 | REF-009 | [GitHub Flow](https://docs.github.com/en/get-started/using-github/github-flow) lines 41–75 | Branch, commits, PR, feedback and merge supported; draft optional upstream, mandatory locally. |
 | REF-010 | [GitHub Actions](https://docs.github.com/en/actions/get-started/understand-github-actions) lines 30–79 | Events, YAML, jobs, steps and runners supported. GitHub Docs reuse license not inspected for either page. |
 Local evidence: engineering-methodology.md HAEF v1.1.0 and development-workflow.md read at parent. Actual .github/workflows/governance-ci.yml triggers pull_request to master on opened/synchronize/reopened/edited/ready_for_review; contents read, checkout pinned SHA with persist-credentials false, ubuntu-latest, five-minute timeout, concurrency cancellation, three validation commands. Prior job confirms execution, not semantic correctness or required-check enforcement. Draft PR and branch observed; independent review, branch protection, historical TDD sequence, Kanban metrics, pricing and full security audit not established. No deployment job in inspected workflow. No new executable controls or workflow changes. Five scoped conceptual dispositions supersede CP40 for these claims only; TD-003/005 open. CI pending; no acquisition, merge or deployment.
+
+
+
+## Checkpoint 57 — B06.3 bounded review
+2026-12-10; parent 06096c81b46d5329011cab3318eefc29258b13e0; prior CI 48555550572 success.
+| Ref | Observed primary source | Local application and limits |
+|---|---|---|
+| REF-011 | [GitHub, Delimarsky, 2025-09-02](https://github.blog/ai-and-ml/generative-ai/spec-driven-development-with-ai-get-started-with-a-new-open-source-toolkit/), article lines 410–449 | Supports specification before code and four Spec Kit stages. templates/specification.md directly read: problem, requirements, scope, acceptance and constraints. No Spec Kit installation or measured improvement established. |
+| REF-012 | [Nygard, 2011-11-15](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions), Context and Decision lines 9–37 | Supports short significant decision records and supersession. ADR-0001-ci-first.md directly read: context, alternatives, decision, consequences, accepted status and evidence links; no corpus-wide audit. |
+| REF-013 | [IETF RFCs](https://www.ietf.org/process/rfcs/), process navigation and overview lines 100–120 | Partial: official RFC publication context identified; detailed status taxonomy not freshly verified. templates/rfc.md directly read: proposed status, options, recommendation, risks and related ADR. Local proposals are not IETF publications. |
+| REF-014 | [OMG BPMN 2.0.2](https://www.omg.org/spec/BPMN/2.0.2/), lines 89–115 | Partial: normative PDF and machine-readable schemas identified; gateway and sequence-flow semantics not freshly verified. Documentation standard prescribes BPMN for business processes; no actual model inspected. |
+| REF-015 | [Mermaid introduction](https://mermaid.js.org/intro/), lines 196–214 | Supports text-defined diagrams rendered by software. Documentation standard prefers Mermaid; no actual diagram rendering or runtime topology verified. |
+No external templates or code copied. Specific reuse licenses not verified; no reuse clearance implied. REF-011/012/015 scoped conceptual support; REF-013/014 partial, do not rely on unverified details. No new diagrams, tools or controls required for this documentary increment. Deferred detailed notation and rendering checks are applicability-dependent, not waived for future deliverables. TD-003/005 remain open. Historical claims not independently authenticated here remain provisional. No merge, acquisition or deployment. CI pending.
 
