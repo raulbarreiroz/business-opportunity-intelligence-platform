@@ -1,4 +1,6 @@
 # BOIP Project Handbook
+
+**Controlling evidence status (PR #15, checkpoint 61):** External-source assertions, consultation dates, numeric observations and license descriptions in this document are historical provisional leads, not independently authenticated evidence. Earlier verification wording does not establish reliance. Apply the reference verification register before formal attribution, quantitative reliance or resource use. Local design rules remain in force; no operational authorization.
 A living explanatory guide, not a substitute for binding policies or actual repository state. Read the [index](README.md) for canonical records.
 ## 1. Project overview
 BOIP is intended to discover, validate and develop business opportunities in Ecuador using data, business research, software and AI. It also serves as an FDE learning portfolio. The initial additional budget is zero; income and pilot outcomes are goals, not achieved results. The charter was integrated in PR #4.
@@ -31,7 +33,7 @@ Test willingness to pay, alternatives, unit economics and feasibility before com
 ## 15. Learning and professional development
 For each deliverable explain theory, business purpose, engineering choices, evidence and portfolio relevance. Record actual learning and results rather than claiming skills from planned work.
 ## 16. References and glossary
-Reference starting points: [Diátaxis](https://diataxis.fr/), [arc42](https://arc42.org/overview), [C4](https://c4model.com/), [GitHub Actions](https://docs.github.com/en/actions), [Docs as Code](https://www.writethedocs.org/guide/docs-as-code/). These links are not independently verified in this PR. BOIP: Business Opportunity Intelligence Platform; HAEF: Human–AI Engineering Framework; FDE: Forward Deployed Engineering; ADR: Architecture Decision Record; RFC: Request for Comments; CI: Continuous Integration; UAT: User Acceptance Testing; BI: Business Intelligence.
+Reference starting points: [Diátaxis](https://diataxis.fr/), [arc42](https://arc42.org/overview), [C4](https://c4model.com/), [GitHub Actions](https://docs.github.com/en/actions), [Docs as Code](https://www.writethedocs.org/guide/docs-as-code/). Documentation-method references were checked in the [reference verification register](governance/reference-verification.md); GitHub Actions conceptual documentation was consulted on 2026-12-09 (REF-010); actual CI evidence is separate. BOIP: Business Opportunity Intelligence Platform; HAEF: Human–AI Engineering Framework; FDE: Forward Deployed Engineering; ADR: Architecture Decision Record; RFC: Request for Comments; CI: Continuous Integration; UAT: User Acceptance Testing; BI: Business Intelligence.
 
 ## Repository naming
 [Conventions](governance/naming-conventions.md) extend Conventional Commits to PRs and task-linked branches. This makes changes searchable and machine-checkable; CI validates syntax and matching IDs, not business meaning. Existing history is preserved.

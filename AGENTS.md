@@ -11,3 +11,6 @@ Read [technical debt register](docs/governance/technical-debt.md) during plannin
 Apply the [Technical and Methodological Knowledge Standard](docs/governance/engineering-explanation-standard.md). Inventory significant concepts, formulas, algorithms, technologies and business rules; plan applicable explanations and review them against code/evidence before readiness. Record justified non-applicability and gaps; do not equate CI with semantic completeness.
 
 For repository inspection apply [incremental protocol](docs/governance/repository-inspection-protocol.md); persist checkpoints and never claim unread files reviewed.
+
+
+Apply the [proportional governance and anti-overengineering rule](docs/governance/engineering-methodology.md#proportional-governance-and-prevention-of-methodological-overengineering). Prioritize the next authorized functional deliverable; define exit criteria, reuse valid evidence, distinguish blocking from nonblocking debt, and stop unnecessary methodological expansion. Never waive mandatory gates.

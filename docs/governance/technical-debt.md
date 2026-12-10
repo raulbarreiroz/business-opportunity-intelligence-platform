@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-009
 title: Technical Debt Register
-version: 1.1.0
+version: 1.1.1
 status: proposed
 type: register
 owner: repository-maintainer
@@ -21,3 +21,7 @@ Canonical backlog for known engineering and documentation gaps. IDs TD-NNN are l
 No remediation is implemented by recording debt. TD-001 needs owner/admin capability; other items need separately approved scope. No paid services.
 
 PR #11 merged at 646fec311b8a2106a7f4a1d1429a8d1ef190ec8d; TD-002/004 closure evidence: [CI run 48227088192](https://github.com/raulbarreiroz/business-opportunity-intelligence-platform/actions/runs/48227088192), job 148041387462, tested head e97222b1f2e154167f749856fb406cbdff862658, 18 tests passed, no Node20 warning. Structural coverage remains bounded by manifest and flat metadata/link checks. TD-007 owner elicitation approved for experimental use; see [profile](../business/swing-weighting.md). Empirical calibration, independence and stakeholder review remain pending. See [validation design](governance-validation.md).
+
+
+## PR15 reconciliation
+TD-003 remains open: checkpoint 61 dispositions cover all 46 IDs, but historical source assertions are not independently authenticated. Owner repository-maintainer; verify specific claims and rights before reliance, not another blanket audit. TD-005 remains open: lifecycle procedure proposed in documentation standard; verify actual merge and handoff before closure. Neither debt blocks unrelated design, but mandatory PR acceptance and operational gates remain.

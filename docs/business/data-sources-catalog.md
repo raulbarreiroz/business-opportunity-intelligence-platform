@@ -1,22 +1,24 @@
 ---
 id: BOIP-DOC-011
 title: Data Sources Catalog
-version: 1.2.0
+version: 1.2.9
 status: proposed
 type: research
 owner: repository-maintainer
 ---
 # Data Sources Catalog
+
+**Controlling evidence status (PR #15, checkpoint 61):** External-source assertions, consultation dates, numeric observations and license descriptions in this document are historical provisional leads, not independently authenticated evidence. Earlier verification wording does not establish reliance. Apply the reference verification register before formal attribution, quantitative reliance or resource use. Local design rules remain in force; no operational authorization.
 BOIP-P00B-T004 / E00.04. Objective BOIP-OBJ-001/002. Ecuador; desk review 2026-12-08. Source documentation inspected, not file downloads or API execution. All sources are candidates; no ingestion authorized by this catalog. Priority is proposed engineering sequence, not market ranking.
 | ID | Publisher and official locator | Coverage, grain and freshness | Access and rights | Proposed use and gaps |
 |---|---|---|---|---|
 | DS-001 | SCVS [ranking resources](https://appscvsmovil.supercias.gob.ec/ranking/reporte.html) | Annual financial filings; summaries 2010–2025; CSV refresh advertised every 24h | Four CSV downloads; public custom reporting purpose; commercial redistribution license unknown | First candidate for company analytics; download URL, encoding, size, schema, duplicates and terms require verification |
-| DS-002 | INEC [REEM](https://www.ecuadorencifras.gob.ec/registro-estadistico-de-empresas-reem-2024-definitivo-y-2025-provisional/), [ANDA](https://anda.inec.gob.ec/anda5/index.php/catalog/1312) | Annual enterprise/establishment statistics, 2024 definitive; vintages revised | Published tables and metadata; individual confidentiality; exact file formats and reuse permissions pending | Sector/geography denominators; no individual linkage or equivalence to SCVS population |
+| DS-002 | INEC [REEM](https://www.ecuadorencifras.gob.ec/registro-estadistico-de-empresas-reem-2024-definitivo-y-2025-provisional/), [ANDA](https://anda.inec.gob.ec/anda5/index.php/catalog/1312) | Annual enterprise/establishment statistics, 2024 definitive; vintages revised | Published tables and metadata; ANDA 1312 microdata terms verified (B05.1); aggregate reuse rights and exact file formats pending | Sector/geography denominators; no individual linkage or equivalence to SCVS population |
 | DS-003 | BCE [SDDS](https://contenido.bce.fin.ec/home1/estadisticas/dsbb/docs/hyperlink/HyperlinkSP.htm) | Macro series, quarterly GDP, national units; page updated weekly | Web tables and annex links; specific dataset license and machine-readable formats unverified | GDP/GVA, deflators, macro context; annual industry table still needed |
 | DS-004 | SRI [open data](https://www.sri.gob.ec/datos-abiertos), [statistics](https://www.sri.gob.ec/web/intersri/estadisticas-sri) | Aggregate taxpayer, sales/purchases and tax statistics; collection history since 2000; multidimensional monthly update | CSV documented; [guide](https://www.sri.gob.ec/o/sri-portlet-biblioteca-alfresco-internet/descargar/5c998f14-cf59-4a3f-aa2a-5af3e9fdfe1e/Gu%C3%ADa%20para%20el%20usuario%20Estad%C3%ADsticas%20Multidimensionales.pdf#page=18) shows CC BY 4.0; verify dataset-specific license | Sector/geography signals; reconciliation and tax vs accounting definitions differ |
 | DS-005 | SERCOP [open contracting](https://datosabiertos.compraspublicas.gob.ec/PLATAFORMA), [publication policy](https://datosabiertos.compraspublicas.gob.ec/PLATAFORMA/documentos/politica-publicacion-SERCOP-OCDS.pdf) | OCDS 1.1 since 2015; nightly updates; process/release grain | XLSX bulk, JSON API; policy CC BY 3.0 Ecuador permits commercial use with attribution/source link | Procurement demand signals, OCID/release IDs; revisions, cancellations and reported values need checks |
 | DS-006 | SENAE [imports](https://www.aduana.gob.ec/importaciones/), [national open data](https://datosabiertos.planificacion.gob.ec/) | Historical monthly files shown from 2013; newer data redirected to catalog from 2022 | Public links; exact current dataset, formats, grain, freshness and license unverified | Trade flows; defer until dataset identified; HS codes not CIIU |
-| DS-007 | World Bank [Indicators API v2](https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation) | Country/indicator/year; coverage and revision vary by series | JSON supported, no API key; selected indicators CC BY 4.0 per industry map, verify each series and third-party exceptions | Macro comparison; not independent primary measurement of Ecuador |
+| DS-007 | World Bank [Indicators API v2](https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation) | Country/indicator/year; coverage and revision vary by series | JSON supported, no API key; default dataset CC BY 4.0 subject to additional terms; exact series license and third-party exceptions unverified | Macro comparison; not independent primary measurement of Ecuador |
 ## SCVS candidate schema
 Official documentation lists bi_compania (expediente, ruc, name, type, province), bi_segmento (id_segmento), bi_ciiu (ciiu), bi_ranking (year, expediente, financial statement ID, sales, assets, equity, profits, tax, employment, segment and CIIU). Candidate joins: expediente, cod_segmento→id_segmento, ciiu_n1/n6→ciiu. Candidate grain company/fiscal year/statement; do not assert uniqueness before profiling. Preserve identifiers as strings and fiscal period separately from extraction timestamp. [May 2026 release](https://www.supercias.gob.ec/portalscvs/Noticias/Noticias.php?seccion=noticia-130520261) describes 149165 filers out of 172641 active companies at that cut; not current count or all Ecuador enterprises.
 ## Access and validation gates
@@ -30,3 +32,35 @@ Grain defines what one row represents; a candidate company-year key is not prove
 
 ## Proposed profiling measurements
 For a permitted sample of N rows, missing rate for a field is missing rows/N and duplicate-key excess is (N-distinct complete keys)/N only when all keys are complete; otherwise report missing-key rows separately and use the complete-key subset denominator. Join coverage is matched eligible left rows/eligible left rows; also report output/input row ratio and unmatched counts to detect fan-out. Empty denominators are undefined. Synthetic 100 rows with 5 missing keys and 90 distinct complete keys among 95 complete rows gives 5% missing and 5/95 duplicate excess, approximately 5.26%. A SHA-256 digest is a candidate byte-integrity identifier, not proof of provenance or authorization. Record parser settings, sample selection and limitations; no thresholds, actual sample or storage implementation selected here.
+
+
+### DS-007 reuse gate — B01
+General World Bank policy directly reviewed 2026-12-09; see [checkpoint 41](../governance/reference-verification.md). Dataset terms prevail over conflicting general terms, including derived presentations; other materials have separate commercial restrictions. Default CC BY 4.0 is conditional on additional terms and third-party exceptions. Exact series licenses remain unverified. Record resource terms, provider exceptions, attribution/downstream acknowledgment and intended use before approval. No blanket clearance or API execution.
+
+
+### DS-002 statistical confidentiality gate — B02
+[Checkpoint 42, REF-044](../governance/reference-verification.md) directly supports Article 21 reservation and purpose limitation for individual statistical/census information, and impersonal aggregate disclosure. Public availability is not a commercial license. Block restricted individual data and reidentification; require resource-specific access, purpose, disclosure risk and reuse assessment even for anonymized microdata or aggregates before operational approval. SCVS records require separate assessment. No acquisition authorized.
+
+
+### DS-001 and cross-source privacy gate — B03
+See [checkpoint 43](../governance/reference-verification.md), REF-045/046. BOIP proposed gate: classify legal-entity versus identifiable natural-person fields; exclude unnecessary personal fields by default; record purpose, lawful basis, source, notice obligations, retention and deletion, rights-request workflow, risk/security review and owner approval before processing. Public professional contacts are limited by art.2 scope; public access is not blanket permission. Pseudonymization is not proof of anonymity. Block personal profiling, linkage and outreach pending specific legal review, including applicable SPDP secondary rules. No processing authorized. Retention must be purpose-bound; implement secure deletion or applicable blocking/anonymization and rights-request records before operational approval. No claim of SCVS-specific permission or legal compliance.
+
+
+### DS-002 — B05.1 verified resource boundary
+[Checkpoint 50](../governance/reference-verification.md) records observed sources. [ANDA 1312 terms](https://anda.inec.gob.ec/anda5/index.php/catalog/1312/get-microdata) restrict microdata to statistical/scientific aggregate research, prohibit identifying linkage and specific-organization investigation, require written consent for resale/redistribution and citation/report delivery. BOIP use gate: candidate aggregate sector/territory denominators only after resource-specific rights review; enterprise and establishment grains separate; no SCVS population equivalence, individual linkage, commercial profiling or resale. Preserve reference year, release ID/status, coverage rule, CIIU release, geography basis, measure definition, unit/price base and deflator vintage. Missing sales is not zero; provisional and revised values not growth; registered positions not unique persons or total employment; establishment ENESEM fields not assumed complete. No physical file validation, key uniqueness, full dictionary or current 2025 terms review. B04 mapping quarantine unchanged.
+
+
+### DS-003 — B05.2 ENESEM boundary
+See [checkpoint 51](../governance/reference-verification.md). BOIP gate: candidate aggregate structural indicators only after rights review; use publisher weights for estimates, preserve domain, measure, grain, reference period, release, classification, units and uncertainty; no unweighted population estimates, no unsupported fine-grain representativeness, no direct REEM4.1/ENESEM4.0 joins, no equating production with sales or business value added with national GDP, no individual profiling or acquisition. Financial variables documented include ordinary revenue, costs/expenses, fixed assets, production and intermediate inputs; physical completeness, formula replication, variance estimation, exact exclusions within sections and resource-specific reuse remain unverified.
+
+
+### B05.3 — BCE national accounts boundary
+See [checkpoint 52](../governance/reference-verification.md). BOIP gate: distinguish nominal shares, real growth and percentage-point contributions; preserve release/vintage, period, valuation, unit, price basis, classification and aggregation level. Do not sum chained volumes as if additive or splice fixed and moving bases without validated methodology. ENESEM business survey GVA is not national accounts GVA; no direct subtraction, coverage ratio or joins without harmonized scope, valuation and classification. Public access is not commercial clearance. No operational authorization.
+
+
+### DS-007 — B05.4 WDI resource evidence
+See [checkpoint 53](../governance/reference-verification.md). NV.SRV.TOTL.ZS displays CC BY-4.0; supplemental agriculture and industry metadata also label CC BY-4.0. BOIP gate: retain indicator code, economy, year, observation precision, release/retrieval date, unit, denominator, classification and source/license. Compare same year and compatible methodology; distinguish missing from zero; no forced sum to 100 or equal weighting of country shares; no direct mapping to national CIIU or ENESEM enterprise universe. CC BY-4.0 label is resource-specific evidence; verify attribution, exceptions and intended use before operational approval. No acquisition or implementation authorized.
+
+
+### B05.5 — consolidated source gates
+See [checkpoint 54](../governance/reference-verification.md) for twelve-reference matrix. BCE Q4 report permits reproduction with attribution only for that document; dataset rights remain unresolved. REEM/ENESEM/WDI resource-specific rights and grain, vintage, weighting and classification gates remain mandatory. No operational approval.

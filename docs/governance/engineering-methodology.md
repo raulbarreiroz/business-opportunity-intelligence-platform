@@ -1,4 +1,6 @@
-# Human–AI Engineering Framework (HAEF) v1.0.0
+# Human–AI Engineering Framework (HAEF) v1.1.4
+
+**Controlling evidence status (PR #15, checkpoint 61):** External-source assertions, consultation dates, numeric observations and license descriptions in this document are historical provisional leads, not independently authenticated evidence. Earlier verification wording does not establish reliance. Apply the reference verification register before formal attribution, quantitative reliance or resource use. Local design rules remain in force; no operational authorization.
 Internal, provider-neutral methodology; not an industry standard. Human-directed, AI-assisted, specification-driven, evidence-based and reproducibly validated. Model outputs are not assumed deterministic.
 
 ## Principles
@@ -22,3 +24,29 @@ Apply the expanded [knowledge standard](engineering-explanation-standard.md) acr
 ## Method foundations and boundaries
 Specification-driven development establishes intended behavior, constraints and acceptance before implementation; TDD uses failing executable examples before minimal code and refactoring where applicable. They complement rather than replace each other: specifications cover business intent and tests cover selected observable behavior. HAEF is a local synthesis, not a certified external method. Agile incremental delivery limits batch size; Kanban visualizes work and limits work in progress, but no formal WIP measurement is implemented. Human-in-the-loop retains consequential decisions with the owner; DevSecOps integrates security checks and risk review throughout delivery, not a claim of full security tooling. Forward deployed engineering connects real stakeholder workflows to bounded integrated solutions and measured outcomes; no deployment yet.
 Context engineering selects versioned relevant instructions, facts, constraints and evidence for the current task rather than relying on conversation memory. Context can be stale or contradictory; compare actual Git state and stop on material conflict. ADR records context, alternatives, decision and consequences; RFC solicits review before commitment. Alternatives include ad hoc chat-driven work (low setup, weak traceability) and heavyweight upfront planning (high overhead under uncertainty). HAEF uses bounded approved increments and explicit evidence to balance these. No measured productivity improvement claimed. Reproduce workflow using task/spec/plan, draft PR, CI and authorized merge; see [validation explanation](governance-validation.md). External methodology origins remain reference-audit work, not newly verified here.
+
+Reference correspondence: Agile, Kanban and TDD descriptions are bounded by REF-006–008 in [reference verification](reference-verification.md). The local HAEF lifecycle is not an upstream requirement. Other origins remain pending.
+
+SDD and ADR references REF-011/012 and RFC distinction REF-013: see [reference verification](reference-verification.md). Internal RFC proposals are not IETF publications; no Spec Kit adoption implied.
+
+Security integration and context selection have scoped support in REF-016/017. REF-018/019 remain unverified; human oversight and FDE objectives are local choices. Bounded pilots and measured outcomes remain BOIP objectives, not a universal role definition. See [reference verification](reference-verification.md).
+
+## Resilient incremental execution
+HAEF adopts adaptive batching, tool budget management, content-identity-based review reuse, checkpoint/resume, idempotent retries and fail-safe execution as local engineering principles. Apply the [repository inspection protocol](repository-inspection-protocol.md) proportionally to code, data and documentation tasks. Unknown tool capacity is a constraint, not a numeric assumption; evidence and authorization gates are unchanged. No productivity improvement is asserted without measurement.
+
+
+## B06.2 evidence boundary
+[Checkpoint 56](reference-verification.md) verifies Agile, Kanban and Fowler's practitioner TDD account. HAEF remains local; formal workflow definition, flow metrics and historical red-green-refactor evidence are not established. CI success is not proof of TDD.
+
+
+## Proportional governance and prevention of methodological overengineering
+Owner-requested lesson, 2026-12-10, PR #15. Observation: at checkpoint 56, two of nine roadmap phases have foundational deliverables integrated, while data ingestion, product implementation and customer validation have not begun. The reference audit has accumulated many checkpoints. This indicates a risk of methodological overengineering, not a measured productivity loss or proof that earlier controls were unnecessary.
+For every task identify the functional outcome or decision, bounded scope, applicable mandatory gates, evidence needed and explicit exit criteria. Choose the smallest sufficient method and documentation depth. Do not create a new framework, audit, template, skill or governance-only PR merely to improve completeness or polish. Require a concrete blocker or material risk, alternatives and owner approval for consequential scope expansion.
+Classify unresolved findings: blocking (mandatory acceptance, material correctness, security, privacy, lawful data access, required CI or authorization); nonblocking (record impact, rationale, owner, next review trigger and debt reference where applicable); out of scope (record boundary). Never defer a mandatory gate by relabeling it. Uncertainty about a critical claim remains a blocker for reliance on that claim; remove or qualify unsupported claims rather than repeatedly seeking confirmation without a new evidence path.
+Reuse valid evidence per inspection protocol; recheck only on material change, freshness requirement, missing evidence or explicit review need. After two consecutive batches without new decision-relevant evidence or reduction of a blocking risk, stop expanding the investigation, record the gap and propose a bounded alternative or owner decision. This is a review trigger, not permission to skip required coverage. Do not recursively audit audit artifacts beyond their applicable acceptance criteria.
+At each handoff report functional progress separately from documentation, commits, CI and reference coverage. Phase-count percentages are unweighted indicators, not effort estimates. Once scoped acceptance is met, stop polishing, request review and advance to the next authorized functional increment. For PR #15 finish the existing bounded audit, reconcile debt and request explicit merge authorization; phase 01 requires separate authorization. Prefer a minimal lawful reproducible data-engineering increment next, not another governance-only PR unless a concrete blocker warrants it. No acquisition, merge or deployment authorized by this lesson.
+
+
+
+## B06.4 boundary
+See [checkpoint 58](reference-verification.md). No SSDF certification, measured context improvement or external FDE role validation implied.

@@ -1,4 +1,6 @@
 # Development workflow
+
+**Controlling evidence status (PR #15, checkpoint 61):** External-source assertions, consultation dates, numeric observations and license descriptions in this document are historical provisional leads, not independently authenticated evidence. Earlier verification wording does not establish reliance. Apply the reference verification register before formal attribution, quantitative reliance or resource use. Local design rules remain in force; no operational authorization.
 ## Repository profile
 Base branch: master. Strategy: CI_FIRST. GitHub Actions standard hosted runners; local testing optional. No additional paid services, runners or infrastructure.
 
@@ -24,3 +26,12 @@ Use [naming conventions](naming-conventions.md) for every new branch, commit and
 At steps 1–3 plan and maintain the explanation inventory; at steps 5–7 review semantic coverage against current diff and evidence, including representative recalculation where feasible. Record gaps and justified non-applicability in the PR. Apply the [knowledge standard](engineering-explanation-standard.md) and quality gates; new revisions require renewed applicable review. No relaxation of CI or owner authorization.
 
 For multi-batch repository audits, apply the [repository inspection protocol](repository-inspection-protocol.md), including frozen scope, durable checkpoints and invalidation of changed evidence.
+
+GitHub Flow and Actions conceptual references: REF-009–010 in [reference verification](reference-verification.md). Local mandatory gates remain unchanged.
+
+## Tool-constrained execution
+Apply adaptive batching and tool-budget rules in the [repository inspection protocol](repository-inspection-protocol.md) to multi-step work, not only audits. Separate bounded retrieval from persistence, reserve mutation/readback capacity, reconcile ambiguous writes before retry, and record last confirmed remote HEAD. No tool limit waives evidence, CI or authorization gates.
+
+
+## B06.2 evidence boundary
+[Checkpoint 56](reference-verification.md) verifies GitHub Flow and Actions and inspects the actual governance workflow and prior job. Draft and explicit owner approval are local gates; branch protection and required-check enforcement remain unverified. No workflow change or deployment authorized.
