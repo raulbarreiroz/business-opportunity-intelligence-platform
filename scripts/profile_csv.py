@@ -10,6 +10,8 @@ from pathlib import Path
 
 
 def profile(path: Path, *, source_id: str, release: str, key: list[str], encoding: str = 'utf-8-sig', delimiter: str = ',', expected_sha256: str | None = None) -> dict:
+    if len(key) != len(set(key)):
+        raise ValueError('Duplicate key columns')
     if not source_id.strip() or not release.strip():
         raise ValueError('source_id and release are required')
     if len(delimiter) != 1:
@@ -22,11 +24,11 @@ def profile(path: Path, *, source_id: str, release: str, key: list[str], encodin
     if expected_sha256 and checksum.lower() != expected_sha256.lower():
         raise ValueError('SHA-256 mismatch: file content differs from approved snapshot')
     with path.open('r', encoding=encoding, newline='') as stream:
-        reader = csv.DictReader(stream, delimiter=delimiter, restkey='__extra_fields__', restval=None)
+        reader = csv.DictReader(stream, delimiter=delimiter, restkey=None, restval=None, strict=True)
         fields = reader.fieldnames
         if not fields:
             raise ValueError('CSV has no header')
-        if len(fields) != len(set(fields)) or any(not f for f in fields):
+        if len(fields) != len(set(fields)) or any(not f.strip() for f in fields):
             raise ValueError('CSV header contains duplicate or blank column names')
         missing_keys = sorted(set(key) - set(fields))
         if missing_keys:
@@ -39,7 +41,7 @@ def profile(path: Path, *, source_id: str, release: str, key: list[str], encodin
         complete_key_rows = 0
         for row in reader:
             rows += 1
-            if '__extra_fields__' in row:
+            if None in row:
                 extra_field_rows += 1
             for name in fields:
                 val = row[name]
@@ -84,13 +86,16 @@ def main(argv=None):
     parser.add_argument('--expected-sha256', default=None)
     parser.add_argument('--output', type=Path, help='Write summary JSON, not the source rows')
     args = parser.parse_args(argv)
+    if args.output and (args.output.resolve() == args.csv.resolve() or (args.output.exists() and args.output.samefile(args.csv))):
+        parser.error('Output must not overwrite input CSV')
     result = profile(args.csv, source_id=args.source_id, release=args.release,
                      key=args.key, encoding=args.encoding, delimiter=args.delimiter,
                      expected_sha256=args.expected_sha256)
     summary = json.dumps(result, indent=2, ensure_ascii=False) + '\n'
     if args.output:
         args.output.parent.mkdir(parents=True, exist_ok=True)
-        args.output.write_text(summary, encoding='utf-8')
+        with args.output.open('x', encoding='utf-8') as output:
+            output.write(summary)
     else:
         print(summary, end='')
 
