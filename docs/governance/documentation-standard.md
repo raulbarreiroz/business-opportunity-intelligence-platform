@@ -1,12 +1,14 @@
 ---
 id: BOIP-DOC-001
 title: Documentation Standard
-version: 1.2.6
+version: 1.2.7
 status: proposed
 type: governance
 owner: repository-maintainer
 ---
 # Documentation standard
+
+**Controlling evidence status (PR #15, checkpoint 61):** External-source assertions, consultation dates, numeric observations and license descriptions in this document are historical provisional leads, not independently authenticated evidence. Earlier verification wording does not establish reliance. Apply the reference verification register before formal attribution, quantitative reliance or resource use. Local design rules remain in force; no operational authorization.
 Docs as Code is mandatory: version Markdown, diagrams and relevant evidence with the change, review through PRs, validate in CI and obtain owner authorization. Use English for repository documentation. GitHub is the project record; chat is not authoritative.
 ## Organization
 Apply Diátaxis: tutorials teach by doing, how-to guides solve tasks, reference describes facts and interfaces, explanation builds understanding. Use domain folders for canonical business, architecture, data and governance records; cross-link rather than duplicate. Create directories only when content exists. Use progressive arc42 architecture sections and C4 context/container diagrams when justified; Mermaid is preferred for versioned diagrams. ADRs record decisions, RFCs propose consequential changes. Use BPMN for business processes, data contracts and lineage for data, runbooks for operations, specifications for requirements.
