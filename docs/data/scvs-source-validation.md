@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-026
 title: DS-001 SCVS source validation
-version: 0.1.9
+version: 0.1.10
 status: proposed
 type: specification
 owner: repository-maintainer
@@ -118,3 +118,6 @@ Pre-transfer blockers: exact approved endpoints, documented purpose-specific rig
 E01 rechecked directly: official page exposes download controls 1–4 for the four CSVs and states personalized reporting purpose and citation instructions. Destination hrefs not exposed in retrieved text; no controls followed. No new license evidence. R05 documentary consultation remains within research scope; R01–R04 transfer blocked; R06–R07 deferred.
 Proposed research outcome: CONDITIONAL GO for documentary research; operational NO-GO for real-record acquisition until all pre-transfer gates are met. This is not a rejection of DS-001 or legal prohibition. Outstanding gates: exact approved endpoints; purpose-specific rights decision; full-file privacy assessment; approved storage/retention; transfer limits; explicit owner acquisition authorization. Post-transfer empirical checks remain mandatory before staging or metrics. No commercial or redistribution clearance.
 Recommend a separately scoped and authorized T003 synthetic-only implementation increment, with no SCVS network access, to test acquisition controls without waiting on external evidence. This is a proposal, not an approved roadmap change. L07 consolidated; L08 semantic review, Redocument, CI and Draft PR still pending. No final acceptance or merge authorization. TD-003/005 open. No real records acquired.
+
+## L08 — preliminary semantic review
+Conceptual and learning dimensions conform to documentary scope; mathematical, computational, engineering, business and validation dimensions conditional; implementation not applicable to documentary scope. Prior external consultation claims E01–E10 are recorded leads, not independently reverified in this review; do not rely on them for acquisition or formal attribution until verified. This supersedes stronger earlier verification wording. Operational NO-GO remains. CI and final semantic acceptance pending; no merge authorization.
