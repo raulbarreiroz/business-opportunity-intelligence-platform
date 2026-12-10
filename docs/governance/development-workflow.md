@@ -1,4 +1,6 @@
 # Development workflow
+
+**Controlling evidence status (PR #15, checkpoint 61):** External-source assertions, consultation dates, numeric observations and license descriptions in this document are historical provisional leads, not independently authenticated evidence. Earlier verification wording does not establish reliance. Apply the reference verification register before formal attribution, quantitative reliance or resource use. Local design rules remain in force; no operational authorization.
 ## Repository profile
 Base branch: master. Strategy: CI_FIRST. GitHub Actions standard hosted runners; local testing optional. No additional paid services, runners or infrastructure.
 
