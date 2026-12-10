@@ -1,9 +1,10 @@
 """Executable synthetic-only validation for the bounded data foundation profiler."""
 import hashlib
+import csv
 import tempfile
 import unittest
 from pathlib import Path
-from profile_csv import profile
+from profile_csv import profile, main
 
 
 class TestProfileCsv(unittest.TestCase):
@@ -67,6 +68,27 @@ class TestProfileCsv(unittest.TestCase):
         self.write('company,year\nA,2025\n')
         p = profile(self.path, source_id='SYNTHETIC', release='v1', key=[])
         self.assertIsNone(p['key']['duplicate_excess'])
+
+    def test_reserved_header_is_ordinary(self):
+        self.write('company,year,__extra_fields__\nA,2025,x\n')
+        self.assertEqual(self.run_profile()['row_count'], 1)
+
+    def test_whitespace_header_rejected(self):
+        self.write('company,year,  \nA,2025,x\n')
+        with self.assertRaises(ValueError):
+            self.run_profile()
+
+    def test_unclosed_quote_rejected(self):
+        self.write('company,year\n"A,2025\n')
+        with self.assertRaises(csv.Error):
+            self.run_profile()
+
+    def test_output_cannot_overwrite_source(self):
+        self.write('company,year\nA,2025\n')
+        original = self.path.read_bytes()
+        with self.assertRaises(SystemExit):
+            main([str(self.path), '--source-id', 'SYNTHETIC', '--release', 'v1', '--output', str(self.path)])
+        self.assertEqual(self.path.read_bytes(), original)
 
 
 if __name__ == '__main__':
