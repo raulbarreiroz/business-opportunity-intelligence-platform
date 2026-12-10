@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-007
 title: Research Methodologies
-version: 1.1.4
+version: 1.1.5
 status: proposed
 type: reference
 owner: repository-maintainer
@@ -35,3 +35,7 @@ REF-025–029 verify Customer Development, Canvas, CRISP-DM, market sizing and b
 
 ## Checkpoint 21 reconciliation
 REF-020–024 directly rechecked on 2026-12-09; Porter Agrivision slide 5 explicitly distinguishes primary and support activities, resolving the earlier pending taxonomy note. CIPD also warns against excessive data collection and unsupported assumptions. See [reference verification](../governance/reference-verification.md). No empirical demand evidence or reproduction permission inferred.
+
+
+## B06.4 boundary
+[Checkpoint 58](../governance/reference-verification.md) directly corroborates the six PESTLE factors using CIPD. The worked example remains synthetic; no demand or market validation inferred.
