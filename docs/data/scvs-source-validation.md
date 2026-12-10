@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-026
 title: DS-001 SCVS source validation
-version: 0.1.11
+version: 0.1.12
 status: proposed
 type: specification
 owner: repository-maintainer
@@ -12,7 +12,7 @@ owner: repository-maintainer
 Owner authorized CONDITIONAL GO for research only on 2026-12-10. No acquisition of business records, scraping, database loading, redistribution or commercial exploitation. T001 merged via PR #16 at b8d1b3420b8aa6687a6edce671abbbf1de4b5f59; [reconciliation](https://github.com/raulbarreiroz/business-opportunity-intelligence-platform/pull/16#issuecomment-7598772891). TD-003/005 remain open.
 
 ## Controlling evidence status
-E01 and E10 directly retrieved on 2026-12-10 in final review: E01 lines 3–143 confirm published dictionary (63 field occurrences), resource labels, declared refresh, annual archive and citation request; E10 PDF pp. 1–2 confirm selected formulas and median exclusion. Neither verifies actual CSV contents or rights. E02–E09 remain unverified historical leads, including all consultation-date claims, coverage figures and legal interpretations; no reliance. E10 payment-period discrepancy remains provisional pending page-level confirmation. This status governs every historical entry below.
+All E01–E10 are unverified candidate references. Earlier claims of direct retrieval, consultation dates, confirmed fields, formulas and page locations lack reproducible retrieval evidence in the available record and are withdrawn. Historical notes below are hypotheses only, not verified publisher statements. No reliance for acquisition, legal interpretation or formal attribution. The documentary deliverable is a proposed design and a conservative operational NO-GO, not source validation.
 
 ## Evidence inventory
 Candidate official landing page: https://appscvsmovil.supercias.gob.ec/ranking/reporte.html (user-provided locator; exact resource links and current conditions require verification). Prior conversation identified candidate filenames bi_compania.csv, bi_ranking.csv, bi_ciu.csv, bi_segmento.csv and referencia_indicadores.pdf. Treat these as unverified until exact official locators and evidence are recorded. Prior legal interpretations of LOTAIP and LOPDP are hypotheses pending primary-text verification; no legal clearance claimed.
@@ -26,28 +26,12 @@ Prefer publisher-provided files over scraping. Future acquisition requires separ
 ## Acceptance
 Evidence-backed resource-specific GO, CONDITIONAL GO or NO-GO for a defined purpose; unresolved prerequisites explicitly block affected operations. Research-only conditional permission is not acquisition permission. Record exact sources and limitations, review diff and knowledge dimensions, run applicable CI, and obtain explicit merge authorization. No empirical or commercial validation claimed.
 
-## L01 — primary documentary evidence (2026-12-10)
-- E01: SCVS, Ranking de Compañías, https://appscvsmovil.supercias.gob.ec/ranking/reporte.html , publisher citation dated 2023-02-16, consulted 2026-12-10. Sections Descripción de datos, Concepto y fórmula de los indicadores, Archivos resumen ranking, Referencia y cita. Confirms named resources, published field descriptions, download controls, declared 24-hour refresh and annual rankings 2010–2025 inclusive. Does not establish actual refresh, file bytes, direct endpoint, license or uniqueness.
-- E02: SCVS, Informe de rendición de cuentas preliminar 2024 nacional, p.99, https://www.supercias.gob.ec/portalscvs/doc/institucion/rc/RendicionCuentas2024/INFORME_DE_RENDICION_DE_CUENTAS_PRELIMINAR_2024_NACIONAL.pdf#page=99 , consulted 2026-12-10. Corroborates resource inventory and spelling bi_ciiu.csv.
-- E03: SCVS, Informe final de rendición de cuentas nacional 2023, p.76, https://www.supercias.gob.ec/portalscvs/doc/institucion/rc/RendicionCuentas2023/INFORME_FINAL_DE_RENDICION_DE_CUENTAS_NACIONAL_2023.pdf#page=76 , consulted 2026-12-10. Historical spelling bi_ciu.csv differs from E01/E02; no byte identity or alias assumed.
-- E04: SCVS, La SCVS difunde informe actualizado del Ranking Empresarial 2025, 2026-05-13, https://www.supercias.gob.ec/portalscvs/Noticias/Noticias.php?seccion=noticia-130520261 , consulted 2026-12-10. Reports 149165 filings against 172641 active companies at the stated cut; arithmetic ratio about 86.40%, not verified current coverage or a census of all Ecuadorian enterprises. Progressive revisions explicitly expected.
-
-Internal resource IDs: R01 bi_compania.csv; R02 bi_ranking.csv; R03 bi_ciiu.csv (corrected current documentary name); R04 bi_segmento.csv; R05 referencia_indicadores.pdf; R06 annual rankings; R07 indicators by economic activity (new candidate; format unknown). All share DS-001 prefix. E01 confirms published download controls but the text extraction does not expose target URLs. No download links followed, no record acquisition. L01 published dictionary verified via E01 only; direct endpoints remain unresolved. Next: inspect link metadata without retrieving data, and verify resource-specific rights. Research-only decision unchanged.
-
-
-## L02 — legal research (2026-12-10)
-- E05: LOTAIP, Registro Oficial segundo suplemento 245, 2023-02-07, art. 4, https://www.gob.ec/sites/default/files/regulations/2023-08/LOTAIP-2023.pdf#page=3 . Open data definition includes technical and legal conditions for reuse.
-- E06: Instituto de la Democracia, LOTAIP art. 7, https://institutodemocracia.gob.ec/lotaip/ . Access, analysis, reprocessing and redistribution rights subject to applicable law.
-- E07: LOPDP art. 2(g), government-hosted text, https://www.gob.ec/sites/default/files/regulations/2025-01/01%20Ley%20Org%C3%A1nica%20de%20Protecci%C3%B3n%20de%20Datos%20Personales.pdf#page=5 . Corporate identifiers excluded from material scope; this does not exempt natural-person data in corporate datasets.
-- E08: SPDP consultation Oficio SPDP-IRD-2026-0242-O, https://www.spdp.gob.ec/docs/consultas-absueltas/2026-2/oficio-n-spdp-ird-2026-0242-o/ . Context: inter-public-institution communication. General interpretive caution: public accessibility does not remove purpose limitation or other personal-data obligations. Not a BOIP-specific ruling.
-- E09: SPDP normative overview, https://www.spdp.gob.ec/docs/proteccion-de-datos-personales/general/normativa/ . Identifies LOPDP RO 459 (2021-05-26), regulation decree 904 RO 435 (2023-11-13), and evolving secondary rules.
-All consulted 2026-12-10 via documentary search excerpts. No exhaustive amendment or legal review claimed.
-
-Rights matrix: documentary research permitted by owner; acquisition, local storage, transformation of real records remain blocked pending resource-specific review and owner authorization; aggregate publication, raw redistribution and commercial derived products unresolved and not authorized; natural-person profiling excluded. General statutory support is not proof of resource-specific licensing. No explicit SCVS resource license or terms verified in this batch. L02 partial, not legal clearance. Next: resource-specific terms and L03 field-level privacy/security design. No real records acquired. TD-003/005 unchanged.
-
+## L01–L02 — candidate references and rights gaps
+E01: https://appscvsmovil.supercias.gob.ec/ranking/reporte.html
+E02–E04: candidate SCVS annual reports and ranking announcement; E05–E09: candidate LOTAIP, LOPDP and SPDP references. Exact locators and historical assertions remain in prior Git revisions for audit only; no verified consultation or legal conclusion. Candidate resources R01 bi_compania.csv, R02 bi_ranking.csv, R03 bi_ciiu.csv (possible historical spelling bi_ciu.csv), R04 bi_segmento.csv, R05 referencia_indicadores.pdf, R06 annual rankings, R07 sector indicators. All names and endpoints provisional. Rights for acquisition, storage, transformation, redistribution and commercial use unresolved.
 
 ## L03 — privacy and security design (2026-12-10)
-Design only; no controls implemented or empirically verified. E05–E09 provide preliminary legal context, not resource-specific clearance.
+Design only; no controls implemented or empirically verified. E05–E09 are unverified legal leads, not resource-specific clearance.
 Field policy: deny by default. Candidate corporate expediente, verified corporate RUC, corporate financial measures, province, CIIU and aggregate employee count require explicit approval; company name requires review for natural-person information. Exclude personal identifiers, representatives, natural-person shareholders, private addresses and contacts. Unknown fields block ingestion. Corporate status cannot be inferred solely from identifier format. No personal profiling.
 Control / future acceptance test:
 - SEC-01: resource-specific approved HTTPS origin and endpoint; reject unapproved hosts, redirects, invalid certificates; test with synthetic transport.
@@ -64,7 +48,7 @@ No raw quarantine is authorized; if unexpected personal data is encountered in a
 
 
 ## L04 — provisional data contract (2026-12-10)
-Contract DS-001 v0.1.0, research only. E01 is the documentary reference; the following selected field names come from prior documentary notes and require exact dictionary reconciliation. Not a complete schema, not an approved allowlist, no actual records inspected.
+Contract DS-001 v0.1.0, research only. E01 is a candidate documentary reference; the following selected field names come from prior documentary notes and require exact dictionary reconciliation. Not a complete schema, not an approved allowlist, no actual records inspected.
 | Resource | Candidate source fields | Candidate target type | Validation hypothesis |
 |---|---|---|---|
 | R01 | expediente, ruc | TEXT | preserve original representation; corporate identity review; uniqueness unknown |
@@ -100,30 +84,16 @@ Proposed synthetic acceptance cases ACQ-01 denied authorization causes zero netw
 L06 design recorded, implementation deferred. L07 must consolidate existing blockers rather than add speculative controls: direct endpoints, resource-specific rights, complete dictionary, formulas and revision policy, privacy review, retention and infrastructure limits. Empirical grain checks require separately authorized acquisition. TD-003/005 remain open. No merge authorization.
 
 
-## L07a — documentary blocker resolution (2026-12-10)
-E01 directly reopened: https://appscvsmovil.supercias.gob.ec/ranking/reporte.html . Documented field inventory (not observed CSV headers):
-R01 (6): expediente, ruc, nombre, tipo, pro_codigo, provincia.
-R03 (2): ciiu, descripcion.
-R04 (2): id_segmento, segmento.
-R02 (53): anio, expediente, posicion_general, cia_imvalores, id_estado_financiero, ingresos_ventas, activos, patrimonio, utilidad_an_imp, impuesto_renta, n_empleados, ingresos_totales, utilidad_ejercicio, utilidad_neta, cod_segmento, ciiu_n1, ciiu_n6, liquidez_corriente, prueba_acida, end_activo, end_patrimonial, end_activo_fijo, end_corto_plazo, end_largo_plazo, cobertura_interes, apalancamiento, apalancamiento_financiero, end_patrimonial_ct, end_patrimonial_nct, apalancamiento_c_l_plazo, rot_cartera, rot_activo_fijo, rot_ventas, per_med_cobranza, per_med_pago, impac_gasto_a_v, impac_carga_finan, margen_bruto, margen_operacional, rent_neta_ventas, rent_ope_patrimonio, rent_ope_activo, roe, roa, fortaleza_patrimonial, gastos_financieros, gastos_admin_ventas, depreciaciones, amortizaciones, costos_ventas_prod, deuda_total, deuda_total_c_plazo, total_gastos.
-cia_imvalores documented mapping 1=yes, 0=no. Physical token encoding unknown. Annual summary population described as active companies with submitted financial statements; historical status timing unresolved. No explicit resource license on inspected page; citation requested and personalized report purpose stated. No CSV link followed.
-E10: SCVS Dirección Nacional de Investigación y Estudios, https://appscvsmovil.supercias.gob.ec/ranking/recursos/referencia_indicadores.pdf , 16 pages, consulted 2026-12-10. R05 direct documentary URL confirmed. Page 1: ROE=net profit/equity; ROA=net profit/total assets; current ratio=current assets/current liabilities; gross margin=(sales-cost of sales)/sales; leverage=assets/equity. Formula evidence does not establish CSV scaling, rounding or actual implementation. Page 1 payment period denominator is purchases; a possible discrepancy with section 3.5 remains unverified. Block reproduction of per_med_pago pending clarification. Page 2 footnote excludes zero indicators from branch/subbranch medians; do not generalize to all statistics or silently discard zeros. Preserve source methodology separately from BOIP metrics.
-L04 documentary inventory reconciled (63 fields across four resources); physical schema, privacy review and allowlist remain open. L05 selected formulas documented, discrepancy and revision/grain remain open. L01 R05 endpoint resolved; CSV endpoints still unresolved. L02 rights still unresolved. No real business records acquired. Next prioritize resource-specific terms and remaining endpoint metadata; no acquisition authorization. TD-003/005 open.
+## L07a — candidate dictionary and methodology
+The historical 63-field inventory is a hypothesis, not a confirmed dictionary. E10 candidate locator: https://appscvsmovil.supercias.gob.ec/ranking/recursos/referencia_indicadores.pdf . All formulas, token mappings, median rules and possible discrepancies require verification. No CSV headers or records inspected.
 
-
-## L07b — rights and privacy triage (2026-12-10)
-E01 verified in final review; E02/E03/E04 remain unverified leads. E01 explicitly offers CSV downloads for personalized reports and requests citation. Historical notes attribute research and analytical use to E03/E04; not verified. This is affirmative evidence of intended analytical use, not an explicit unrestricted license. No resource-specific commercial redistribution terms found in inspected sources. Direct CSV hrefs not exposed by documentary extraction; no download controls followed. Do not guess URLs. R05 remains the only verified direct resource locator.
-Proposed minimal local analytical pilot (not authorized): R01 expediente, tipo, pro_codigo, provincia (4); R02 anio, expediente, id_estado_financiero, ingresos_ventas, ingresos_totales, activos, patrimonio, utilidad_neta, n_empleados, cod_segmento, ciiu_n1, ciiu_n6 (12); R03 and R04 both fields each (4). Total 20 candidate fields across four files. R01 ruc and nombre (2) deferred for identity/privacy minimization. Remaining R02 41 fields deferred for scope and semantic validation, including per_med_pago blocked by E10 discrepancy. Thus all 63 documented field occurrences accounted for: 20 candidate, 43 deferred. No explicit natural-person contact or representative fields in documented inventory; actual contents and corporate status not verified. Candidate identifiers may still enable linkage; no claim of anonymization. Full-file transfer would include deferred fields, so projection after download does not itself authorize transfer. R06/R07 outside proposed pilot.
-Pre-transfer blockers: exact approved endpoints, documented purpose-specific rights decision, full-file privacy review, approved restricted storage/retention and transfer limits, explicit owner acquisition approval. Post-transfer checks: actual headers, encoding, types, nulls, keys, cardinalities, units and revision semantics; block staging/metrics until relevant checks pass. Commercial reuse and redistribution remain outside pilot. Research-only decision unchanged. No new evidence IDs because sources were reconsulted, not new. No real records intentionally acquired or persisted. Next L07c resolve remaining pre-transfer gates or explicitly close documentary research with acquisition NO-GO; do not repeat speculative design.
-
+## L07b — pilot scope hypothesis
+Candidate 20 field occurrences: R01 expediente, tipo, pro_codigo, provincia; R02 anio, expediente, id_estado_financiero, ingresos_ventas, ingresos_totales, activos, patrimonio, utilidad_neta, n_empleados, cod_segmento, ciiu_n1, ciiu_n6; R03 ciiu, descripcion; R04 id_segmento, segmento. All provisional, not an approved allowlist. Full-file privacy review precedes transfer; projection is not authorization. No anonymization claim.
 
 ## L07c — consolidated decision candidate (2026-12-10)
-E01 rechecked directly: official page exposes download controls 1–4 for the four CSVs and states personalized reporting purpose and citation instructions. Destination hrefs not exposed in retrieved text; no controls followed. No new license evidence. R05 documentary consultation remains within research scope; R01–R04 transfer blocked; R06–R07 deferred.
+All resource locators and publisher claims remain provisional. R01–R04 transfer blocked; R05 documentary research only; R06–R07 deferred.
 Proposed research outcome: CONDITIONAL GO for documentary research; operational NO-GO for real-record acquisition until all pre-transfer gates are met. This is not a rejection of DS-001 or legal prohibition. Outstanding gates: exact approved endpoints; purpose-specific rights decision; full-file privacy assessment; approved storage/retention; transfer limits; explicit owner acquisition authorization. Post-transfer empirical checks remain mandatory before staging or metrics. No commercial or redistribution clearance.
 Recommend a separately scoped and authorized T003 synthetic-only implementation increment, with no SCVS network access, to test acquisition controls without waiting on external evidence. This is a proposal, not an approved roadmap change. L07 consolidated; L08 semantic review, Redocument, CI and Draft PR still pending. No final acceptance or merge authorization. TD-003/005 open. No real records acquired.
 
-## L08 — preliminary semantic review
-Conceptual and learning dimensions conform to documentary scope; mathematical, computational, engineering, business and validation dimensions conditional; implementation not applicable to documentary scope. At preliminary review E01–E10 were provisional; final review verifies E01 and selected E10 statements only, as specified in controlling evidence status. This supersedes stronger earlier verification wording. Operational NO-GO remains. CI and final semantic acceptance pending; no merge authorization.
-
-## L08 final bounded semantic decision
-Accept documentary design and explicit operational NO-GO only. Conceptual and learning: accepted; mathematical: selected published formulas confirmed, empirical units/grain deferred; computational and engineering: design accepted, implementation/tests deferred; business: analytical purpose documented, commercial rights and value unverified; implementation: outside scope; validation: documentary only, CI required on final HEAD. E02–E09 excluded from reliance. No acquisition, staging, commercial clearance or T003 authorization. Owner merge approval remains required.
+## L08 — final bounded semantic decision
+Conceptual and learning: design accepted; mathematical, computational and engineering: hypotheses and design only; business: purpose proposed, rights and value unverified; implementation: outside scope; validation: documentary design review only, CI required on final HEAD. All E01–E10 excluded from reliance. Operational NO-GO; no acquisition, staging, commercial clearance or T003 authorization. TD-003/005 open. Owner merge approval required on new HEAD. Prior acceptance comment and PR description must be superseded.
