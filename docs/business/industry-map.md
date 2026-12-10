@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-010
 title: Ecuador Industry Map
-version: 1.2.20
+version: 1.2.21
 status: proposed
 type: research
 owner: repository-maintainer
@@ -112,3 +112,6 @@ B05.1: [checkpoint 50](../governance/reference-verification.md) revalidates IM-E
 
 
 B05.2: [checkpoint 51](../governance/reference-verification.md) revalidates IM-E04 published totals and 5,030 selected / 4,630 weighted; 17,069 frame, 17,474 poststratification and 17,325 published universe distinct. Historical 4,636 effective count not independently rechecked. BOIP gate: candidate aggregate structural indicators only after rights review; use publisher weights for estimates, preserve domain, measure, grain, reference period, release, classification, units and uncertainty; no unweighted population estimates, no unsupported fine-grain representativeness, no direct REEM4.1/ENESEM4.0 joins, no equating production with sales or business value added with national GDP, no individual profiling or acquisition. Financial variables documented include ordinary revenue, costs/expenses, fixed assets, production and intermediate inputs; physical completeness, formula replication, variance estimation, exact exclusions within sections and resource-specific reuse remain unverified.
+
+
+B05.3: [checkpoint 52](../governance/reference-verification.md) revalidates IM-E06 nominal aggregates and historical annual growth; later thematic publication reports -1.9% rather than -2.0%. Quarterly contributions and full sector table remain pending. BOIP gate: distinguish nominal shares, real growth and percentage-point contributions; preserve release/vintage, period, valuation, unit, price basis, classification and aggregation level. Do not sum chained volumes as if additive or splice fixed and moving bases without validated methodology. ENESEM business survey GVA is not national accounts GVA; no direct subtraction, coverage ratio or joins without harmonized scope, valuation and classification. Public access is not commercial clearance. No operational authorization.
