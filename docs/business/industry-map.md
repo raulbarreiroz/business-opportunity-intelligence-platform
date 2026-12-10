@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-010
 title: Ecuador Industry Map
-version: 1.2.22
+version: 1.2.23
 status: proposed
 type: research
 owner: repository-maintainer
@@ -118,3 +118,6 @@ B05.3: [checkpoint 52](../governance/reference-verification.md) revalidates IM-E
 
 
 B05.4: [checkpoint 53](../governance/reference-verification.md) supersedes prior unverified WDI observation disposition for Ecuador 2025 services share displayed as 57.0% of GDP (rounded indexed official page). Direct page confirms metadata but not dynamic observation. BOIP gate: retain indicator code, economy, year, observation precision, release/retrieval date, unit, denominator, classification and source/license. Compare same year and compatible methodology; distinguish missing from zero; no forced sum to 100 or equal weighting of country shares; no direct mapping to national CIIU or ENESEM enterprise universe. CC BY-4.0 label is resource-specific evidence; verify attribution, exceptions and intended use before operational approval. No acquisition or implementation authorized.
+
+
+B05.5: [checkpoint 54](../governance/reference-verification.md) freshly confirms REEM 2024 mining share 0.1%, sales shares and RIMPE caveat; BCE Q4 2024 agriculture 10.9%/0.7 pp, commerce 2.6%/0.4 pp, mining -8.1%/-0.7 pp, professional/technical -11.7%/-0.8 pp, reference year 2018. Annual preliminary -2.0% is vintage-specific. No new authentication of other historical claims; all outstanding integration and rights gates remain.
