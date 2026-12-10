@@ -6,3 +6,6 @@ Review [technical debt](../governance/technical-debt.md) at planning and handoff
 PR6 authorized merge closes the functional governance baseline with residual debt and accepts T003; remaining detailed annual BCE and reuse gates are explicit in industry map.
 
 State reconciliation baseline: 2026-12-09, master dfdd0acaef468bb5aa8215bdf0220f1b808c235a. PRs 12–14 verified merged through GitHub PR records. Phase 00B deliverables integrated; phase 01 execution not authorized. PR15 is proposed work, not a completed merge. See [reference verification](../governance/reference-verification.md).
+
+
+PR15 checkpoint 61: 46 reference IDs dispositioned, historical external assertions provisional under the controlling evidence gate in [reference verification](../governance/reference-verification.md). TD-003/005 remain open. Final semantic/diff review and current CI required before readiness; no merge or phase 01 authorization. Next bounded action is final diff review, not another reference audit.
