@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-023
 title: External Reference Verification and State Reconciliation
-version: 0.1.12
+version: 0.1.13
 status: proposed
 type: review
 owner: repository-maintainer
@@ -492,3 +492,11 @@ Parent 2e739a7c64048e02594990ec102eb500e464cf6f; CI 48441941301 success.
 
 BOIP gate: distinguish nominal shares, real growth and percentage-point contributions; preserve release/vintage, period, valuation, unit, price basis, classification and aggregation level. Do not sum chained volumes as if additive or splice fixed and moving bases without validated methodology. ENESEM business survey GVA is not national accounts GVA; no direct subtraction, coverage ratio or joins without harmonized scope, valuation and classification. Public access is not commercial clearance. No operational authorization.
 TD-003/005 open. B05.4 next after CI. No acquisition, merge or deployment. CI pending.
+
+
+## Checkpoint 53 — B05.4 WDI
+Parent 1ad2d26f6c4babeb248b1de9eaecae9b7567efc9; CI 48442787333 success.
+2026-12-10 actual web outputs: [Ecuador indicator](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=EC) indexed result turn412562search0 explicitly displays Ecuador 2025 57.0%, CC BY-4.0 and 1960–2025 range; direct open turn412562view0 lines 49–70 confirms license/range but dynamic observation table empty. [Services metadata](https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NV.SRV.TOTL.ZS) turn412562search1 confirms annual percent GDP, ISIC Rev4 divisions 45–99, output less intermediate consumption, weighted aggregate, SNA 1993 or 2008, national offices/central banks/WB estimates. Range does not prove complete observations. Supplemental [industry metadata](https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NV.IND.TOTL.ZS) turn412562search2 and [agriculture metadata](https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NV.AGR.TOTL.ZS) turn412562search3 confirm annual percent, 1960–2025, weighted aggregation, CC BY-4.0; divisions 05–43 and 01–03 respectively; agriculture metadata notes factor-cost denominator for VAB countries. Informal activity and estimation limitations affect comparisons. [Revision policy](https://datahelpdesk.worldbank.org/knowledgebase/articles/114939-how-are-revisions-managed) turn412562search4 confirms historical observations may change or be deleted; avoid filling gaps from older editions. [National accounts revisions](https://datahelpdesk.worldbank.org/knowledgebase/articles/680284-why-do-countries-revise-their-national-accounts) turn412562search5 explains real series linking and nominal breaks. No API, CSV or dataset acquired. REF-041 scoped support including displayed rounded observation; exact precision, complete series, Ecuador-specific compilation and third-party exceptions not established. REF-042/043 historical policy not independently reopened this increment.
+
+BOIP gate: retain indicator code, economy, year, observation precision, release/retrieval date, unit, denominator, classification and source/license. Compare same year and compatible methodology; distinguish missing from zero; no forced sum to 100 or equal weighting of country shares; no direct mapping to national CIIU or ENESEM enterprise universe. CC BY-4.0 label is resource-specific evidence; verify attribution, exceptions and intended use before operational approval. No acquisition or implementation authorized.
+TD-003/005 open. B05.5 next; REF-035 and REF-040 remaining claim review not silently closed. CI pending.
