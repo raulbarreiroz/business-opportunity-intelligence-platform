@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-002
 title: Repository Naming Conventions
-version: 1.0.1
+version: 1.0.2
 status: proposed
 type: governance
 owner: repository-maintainer
@@ -16,3 +16,7 @@ Consistent names aid navigation, automation and traceability without encoding ev
 Reference: [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/). Local extensions are not claims of upstream requirements.
 
 Source correspondence checked 2026-12-09: [REF-005](reference-verification.md). Mandatory scope, lowercase, imperative wording and PR/branch rules are BOIP-specific.
+
+
+## B06.1 source boundary
+[Checkpoint 55](reference-verification.md) freshly verifies REF-005. Upstream scope is optional and case-insensitive except the uppercase breaking-change token; local mandatory scope, lowercase and imperative English plus branch/PR rules are extensions. Validator coverage and branch protection remain separate checks.
