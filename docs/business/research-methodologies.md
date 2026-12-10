@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-007
 title: Research Methodologies
-version: 1.1.5
+version: 1.1.6
 status: proposed
 type: reference
 owner: repository-maintainer
@@ -39,3 +39,7 @@ REF-020–024 directly rechecked on 2026-12-09; Porter Agrivision slide 5 explic
 
 ## B06.4 boundary
 [Checkpoint 58](../governance/reference-verification.md) directly corroborates the six PESTLE factors using CIPD. The worked example remains synthetic; no demand or market validation inferred.
+
+
+## B06.5 boundary
+[Checkpoint 59](../governance/reference-verification.md) corroborates five conceptual methods. Value-chain primary/support taxonomy is historical and provisional, not freshly verified; use activity mapping without relying on that taxonomy until needed. JTBD includes functional, social and emotional dimensions. Customer Development has four iterative stages; local methods are selective adaptations, not empirical findings.
