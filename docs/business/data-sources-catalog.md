@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-011
 title: Data Sources Catalog
-version: 1.2.5
+version: 1.2.6
 status: proposed
 type: research
 owner: repository-maintainer
@@ -50,3 +50,7 @@ See [checkpoint 43](../governance/reference-verification.md), REF-045/046. BOIP 
 
 ### DS-003 — B05.2 ENESEM boundary
 See [checkpoint 51](../governance/reference-verification.md). BOIP gate: candidate aggregate structural indicators only after rights review; use publisher weights for estimates, preserve domain, measure, grain, reference period, release, classification, units and uncertainty; no unweighted population estimates, no unsupported fine-grain representativeness, no direct REEM4.1/ENESEM4.0 joins, no equating production with sales or business value added with national GDP, no individual profiling or acquisition. Financial variables documented include ordinary revenue, costs/expenses, fixed assets, production and intermediate inputs; physical completeness, formula replication, variance estimation, exact exclusions within sections and resource-specific reuse remain unverified.
+
+
+### B05.3 — BCE national accounts boundary
+See [checkpoint 52](../governance/reference-verification.md). BOIP gate: distinguish nominal shares, real growth and percentage-point contributions; preserve release/vintage, period, valuation, unit, price basis, classification and aggregation level. Do not sum chained volumes as if additive or splice fixed and moving bases without validated methodology. ENESEM business survey GVA is not national accounts GVA; no direct subtraction, coverage ratio or joins without harmonized scope, valuation and classification. Public access is not commercial clearance. No operational authorization.
