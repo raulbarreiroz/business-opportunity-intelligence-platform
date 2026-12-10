@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-010
 title: Ecuador Industry Map
-version: 1.2.21
+version: 1.2.22
 status: proposed
 type: research
 owner: repository-maintainer
@@ -115,3 +115,6 @@ B05.2: [checkpoint 51](../governance/reference-verification.md) revalidates IM-E
 
 
 B05.3: [checkpoint 52](../governance/reference-verification.md) revalidates IM-E06 nominal aggregates and historical annual growth; later thematic publication reports -1.9% rather than -2.0%. Quarterly contributions and full sector table remain pending. BOIP gate: distinguish nominal shares, real growth and percentage-point contributions; preserve release/vintage, period, valuation, unit, price basis, classification and aggregation level. Do not sum chained volumes as if additive or splice fixed and moving bases without validated methodology. ENESEM business survey GVA is not national accounts GVA; no direct subtraction, coverage ratio or joins without harmonized scope, valuation and classification. Public access is not commercial clearance. No operational authorization.
+
+
+B05.4: [checkpoint 53](../governance/reference-verification.md) supersedes prior unverified WDI observation disposition for Ecuador 2025 services share displayed as 57.0% of GDP (rounded indexed official page). Direct page confirms metadata but not dynamic observation. BOIP gate: retain indicator code, economy, year, observation precision, release/retrieval date, unit, denominator, classification and source/license. Compare same year and compatible methodology; distinguish missing from zero; no forced sum to 100 or equal weighting of country shares; no direct mapping to national CIIU or ENESEM enterprise universe. CC BY-4.0 label is resource-specific evidence; verify attribution, exceptions and intended use before operational approval. No acquisition or implementation authorized.
