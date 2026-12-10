@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-011
 title: Data Sources Catalog
-version: 1.2.4
+version: 1.2.5
 status: proposed
 type: research
 owner: repository-maintainer
@@ -46,3 +46,7 @@ See [checkpoint 43](../governance/reference-verification.md), REF-045/046. BOIP 
 
 ### DS-002 — B05.1 verified resource boundary
 [Checkpoint 50](../governance/reference-verification.md) records observed sources. [ANDA 1312 terms](https://anda.inec.gob.ec/anda5/index.php/catalog/1312/get-microdata) restrict microdata to statistical/scientific aggregate research, prohibit identifying linkage and specific-organization investigation, require written consent for resale/redistribution and citation/report delivery. BOIP use gate: candidate aggregate sector/territory denominators only after resource-specific rights review; enterprise and establishment grains separate; no SCVS population equivalence, individual linkage, commercial profiling or resale. Preserve reference year, release ID/status, coverage rule, CIIU release, geography basis, measure definition, unit/price base and deflator vintage. Missing sales is not zero; provisional and revised values not growth; registered positions not unique persons or total employment; establishment ENESEM fields not assumed complete. No physical file validation, key uniqueness, full dictionary or current 2025 terms review. B04 mapping quarantine unchanged.
+
+
+### DS-003 — B05.2 ENESEM boundary
+See [checkpoint 51](../governance/reference-verification.md). BOIP gate: candidate aggregate structural indicators only after rights review; use publisher weights for estimates, preserve domain, measure, grain, reference period, release, classification, units and uncertainty; no unweighted population estimates, no unsupported fine-grain representativeness, no direct REEM4.1/ENESEM4.0 joins, no equating production with sales or business value added with national GDP, no individual profiling or acquisition. Financial variables documented include ordinary revenue, costs/expenses, fixed assets, production and intermediate inputs; physical completeness, formula replication, variance estimation, exact exclusions within sections and resource-specific reuse remain unverified.
