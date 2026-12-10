@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-023
 title: External Reference Verification and State Reconciliation
-version: 0.1.15
+version: 0.1.16
 status: proposed
 type: review
 owner: repository-maintainer
@@ -534,4 +534,17 @@ Historical assertions are not newly authenticated by this consolidation. No glob
 | REF-004 | [C4](https://c4model.com/) lines 32–42,48–50 | Supported: four hierarchical views, notation/tool independence; Mermaid preference local. No runtime topology verified. Website/example diagrams CC BY 4.0. |
 | REF-005 | [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/) lines 50–70,120–136 | Supported: type/description, optional scope, breaking change syntax and case-insensitivity except breaking-change token. BOIP-DOC-002 adds scope, lowercase, imperative English, branch/PR rules. No upstream license determination in this increment. |
 Local standards read directly on parent: BOIP-DOC-001 v1.2.3 and BOIP-DOC-002 v1.0.1. Policy alignment is not certification or full implementation evidence. Pending: representative document purpose review, architecture view applicability and actual/proposed labels, naming validator coverage and branch protection. No new enforcement or tests implemented. No productivity claim. Five scoped claims supersede CP40 provisional disposition for these claims only. TD-003/005 open; no acquisition, merge or deployment. CI pending.
+
+
+
+## Checkpoint 56 — B06.2 development methods
+2026-12-10; parent cb98d8ac3f9e223ba4704fe63008819d5de69938; CI 48554352249 success, job 149179432084 confirms governance validator, unittest and naming validator success.
+| Ref | Primary or practitioner source and observed locator | Scoped disposition |
+|---|---|---|
+| REF-006 | [Agile Manifesto](https://agilemanifesto.org/) lines 2–11,29–31 | Four values supported; documentation and planning retain value. HAEF lifecycle and owner gates local. Copy notice permits reproduction only in entirety; paraphrase. |
+| REF-007 | [Kanban Guide May 2025](https://kanbanguides.org/the-kanban-guide/2025.5/) lines 26–30,65–77,99–103 | Workflow definition, active management and improvement supported; CC BY-SA 4.0. Formal workflow definition and flow metrics not demonstrated locally. |
+| REF-008 | [Fowler TDD](https://martinfowler.com/bliki/TestDrivenDevelopment.html) lines 64–93,160 | Practitioner account, not original Beck publication: test list, test first, passing implementation and refactoring. Copyright notice; explicit reuse license not observed. Passing tests do not establish historical red-green-refactor. |
+| REF-009 | [GitHub Flow](https://docs.github.com/en/get-started/using-github/github-flow) lines 41–75 | Branch, commits, PR, feedback and merge supported; draft optional upstream, mandatory locally. |
+| REF-010 | [GitHub Actions](https://docs.github.com/en/actions/get-started/understand-github-actions) lines 30–79 | Events, YAML, jobs, steps and runners supported. GitHub Docs reuse license not inspected for either page. |
+Local evidence: engineering-methodology.md HAEF v1.1.0 and development-workflow.md read at parent. Actual .github/workflows/governance-ci.yml triggers pull_request to master on opened/synchronize/reopened/edited/ready_for_review; contents read, checkout pinned SHA with persist-credentials false, ubuntu-latest, five-minute timeout, concurrency cancellation, three validation commands. Prior job confirms execution, not semantic correctness or required-check enforcement. Draft PR and branch observed; independent review, branch protection, historical TDD sequence, Kanban metrics, pricing and full security audit not established. No deployment job in inspected workflow. No new executable controls or workflow changes. Five scoped conceptual dispositions supersede CP40 for these claims only; TD-003/005 open. CI pending; no acquisition, merge or deployment.
 
