@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-001
 title: Documentation Standard
-version: 1.2.5
+version: 1.2.6
 status: proposed
 type: governance
 owner: repository-maintainer
@@ -36,3 +36,7 @@ Mermaid text-based diagrams verified in REF-015; BPMN standard identity and gate
 
 ## B06.3 source boundary
 [Checkpoint 57](reference-verification.md) supports lightweight ADRs and text-defined Mermaid diagrams. Internal RFCs are local proposals; BPMN normative specification identity is confirmed, detailed notation semantics remain provisional. Use diagrams only where useful; verify actual notation/rendering when required, not before a relevant deliverable exists.
+
+
+## Evidence and lifecycle reconciliation
+Checkpoint 61 of [reference verification](reference-verification.md) controls reliance over historical checked labels, including those above. At handoff verify actual base/head, PR state and merge SHA via GitHub; record accepted revision and authorization only after actual merge. Proposed metadata is not approval; reconcile affected canonical status at the next authorized change, preserving supersession history. Do not predict a merge SHA or create recursive self-referential commits. TD-005 remains open until post-merge handoff is demonstrated.
