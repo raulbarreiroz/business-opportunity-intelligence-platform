@@ -1,4 +1,4 @@
-# Human–AI Engineering Framework (HAEF) v1.1.1
+# Human–AI Engineering Framework (HAEF) v1.1.2
 Internal, provider-neutral methodology; not an industry standard. Human-directed, AI-assisted, specification-driven, evidence-based and reproducibly validated. Model outputs are not assumed deterministic.
 
 ## Principles
@@ -35,3 +35,12 @@ HAEF adopts adaptive batching, tool budget management, content-identity-based re
 
 ## B06.2 evidence boundary
 [Checkpoint 56](reference-verification.md) verifies Agile, Kanban and Fowler's practitioner TDD account. HAEF remains local; formal workflow definition, flow metrics and historical red-green-refactor evidence are not established. CI success is not proof of TDD.
+
+
+## Proportional governance and prevention of methodological overengineering
+Owner-requested lesson, 2026-12-10, PR #15. Observation: at checkpoint 56, two of nine roadmap phases have foundational deliverables integrated, while data ingestion, product implementation and customer validation have not begun. The reference audit has accumulated many checkpoints. This indicates a risk of methodological overengineering, not a measured productivity loss or proof that earlier controls were unnecessary.
+For every task identify the functional outcome or decision, bounded scope, applicable mandatory gates, evidence needed and explicit exit criteria. Choose the smallest sufficient method and documentation depth. Do not create a new framework, audit, template, skill or governance-only PR merely to improve completeness or polish. Require a concrete blocker or material risk, alternatives and owner approval for consequential scope expansion.
+Classify unresolved findings: blocking (mandatory acceptance, material correctness, security, privacy, lawful data access, required CI or authorization); nonblocking (record impact, rationale, owner, next review trigger and debt reference where applicable); out of scope (record boundary). Never defer a mandatory gate by relabeling it. Uncertainty about a critical claim remains a blocker for reliance on that claim; remove or qualify unsupported claims rather than repeatedly seeking confirmation without a new evidence path.
+Reuse valid evidence per inspection protocol; recheck only on material change, freshness requirement, missing evidence or explicit review need. After two consecutive batches without new decision-relevant evidence or reduction of a blocking risk, stop expanding the investigation, record the gap and propose a bounded alternative or owner decision. This is a review trigger, not permission to skip required coverage. Do not recursively audit audit artifacts beyond their applicable acceptance criteria.
+At each handoff report functional progress separately from documentation, commits, CI and reference coverage. Phase-count percentages are unweighted indicators, not effort estimates. Once scoped acceptance is met, stop polishing, request review and advance to the next authorized functional increment. For PR #15 finish the existing bounded audit, reconcile debt and request explicit merge authorization; phase 01 requires separate authorization. Prefer a minimal lawful reproducible data-engineering increment next, not another governance-only PR unless a concrete blocker warrants it. No acquisition, merge or deployment authorized by this lesson.
+
