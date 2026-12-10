@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-010
 title: Ecuador Industry Map
-version: 1.2.19
+version: 1.2.20
 status: proposed
 type: research
 owner: repository-maintainer
@@ -109,3 +109,6 @@ B04.5: use the [semantic acceptance protocol](ciiu-structural-audit.md) as canon
 
 
 B05.1: [checkpoint 50](../governance/reference-verification.md) revalidates IM-E02 totals and CIIU transition for REEM, establishment grain and resource-specific IM-E08 restrictions. 2024 definitive 1,196,545 enterprises vs 2025 semi-definitive 1,241,279; sales 205,107 vs 218,369 million constant 2018 USD; positions 2,931,610 vs 2,983,381. 2024 semi-definitive revision +123,021 and 2025 provisional revision +37,003 are not growth. BOIP use gate: candidate aggregate sector/territory denominators only after resource-specific rights review; enterprise and establishment grains separate; no SCVS population equivalence, individual linkage, commercial profiling or resale. Preserve reference year, release ID/status, coverage rule, CIIU release, geography basis, measure definition, unit/price base and deflator vintage. Missing sales is not zero; provisional and revised values not growth; registered positions not unique persons or total employment; establishment ENESEM fields not assumed complete. No physical file validation, key uniqueness, full dictionary or current 2025 terms review. B04 mapping quarantine unchanged.
+
+
+B05.2: [checkpoint 51](../governance/reference-verification.md) revalidates IM-E04 published totals and 5,030 selected / 4,630 weighted; 17,069 frame, 17,474 poststratification and 17,325 published universe distinct. Historical 4,636 effective count not independently rechecked. BOIP gate: candidate aggregate structural indicators only after rights review; use publisher weights for estimates, preserve domain, measure, grain, reference period, release, classification, units and uncertainty; no unweighted population estimates, no unsupported fine-grain representativeness, no direct REEM4.1/ENESEM4.0 joins, no equating production with sales or business value added with national GDP, no individual profiling or acquisition. Financial variables documented include ordinary revenue, costs/expenses, fixed assets, production and intermediate inputs; physical completeness, formula replication, variance estimation, exact exclusions within sections and resource-specific reuse remain unverified.
