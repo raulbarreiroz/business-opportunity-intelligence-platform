@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-011
 title: Data Sources Catalog
-version: 1.2.6
+version: 1.2.7
 status: proposed
 type: research
 owner: repository-maintainer
@@ -54,3 +54,7 @@ See [checkpoint 51](../governance/reference-verification.md). BOIP gate: candida
 
 ### B05.3 — BCE national accounts boundary
 See [checkpoint 52](../governance/reference-verification.md). BOIP gate: distinguish nominal shares, real growth and percentage-point contributions; preserve release/vintage, period, valuation, unit, price basis, classification and aggregation level. Do not sum chained volumes as if additive or splice fixed and moving bases without validated methodology. ENESEM business survey GVA is not national accounts GVA; no direct subtraction, coverage ratio or joins without harmonized scope, valuation and classification. Public access is not commercial clearance. No operational authorization.
+
+
+### DS-007 — B05.4 WDI resource evidence
+See [checkpoint 53](../governance/reference-verification.md). NV.SRV.TOTL.ZS displays CC BY-4.0; supplemental agriculture and industry metadata also label CC BY-4.0. BOIP gate: retain indicator code, economy, year, observation precision, release/retrieval date, unit, denominator, classification and source/license. Compare same year and compatible methodology; distinguish missing from zero; no forced sum to 100 or equal weighting of country shares; no direct mapping to national CIIU or ENESEM enterprise universe. CC BY-4.0 label is resource-specific evidence; verify attribution, exceptions and intended use before operational approval. No acquisition or implementation authorized.
