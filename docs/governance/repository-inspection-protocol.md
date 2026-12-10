@@ -1,12 +1,14 @@
 ---
 id: BOIP-DOC-022
 title: Incremental Repository Inspection and Context Management Protocol
-version: 1.1.0
+version: 1.1.1
 status: proposed
 type: governance
 owner: repository-maintainer
 ---
 # Incremental repository inspection and context management
+
+**Controlling evidence status (PR #15, checkpoint 61):** Historical external attribution is provisional; apply the reference verification register before reliance. Local design remains in force.
 ## Purpose and foundations
 Batch processing divides finite work into bounded groups; checkpointing persists verified progress; idempotency means repeating a review of the same blob replaces its record rather than increasing coverage. Context engineering selects relevant authoritative material. These reduce interruption and duplication risk, not guarantee unlimited tool capacity or semantic correctness. Prefer targeted inspection for ordinary tasks; exhaustive audits require a frozen inventory. No infrastructure, new dependencies or spending.
 ## Algorithm
