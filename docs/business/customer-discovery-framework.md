@@ -1,12 +1,14 @@
 ---
 id: BOIP-DOC-014
 title: Customer Discovery Framework
-version: 1.2.1
+version: 1.2.2
 status: proposed
 type: framework
 owner: repository-maintainer
 ---
 # Customer discovery
+
+**Controlling evidence status (PR #15, checkpoint 61):** Historical external attribution is provisional; apply the reference verification register before reliance. Local design remains in force.
 BOIP-P00B-T007 / E00.07; BOIP-OBJ-001/003. Design only; no outreach, data collection, sales or software authorized. Applies to both paths in [product vision](product-vision.md) and all [hypotheses](business-hypotheses-matrix.md).
 ## Methods and rationale
 Customer Development separates discovery from validation; Jobs to Be Done investigates the circumstances and progress sought; The Mom Test emphasizes past behavior over compliments; Lean Startup uses bounded learning experiments; Value Proposition Canvas maps jobs/pains/gains to proposed benefits; willingness-to-pay tests distinguish stated intent from commitments; competitive analysis compares direct, indirect and do-nothing alternatives; concierge MVP delivers manually before automation. Use only methods relevant to the decision. Author and institutional references reviewed 2026-12-08: [Blank, Customer Development](https://steveblank.com/2009/06/03/), [Christensen Institute, JTBD](https://www.christenseninstitute.org/theory/jobs-to-be-done/), [Fitzpatrick, The Mom Test](https://www.momtestbook.com/), [Ries, Lean Startup principles](https://theleanstartup.com/principles?level=1), [Strategyzer, Value Proposition Canvas](https://www.strategyzer.com/library/the-value-proposition-canvas). These support the general methods, not BOIP thresholds. Competitive comparison, nonbinding price offers and manual concierge trials are local operational adaptations; no independent validation of their effectiveness claimed. Full book editions not inspected.
