@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-011
 title: Data Sources Catalog
-version: 1.2.7
+version: 1.2.8
 status: proposed
 type: research
 owner: repository-maintainer
@@ -58,3 +58,7 @@ See [checkpoint 52](../governance/reference-verification.md). BOIP gate: disting
 
 ### DS-007 — B05.4 WDI resource evidence
 See [checkpoint 53](../governance/reference-verification.md). NV.SRV.TOTL.ZS displays CC BY-4.0; supplemental agriculture and industry metadata also label CC BY-4.0. BOIP gate: retain indicator code, economy, year, observation precision, release/retrieval date, unit, denominator, classification and source/license. Compare same year and compatible methodology; distinguish missing from zero; no forced sum to 100 or equal weighting of country shares; no direct mapping to national CIIU or ENESEM enterprise universe. CC BY-4.0 label is resource-specific evidence; verify attribution, exceptions and intended use before operational approval. No acquisition or implementation authorized.
+
+
+### B05.5 — consolidated source gates
+See [checkpoint 54](../governance/reference-verification.md) for twelve-reference matrix. BCE Q4 report permits reproduction with attribution only for that document; dataset rights remain unresolved. REEM/ENESEM/WDI resource-specific rights and grain, vintage, weighting and classification gates remain mandatory. No operational approval.
