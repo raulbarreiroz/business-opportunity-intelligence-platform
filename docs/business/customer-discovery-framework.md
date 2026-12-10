@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-014
 title: Customer Discovery Framework
-version: 1.2.0
+version: 1.2.1
 status: proposed
 type: framework
 owner: repository-maintainer
@@ -36,3 +36,7 @@ Five complete interviews with three qualifying cases pass proposed problem gate 
 Purposive sampling selects relevant cases for learning, not known random inclusion probabilities. Five interviews and three paired trials are resource-bounded first tranches; 3/5=60% and 2/3=66.7% are observed fractions of selected cases, not population estimates or confidence levels. Saturation concerns new codes or meanings, not a fixed sample guarantee. Recruitment bias, nonresponse, interviewer effects and confounding must be logged. A paired trial compares equivalent tasks within an organization to reduce between-organization variation; order and learning effects may remain. Falsification tests a specified proposition under valid conditions, not the whole market. A missing baseline or invalid sample is inconclusive.
 For baseline b>0 and new time t in same units, reduction=100*(b-t)/b percent; 50 to 40 minutes gives 20%. For throughput increase use 100*(t-b)/b; 10 to 12 qualified prospects/hour gives 20%. Zero baseline makes relative change undefined; do not substitute zero. Quality and safety guards are separate gates. Modeled savings are not realized savings; written intent is not payment.
 For price p net of applicable adjustments and variable cost c per unit, contribution m=p-c (USD/unit). With fixed period cost F>=0 and q units in same period, modeled profit=q*m-F; break-even q=ceil(F/m) if m>0. Synthetic p=30, c=12 including owner-time scenario, F=90/month gives m=18 and five units/month. To target 1000 modeled monthly profit, ceil((90+1000)/18)=61 units, subject to capacity, demand, taxes and assumptions. Cash contribution and economic contribution differ when owner time is noncash; zero cash budget is not zero economic cost. No actual price or earnings evidence. Compare subscription, fixed fee, commission and manual service on consistent units. Privacy protocol and experiment matrix remain binding. These examples are explanatory arithmetic, not calibrated thresholds.
+
+
+## B06.5 evidence boundary
+[Checkpoint 59](../governance/reference-verification.md) corroborates JTBD, Lean Startup and Customer Development concepts. Discovery tests hypotheses; validation seeks repeatable sales, not merely interview or written-offer intent. Local thresholds and manual experiments remain proposed and uncalibrated; no outreach or execution authorized.
