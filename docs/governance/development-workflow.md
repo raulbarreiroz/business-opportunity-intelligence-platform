@@ -29,3 +29,7 @@ GitHub Flow and Actions conceptual references: REF-009–010 in [reference verif
 
 ## Tool-constrained execution
 Apply adaptive batching and tool-budget rules in the [repository inspection protocol](repository-inspection-protocol.md) to multi-step work, not only audits. Separate bounded retrieval from persistence, reserve mutation/readback capacity, reconcile ambiguous writes before retry, and record last confirmed remote HEAD. No tool limit waives evidence, CI or authorization gates.
+
+
+## B06.2 evidence boundary
+[Checkpoint 56](reference-verification.md) verifies GitHub Flow and Actions and inspects the actual governance workflow and prior job. Draft and explicit owner approval are local gates; branch protection and required-check enforcement remain unverified. No workflow change or deployment authorized.
