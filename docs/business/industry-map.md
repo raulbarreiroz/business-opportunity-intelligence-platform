@@ -1,12 +1,14 @@
 ---
 id: BOIP-DOC-010
 title: Ecuador Industry Map
-version: 1.2.23
+version: 1.2.24
 status: proposed
 type: research
 owner: repository-maintainer
 ---
 # Ecuador industry map
+
+**Controlling evidence status (PR #15, checkpoint 61):** External-source assertions, consultation dates, numeric observations and license descriptions in this document are historical provisional leads, not independently authenticated evidence. Earlier verification wording does not establish reliance. Apply the reference verification register before formal attribution, quantitative reliance or resource use. Local design rules remain in force; no operational authorization.
 BOIP-P00B-T003 / E00.03; BOIP-OBJ-001 and BOIP-OBJ-002. Question: which economic activities should BOIP represent, and which measures and value-chain questions should later research investigate? Ecuador, national scope, section-level taxonomy, 2024 definitive baseline with 2025 semi-definitive context. Desk research only; no scraping, microdata, customer contact, rankings or product commitment. Methods: classification, descriptive statistics and illustrative value-chain mapping. Continue to source catalog if taxonomy and evidence limitations are explicit.
 ## Evidence records
 Accessed 2026-12-08 (session date). Public official summaries and metadata only; commercial redistribution terms not verified. No raw dataset copied. Search terms: Ecuador INEC CIIU 4.1 sections; REEM 2024 definitive 2025; ENESEM 2024. Prefer official sources and definitive releases; older semi-definitive shares not combined with revised totals.
