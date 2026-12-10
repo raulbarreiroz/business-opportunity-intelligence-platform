@@ -4,26 +4,37 @@ import argparse
 import csv
 import hashlib
 import json
+import io
+import tempfile
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
 
-def profile(path: Path, *, source_id: str, release: str, key: list[str], encoding: str = 'utf-8-sig', delimiter: str = ',', expected_sha256: str | None = None) -> dict:
+def profile(path: Path, *, source_id: str, release: str, key: list[str], encoding: str = 'utf-8-sig', delimiter: str = ',', expected_sha256: str | None = None, max_bytes: int = 64 * 1024 * 1024, max_keys: int = 100_000) -> dict:
     if len(key) != len(set(key)):
         raise ValueError('Duplicate key columns')
     if not source_id.strip() or not release.strip():
         raise ValueError('source_id and release are required')
     if len(delimiter) != 1:
         raise ValueError('delimiter must be exactly one character')
+    if max_bytes <= 0 or max_keys <= 0:
+        raise ValueError('Resource limits must be positive')
     digest = hashlib.sha256()
-    with path.open('rb') as binary:
-        for chunk in iter(lambda: binary.read(1024 * 1024), b''):
-            digest.update(chunk)
-    checksum = digest.hexdigest()
-    if expected_sha256 and checksum.lower() != expected_sha256.lower():
-        raise ValueError('SHA-256 mismatch: file content differs from approved snapshot')
-    with path.open('r', encoding=encoding, newline='') as stream:
+    total = 0
+    with tempfile.TemporaryFile(mode='w+b') as snapshot:
+        with path.open('rb') as binary:
+            for chunk in iter(lambda: binary.read(1024 * 1024), b''):
+                total += len(chunk)
+                if total > max_bytes:
+                    raise ValueError('Input byte limit exceeded')
+                digest.update(chunk)
+                snapshot.write(chunk)
+        checksum = digest.hexdigest()
+        if expected_sha256 and checksum.lower() != expected_sha256.lower():
+            raise ValueError('SHA-256 mismatch: file content differs from approved snapshot')
+        snapshot.seek(0)
+        stream = io.TextIOWrapper(snapshot, encoding=encoding, newline='')
         reader = csv.DictReader(stream, delimiter=delimiter, restkey=None, restval=None, strict=True)
         fields = reader.fieldnames
         if not fields:
@@ -53,6 +64,8 @@ def profile(path: Path, *, source_id: str, release: str, key: list[str], encodin
                     key_missing += 1
                 else:
                     complete_key_rows += 1
+                    if values not in seen and len(seen) >= max_keys:
+                        raise ValueError('Distinct key limit exceeded')
                     seen.add(values)
         if extra_field_rows:
             raise ValueError(f'{extra_field_rows} CSV rows have extra fields; inspect delimiter/schema')
@@ -60,6 +73,7 @@ def profile(path: Path, *, source_id: str, release: str, key: list[str], encodin
         return {
             'source_id': source_id, 'release': release,
             'input_name': path.name, 'sha256': checksum,
+            'input_bytes': total, 'limits': {'max_bytes': max_bytes, 'max_keys': max_keys},
             'profiled_at_utc': datetime.now(timezone.utc).isoformat(),
             'parser': {'encoding': encoding, 'delimiter': delimiter, 'header': fields},
             'row_count': rows,
