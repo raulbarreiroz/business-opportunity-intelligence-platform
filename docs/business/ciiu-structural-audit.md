@@ -1,13 +1,15 @@
 ---
 id: BOIP-DOC-024
 title: CIIU Structural Audit
-version: 1.0.6
+version: 1.0.7
 status: proposed
 type: report
 owner: repository-maintainer
 ---
 
 # CIIU structural comparison — BOIP-GOV-007
+
+**Controlling evidence status (PR #15, checkpoint 61):** External-source assertions, consultation dates, numeric observations and license descriptions in this document are historical provisional leads, not independently authenticated evidence. Earlier verification wording does not establish reliance. Apply the reference verification register before formal attribution, quantitative reliance or resource use. Local design rules remain in force; no operational authorization. Workbook counts and hashes are reported historical local results, not rerun in the final review; all mapping candidates remain quarantined.
 
 2026-12-09. User-supplied workbooks, locally inspected with Python/openpyxl; no upstream authenticity or redistribution clearance. No raw files committed.
 
