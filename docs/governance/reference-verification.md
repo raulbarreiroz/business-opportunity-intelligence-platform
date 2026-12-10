@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-023
 title: External Reference Verification and State Reconciliation
-version: 0.1.11
+version: 0.1.12
 status: proposed
 type: review
 owner: repository-maintainer
@@ -484,3 +484,11 @@ Parent 11ebea0d3151026458d90155bc0e459058a9823e; CI 48404525875 success. 2026-12
 BOIP gate: candidate aggregate structural indicators only after rights review; use publisher weights for estimates, preserve domain, measure, grain, reference period, release, classification, units and uncertainty; no unweighted population estimates, no unsupported fine-grain representativeness, no direct REEM4.1/ENESEM4.0 joins, no equating production with sales or business value added with national GDP, no individual profiling or acquisition. Financial variables documented include ordinary revenue, costs/expenses, fixed assets, production and intermediate inputs; physical completeness, formula replication, variance estimation, exact exclusions within sections and resource-specific reuse remain unverified.
 
 REF-032 scoped supported; REF-033 scoped partial. TD-003/005 open. No acquisition, merge or deployment. CI pending.
+
+
+## Checkpoint 52 — B05.3 BCE
+Parent 2e739a7c64048e02594990ec102eb500e464cf6f; CI 48441941301 success.
+2026-12-09 observed indexed primary-source evidence: [IEM 2095 table 4.3.3 p100](https://contenido.bce.fin.ec/documentos/PublicacionesNotas/Catalogo/IEMensual/m2095/IEM2095.pdf#page=100) confirms 2024 nominal GDP 123802.4, GVA 115113.4, other GDP elements 8689.0 million USD; identity reconciles, GVA/GDP 92.98%. 2023 GDP 120792.8 and GVA 113756.6. [Annual results portal](https://contenido.bce.fin.ec/cuadros-de-resultados-cuentas-nacionales-anuales/) labels 2018–2023 definitive and 2024 provisional. [National accounts portal](https://contenido.bce.fin.ec/estadisticas-de-cuentas-nacionales/) confirms moving-base transition under SNA2008; exact reference-year and chain-linking formula not retrieved. [April 15 2025 release](https://www.bce.fin.ec/la-economia-ecuatoriana-reporto-una-contraccion-anual-de-20-en-2024/) and [quarterly report p7](https://contenido.bce.fin.ec/documentos/informacioneconomica/cuentasnacionales/trimestrales/Informe_CNTIVTrim2024.pdf#page=7) report historical 2024 real GDP -2.0%, agriculture 3.1%, finance and real estate each 1.3%, health 0.3%, food manufacturing 0.2%. [Bioeconomy thematic account sections 4.1–4.2](https://contenido.bce.fin.ec/documentos/informacioneconomica/cuentasnacionales/tematicas/ctb_reporte_2018_2024.html) reports provisional 2024 real GDP -1.9%, bioeconomy GVA nominal 20559m, extended 5133m, non-bioeconomy 89422m; contributions -0.2, -0.3, -1.2 pp respectively, not exhaustive GDP reconciliation (other elements/rounding not resolved). Distinct vintages; no latest definitive claim. Historical quarterly industry contributions not rechecked. [Public service](https://www.bce.fin.ec/servicios-y-tramites/elaboracion-y-publicacion-de-informacion-y-estudios-en-temas-economicos-y-estadisticos-del-banco-central-del-ecuador/) confirms public dissemination, not commercial license. [Open data catalog](https://www.datosabiertos.gob.ec/dataset/cuentas-nacionales-trimestrales-desagregadas) describes older 2007-base resource; no explicit license observed; no dataset downloaded. REF-036 scoped support; sectoral full table, exact chain reference and resource rights pending. REF-035 REEM not covered.
+
+BOIP gate: distinguish nominal shares, real growth and percentage-point contributions; preserve release/vintage, period, valuation, unit, price basis, classification and aggregation level. Do not sum chained volumes as if additive or splice fixed and moving bases without validated methodology. ENESEM business survey GVA is not national accounts GVA; no direct subtraction, coverage ratio or joins without harmonized scope, valuation and classification. Public access is not commercial clearance. No operational authorization.
+TD-003/005 open. B05.4 next after CI. No acquisition, merge or deployment. CI pending.
