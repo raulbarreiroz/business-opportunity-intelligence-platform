@@ -51,3 +51,5 @@ Context: [project](context/project-context.md), [technical](context/technical-co
 
 - [External reference verification](governance/reference-verification.md)
 - [CIIU structural audit](business/ciiu-structural-audit.md)
+
+- [Phase 01 local CSV profiling (BOIP-P01-T001)](data/local-csv-profiling.md)

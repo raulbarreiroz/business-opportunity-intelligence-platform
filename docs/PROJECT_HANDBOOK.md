@@ -70,3 +70,6 @@ See [audit](governance/retrospective-knowledge-audit.md) for expanded foundation
 
 ## Incremental inspection
 Use [inspection protocol](governance/repository-inspection-protocol.md) for bounded, recoverable repository audits.
+
+## Phase 01 first functional increment (unmerged Draft PR)
+The owner authorized beginning phase 01 on 2026-12-10. BOIP-P01-T001 introduces a bounded local CSV profiler and synthetic tests; see [BOIP-DOC-025](data/local-csv-profiling.md). This is not a verified real-source ingestion or a database. The DS-001 source rights, privacy, retrieval and schema controls continue to block acquisition. [Project state](context/project-state.md) records the reconciled PR #15 merge and task status; TD-003/005 remain open. The new functional work needs its own CI and explicit owner merge approval.
