@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-023
 title: External Reference Verification and State Reconciliation
-version: 0.1.21
+version: 0.1.22
 status: proposed
 type: review
 owner: repository-maintainer
@@ -655,3 +655,7 @@ This is the controlling reliance disposition, superseding all historical checked
 | REF-046 | Legal/reuse claim | Historical source assertion; not independently authenticated in final review | Block operational reliance until claim/resource-specific evidence and authorization |
 46/46 IDs inventoried and dispositioned; zero independently authenticated external sources in this final increment; no claim-level verification percentage. Local mathematical derivations and repository observations remain distinct from external attribution. Method descriptions may be used as explicitly local design choices, not certified upstream compliance. No external license clearance. P0 rights/privacy and P1 statistical claims block affected acquisition, processing, publication or commercial use, not preparation of an unrelated lawful design. CIIU eight candidate mappings remain quarantined; no automatic repair or joins.
 TD-003 remains open, owner repository-maintainer; review only before actual reliance on a specific claim/resource. TD-005 remains open pending post-merge reconciliation demonstration; proposed lifecycle procedure in documentation standard. Neither is silently closed. Mandatory PR acceptance still requires final semantic review of retained claims, complete final diff review, current CI and owner authorization. Initial diff inventory retrieved (20 paths, including governance-required manifest); full semantic diff review not completed in this increment. No readiness or merge claim. Next action: bounded final diff review and resolve material contradictions, not a new reference audit. Phase 01 execution remains unauthorized.
+
+
+## Checkpoint 62 — bounded final review
+Reviewed changed-path inventory and material semantic changes of the 21-file PR diff; historical register is retained under checkpoint 61, not reauthenticated line by line. Canonical evidence warnings placed at document entry in eleven affected documents; no new paths or executable logic, only two required-manifest entries. Local methodology, mandatory gates, CIIU quarantine, and phase authorization remain intact. TD-003/005 remain open with use-specific and post-merge triggers. Proposed acceptance is documentary qualification, not external verification or legal clearance. Owner must explicitly accept this limited outcome and authorize merge of current CI-passing revision; no phase 01 execution authorized.
