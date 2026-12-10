@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-007
 title: Research Methodologies
-version: 1.1.6
+version: 1.1.7
 status: proposed
 type: reference
 owner: repository-maintainer
@@ -43,3 +43,7 @@ REF-020–024 directly rechecked on 2026-12-09; Porter Agrivision slide 5 explic
 
 ## B06.5 boundary
 [Checkpoint 59](../governance/reference-verification.md) corroborates five conceptual methods. Value-chain primary/support taxonomy is historical and provisional, not freshly verified; use activity mapping without relying on that taxonomy until needed. JTBD includes functional, social and emotional dimensions. Customer Development has four iterative stages; local methods are selective adaptations, not empirical findings.
+
+
+## B06.6 boundary
+[Checkpoint 60](../governance/reference-verification.md) supports Canvas and bottom-up market sizing conceptually. IBM and SBA pages were inaccessible; CRISP-DM attribution remains provisional and break-even arithmetic is independently derived, not externally verified. No real market estimate, template reuse clearance or formal method adoption.
