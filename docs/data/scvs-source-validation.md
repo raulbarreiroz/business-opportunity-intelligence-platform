@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-026
 title: DS-001 SCVS source validation
-version: 0.1.3
+version: 0.1.4
 status: proposed
 type: specification
 owner: repository-maintainer
@@ -58,3 +58,23 @@ Control / future acceptance test:
 - SEC-09: acquisition authorization gate defaults closed; fail if resource rights, privacy, storage and owner approval are absent; test negative cases.
 - SEC-10: verify storage encryption and key management against actual deployment threat model before real data; TLS in transit does not replace at-rest protection. No FDE or TLS implementation claim.
 No raw quarantine is authorized; if unexpected personal data is encountered in a future authorized transfer, stop processing, restrict access, follow approved incident/deletion procedure. L03 design recorded; actual field inventory, retention, infrastructure and tests unresolved. L01 direct endpoints and L02 resource-specific rights remain open. Research-only conditional GO unchanged; TD-003/005 open.
+
+
+## L04 — provisional data contract (2026-12-10)
+Contract DS-001 v0.1.0, research only. E01 is the documentary reference; the following selected field names come from prior documentary notes and require exact dictionary reconciliation. Not a complete schema, not an approved allowlist, no actual records inspected.
+| Resource | Candidate source fields | Candidate target type | Validation hypothesis |
+|---|---|---|---|
+| R01 | expediente, ruc | TEXT | preserve original representation; corporate identity review; uniqueness unknown |
+| R01 | nombre, tipo, pro_codigo, provincia | TEXT | privacy review; code-description consistency |
+| R02 | anio | SMALLINT | parse integer; period meaning and supported range TBD |
+| R02 | expediente, id_estado_financiero | TEXT | candidate identifiers; grain and uniqueness TBD |
+| R02 | ingresos_ventas, ingresos_totales, activos, patrimonio, utilidad_neta | NUMERIC | exact decimal parsing; currency, scale, sign and null conventions TBD |
+| R02 | roe, roa | NUMERIC | ratio versus percentage, formula and denominator TBD |
+| R02 | n_empleados, posicion_general | INTEGER | nonnegative employee count hypothesis; rank ties and missingness TBD |
+| R02 | cia_imvalores | BOOLEAN | source token mapping TBD; never coerce arbitrary strings |
+| R02 | cod_segmento, ciiu_n1, ciiu_n6 | TEXT | versioned classification and referential integrity hypotheses |
+| R03 | ciiu, descripcion | TEXT | classification version, level and uniqueness TBD |
+| R04 | id_segmento, segmento | TEXT | code uniqueness and temporal validity TBD |
+
+Contract rules DCV-01–08: (01) preserve source bytes and raw identifiers only after acquisition authorization; (02) validate encoding, delimiter, quoting, header order policy and duplicate headers before parsing; unknown schema blocks downstream load; (03) distinguish absent, empty, whitespace, explicit null tokens and zero; no imputation by default; (04) exact decimal arithmetic, no float conversion for money; no currency/percentage conversion without verified units; (05) retain negative financial values unless a verified domain rule rejects them; (06) profile candidate keys and join multiplicities before constraints; no automatic deduplication or summing across versions; (07) preserve classification version and snapshot provenance; no implicit CIIU crosswalk; (08) synthetic tests for malformed rows, overflow, ambiguous numeric tokens, duplicate keys, orphan joins and schema drift; no real data in CI.
+All field nullability, precision, scale, source formats, actual cardinalities and complete header allowlists unresolved. R05 methodological reference, R06 annual archives and R07 sector indicators need separate contracts if selected. T001 profiler supports structural observations but does not establish semantic validity. L04 partial; L05 documentary grain and formula review next. No acquisition, DDL, implementation or CI claim. TD-003/005 open.
