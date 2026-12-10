@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-023
 title: External Reference Verification and State Reconciliation
-version: 0.1.18
+version: 0.1.19
 status: proposed
 type: review
 owner: repository-maintainer
@@ -573,4 +573,18 @@ No external templates or code copied. Specific reuse licenses not verified; no r
 | REF-019 | [Palantir careers](https://www.palantir.com/careers/open-positions/): only sitemap and iframe returned; unverified | FDE is a local project objective, not verified universal role definition; no customer pilot claimed. |
 | REF-020 | [CIPD PESTLE](https://www.cipd.org/en/knowledge/factsheets/pestle-analysis-factsheet/), 2025-03-21, lines 286–329: six external factors and strategic context; scoped practitioner support | Research methodologies table and synthetic example directly read; no actual market evidence or demand forecast. |
 No reuse licenses independently checked; no external templates copied. REF-018/019 retrieval failures retained, not accepted; remove unsupported attribution from current methodology, retain historical record. Detailed control assessment and actual customer research deferred until applicable, mandatory security/privacy/authorization gates unchanged. TD-003/005 open. No new tools, acquisition, merge or deployment. CI pending.
+
+
+
+## Checkpoint 59 — B06.5 bounded review
+2026-12-10; parent 4125e68cf5e754f9c16732a1e4a1b189f0a0c880; CI 48556442707 success.
+Directly retrieved institutional/author pages on this date:
+| Ref | Source and observed locator | Disposition and local application |
+|---|---|---|
+| REF-021 | [HBS Five Forces](https://www.isc.hbs.edu/strategy/business-strategy/Pages/the-five-forces.aspx), overview and five force sections, extracted lines 40–87 | Scoped support for industry competitive structure; research-methodologies.md lists all five. No actual industry assessment or profitability forecast. |
+| REF-022 | [HBS Value Chain](https://www.isc.hbs.edu/strategy/business-strategy/Pages/the-value-chain.aspx), overview and key concepts, lines 40–60 | Scoped support for activity-level advantage and upstream/downstream system; primary/support taxonomy not independently confirmed in retrieved text (image not inspected). Historical slide claim remains provisional. Local process mapping is a proposed adaptation. |
+| REF-023 | [Christensen Institute JTBD](https://www.christenseninstitute.org/theory/jobs-to-be-done/), Definition, lines 123–141 | Scoped support for progress in circumstances and functional/social/emotional dimensions. Local interview protocol is a design, not observed customer behavior. |
+| REF-024 | [Lean Startup methodology](https://theleanstartup.com/principles?level=1), Develop an MVP and Validated Learning, lines 23–33 | Scoped support for feedback loop, learning and pivot decisions. Local manual experiment and thresholds are adaptations, not upstream requirements. |
+| REF-025 | [Steve Blank, Customer Development Manifesto part 5](https://steveblank.com/2009/09/), September 17 2009, lines 349–379 | Scoped support for four iterative stages, discovery hypothesis testing and repeatable sales validation before scaling. Local interview and offer gates are uncalibrated learning rules, not proof of demand. |
+Directly inspected research-methodologies.md and customer-discovery-framework.md. No interviews, experiments, sales or actual value-chain analysis executed. Original books, diagram taxonomy and reproduction licenses not independently checked; no external diagrams/templates copied or reuse permission asserted. Keep detailed taxonomy provisional until needed; no additional audit solely for completeness. TD-003/005 remain open; TD-007 calibration unchanged. No acquisition, outreach, merge or deployment. CI pending.
 
