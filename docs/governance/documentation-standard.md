@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-001
 title: Documentation Standard
-version: 1.2.4
+version: 1.2.5
 status: proposed
 type: governance
 owner: repository-maintainer
@@ -32,3 +32,7 @@ Mermaid text-based diagrams verified in REF-015; BPMN standard identity and gate
 
 ## B06.1 source boundary
 [Checkpoint 55](reference-verification.md) freshly verifies REF-001–004. Local PR/CI/owner requirements, folder layout, progressive architecture adoption and Mermaid preference are local choices. Review document purpose and architecture applicability separately; distinguish proposed diagrams from observed topology. No corpus-wide compliance or branch protection established.
+
+
+## B06.3 source boundary
+[Checkpoint 57](reference-verification.md) supports lightweight ADRs and text-defined Mermaid diagrams. Internal RFCs are local proposals; BPMN normative specification identity is confirmed, detailed notation semantics remain provisional. Use diagrams only where useful; verify actual notation/rendering when required, not before a relevant deliverable exists.
