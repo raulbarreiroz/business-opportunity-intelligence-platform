@@ -1,4 +1,6 @@
 # BOIP Project Handbook
+
+**Controlling evidence status (PR #15, checkpoint 61):** External-source assertions, consultation dates, numeric observations and license descriptions in this document are historical provisional leads, not independently authenticated evidence. Earlier verification wording does not establish reliance. Apply the reference verification register before formal attribution, quantitative reliance or resource use. Local design rules remain in force; no operational authorization.
 A living explanatory guide, not a substitute for binding policies or actual repository state. Read the [index](README.md) for canonical records.
 ## 1. Project overview
 BOIP is intended to discover, validate and develop business opportunities in Ecuador using data, business research, software and AI. It also serves as an FDE learning portfolio. The initial additional budget is zero; income and pilot outcomes are goals, not achieved results. The charter was integrated in PR #4.
