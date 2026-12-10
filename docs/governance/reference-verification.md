@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-023
 title: External Reference Verification and State Reconciliation
-version: 0.1.20
+version: 0.1.21
 status: proposed
 type: review
 owner: repository-maintainer
@@ -600,3 +600,58 @@ Directly inspected research-methodologies.md and customer-discovery-framework.md
 | REF-029 | [SBA calculator](https://bec.www.sba.gov/): access failed; attribution unverified. | Algebra independently checked: q*(p-c)-F >= 0 implies q >= F/(p-c) for positive contribution; integer minimum ceil(F/(p-c)). Example p=30,c=12,F=90 gives 5 units. No actual profitability claim. |
 No templates downloaded or licenses independently verified. No additional retries solely for completeness. All 46 reference IDs now have documented batch dispositions, not 46 verified sources. Final consolidation must reconcile historical assertions against actual evidence, qualify unsupported claims, review final diff and TD-003/005; do not treat CI as semantic acceptance. No acquisition, merge or deployment. CI pending.
 
+
+
+## Checkpoint 61 — B06.7 final evidence reconciliation (proposed)
+2026-12-10; parent 2bd08254f4804d99d3a1947f8ea572e95d01ae42; CI 48556929268 success.
+This is the controlling reliance disposition, superseding all historical checked/supported/retrieved labels in this register and linked documents where underlying source output is not available for independent inspection. Git persistence and CI prove neither external retrieval nor factual accuracy. No external source outputs or workbook bytes independently inspected in this final increment. Earlier consultation assertions and line locators are historical leads, not independently authenticated evidence. Do not cite them as newly verified. This correction is necessary because the accessible execution record does not establish the claimed external retrievals consistently. Preserve history; do not repeat the entire audit merely for completeness.
+| Reference | Domain | Final evidence status | Reliance gate |
+|---|---|---|---|
+| REF-001 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-002 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-003 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-004 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-005 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-006 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-007 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-008 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-009 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-010 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-011 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-012 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-013 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-014 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-015 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-016 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-017 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-018 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-019 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-020 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-021 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-022 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-023 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-024 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-025 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-026 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-027 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-028 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-029 | Methodological attribution | Historical source assertion; not independently authenticated in final review | Nonblocking if treated as local design; verify before formal attribution or reuse |
+| REF-030 | Statistical/classification claim | Historical source assertion; not independently authenticated in final review | Block operational reliance until claim/resource-specific evidence and authorization |
+| REF-031 | Statistical/classification claim | Historical source assertion; not independently authenticated in final review | Block operational reliance until claim/resource-specific evidence and authorization |
+| REF-032 | Statistical/classification claim | Historical source assertion; not independently authenticated in final review | Block operational reliance until claim/resource-specific evidence and authorization |
+| REF-033 | Statistical/classification claim | Historical source assertion; not independently authenticated in final review | Block operational reliance until claim/resource-specific evidence and authorization |
+| REF-034 | Statistical/classification claim | Historical source assertion; not independently authenticated in final review | Block operational reliance until claim/resource-specific evidence and authorization |
+| REF-035 | Statistical/classification claim | Historical source assertion; not independently authenticated in final review | Block operational reliance until claim/resource-specific evidence and authorization |
+| REF-036 | Statistical/classification claim | Historical source assertion; not independently authenticated in final review | Block operational reliance until claim/resource-specific evidence and authorization |
+| REF-037 | Statistical/classification claim | Historical source assertion; not independently authenticated in final review | Block operational reliance until claim/resource-specific evidence and authorization |
+| REF-038 | Statistical/classification claim | Historical source assertion; not independently authenticated in final review | Block operational reliance until claim/resource-specific evidence and authorization |
+| REF-039 | Reported local workbook audit | Historical local result; not rerun | Block cross-version mapping and hierarchy repair |
+| REF-040 | Statistical/classification claim | Historical source assertion; not independently authenticated in final review | Block operational reliance until claim/resource-specific evidence and authorization |
+| REF-041 | Statistical/classification claim | Historical source assertion; not independently authenticated in final review | Block operational reliance until claim/resource-specific evidence and authorization |
+| REF-042 | Legal/reuse claim | Historical source assertion; not independently authenticated in final review | Block operational reliance until claim/resource-specific evidence and authorization |
+| REF-043 | Legal/reuse claim | Historical source assertion; not independently authenticated in final review | Block operational reliance until claim/resource-specific evidence and authorization |
+| REF-044 | Legal/reuse claim | Historical source assertion; not independently authenticated in final review | Block operational reliance until claim/resource-specific evidence and authorization |
+| REF-045 | Legal/reuse claim | Historical source assertion; not independently authenticated in final review | Block operational reliance until claim/resource-specific evidence and authorization |
+| REF-046 | Legal/reuse claim | Historical source assertion; not independently authenticated in final review | Block operational reliance until claim/resource-specific evidence and authorization |
+46/46 IDs inventoried and dispositioned; zero independently authenticated external sources in this final increment; no claim-level verification percentage. Local mathematical derivations and repository observations remain distinct from external attribution. Method descriptions may be used as explicitly local design choices, not certified upstream compliance. No external license clearance. P0 rights/privacy and P1 statistical claims block affected acquisition, processing, publication or commercial use, not preparation of an unrelated lawful design. CIIU eight candidate mappings remain quarantined; no automatic repair or joins.
+TD-003 remains open, owner repository-maintainer; review only before actual reliance on a specific claim/resource. TD-005 remains open pending post-merge reconciliation demonstration; proposed lifecycle procedure in documentation standard. Neither is silently closed. Mandatory PR acceptance still requires final semantic review of retained claims, complete final diff review, current CI and owner authorization. Initial diff inventory retrieved (20 paths, including governance-required manifest); full semantic diff review not completed in this increment. No readiness or merge claim. Next action: bounded final diff review and resolve material contradictions, not a new reference audit. Phase 01 execution remains unauthorized.
