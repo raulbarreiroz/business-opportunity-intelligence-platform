@@ -99,6 +99,14 @@ class TestAcquisition(unittest.TestCase):
         self.assertEqual(len(inventory["accepted_events"]), 1)
         self.assertFalse(inventory["orphan_snapshots"])
 
+    def test_preprofile_digest_mismatch(self):
+        with patch.object(engine, "_digest", return_value=("0" * 64, 0)):
+            with patch.object(engine, "profile") as profiler:
+                with self.assertRaisesRegex(ValueError, "integrity mismatch"):
+                    self.run_acquire()
+                profiler.assert_not_called()
+        self.assertFalse(engine.inspect_workspace(self.root)["accepted_events"])
+
     def test_unknown_source(self):
         with patch.object(engine, "_chunks") as source:
             with self.assertRaises(ValueError):
