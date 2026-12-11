@@ -40,8 +40,10 @@ class QualityTests(unittest.TestCase):
         self.acquire(imported=False)
         before = {p.relative_to(self.workspace): p.read_bytes()
                   for p in self.workspace.rglob("*") if p.is_file()}
+        entries = sorted(p.relative_to(self.workspace) for p in self.workspace.rglob("*"))
         report = self.report()
         self.assertEqual(report["overall"], "PASS")
+        self.assertEqual(entries, sorted(p.relative_to(self.workspace) for p in self.workspace.rglob("*")))
         self.assertEqual(report["unpersisted_accepted_events"], 1)
         self.assertEqual(report, self.report())
         self.assertEqual(before, {p.relative_to(self.workspace): p.read_bytes()
@@ -107,6 +109,70 @@ class QualityTests(unittest.TestCase):
         with self.db.open("ab") as stream:
             stream.truncate(16 * 1024**2 + 1)
         self.assertEqual(self.report()["error_code"], "LIMIT")
+
+    def test_zero_denominator(self):
+        with closing(sqlite3.connect(self.db)) as conn, conn:
+            for sql in SCHEMA:
+                conn.execute(sql)
+            conn.execute("PRAGMA user_version=1")
+        report = self.report()
+        self.assertEqual(report["overall"], "FAIL")
+        for rule in report["rules"][3:]:
+            self.assertEqual((rule["status"], rule["evaluated"], rule["failed"],
+                              rule["failure_fraction"]), ("NOT_EVALUATED", 0, 0, None))
+
+    def test_mixed_fraction(self):
+        self.acquire()
+        self.acquire("changed")
+        self.mutate("UPDATE snapshot_rows SET amount='wrong' WHERE sha256=(SELECT MIN(sha256) FROM snapshots)")
+        report = self.report()
+        self.assertEqual(report["overall"], "FAIL")
+        rule = report["rules"][6]
+        self.assertEqual((rule["evaluated"], rule["failed"], rule["failure_fraction"]), (2, 1, 0.5))
+
+    def test_aggregate_includes_database(self):
+        self.acquire()
+        with (self.workspace / "padding").open("wb") as stream:
+            stream.truncate(64 * 1024**2 - self.db.stat().st_size + 1)
+        self.assertEqual(self.report()["error_code"], "LIMIT")
+
+    def test_entry_limit(self):
+        self.acquire()
+        for i in range(1001):
+            (self.workspace / f"extra-{i}").touch()
+        self.assertEqual(self.report()["error_code"], "LIMIT")
+
+    def test_nested_git(self):
+        self.acquire()
+        (self.workspace / "nested").mkdir()
+        (self.workspace / "nested" / ".git").mkdir()
+        self.assertEqual(self.report()["error_code"], "UNSAFE_PATH")
+
+    def test_symlink(self):
+        self.acquire()
+        (self.workspace / "link").symlink_to(self.db)
+        self.assertEqual(self.report()["error_code"], "UNSAFE_PATH")
+
+    def test_empty_mandatory_value(self):
+        self.acquire()
+        self.mutate("UPDATE snapshot_rows SET amount=''")
+        self.assertEqual(self.report()["rules"][3]["status"], "FAIL")
+
+    def test_blob(self):
+        self.acquire()
+        self.mutate("UPDATE snapshot_rows SET amount=X'3132'")
+        self.assertEqual(self.report()["rules"][6]["status"], "FAIL")
+
+    def test_missing_manifest(self):
+        event = self.acquire()
+        (self.workspace / "events" / event["event_id"] / "manifest.json").unlink()
+        self.assertEqual(self.report()["rules"][4]["status"], "FAIL")
+
+    def test_changed_snapshot_bytes(self):
+        self.acquire()
+        path = next(self.workspace.glob("snapshots/*/*/snapshot.csv"))
+        path.write_bytes(b"changed")
+        self.assertEqual(self.report()["rules"][5]["status"], "FAIL")
 
 
 if __name__ == "__main__":
