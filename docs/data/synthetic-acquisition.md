@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-027
 title: Synthetic acquisition
-version: 0.1.2
+version: 0.1.3
 status: proposed
 type: specification
 owner: repository-maintainer
@@ -49,3 +49,6 @@ C = conceptual; M = mathematical; P = computational; E = engineering; B = busine
 | K15 integration | C P E B I V L | CI #165: 17 T001 and 16 T003 tests | No production integration |
 
 M is not independently applicable where no quantitative model is needed. The matrix is a scoped review, not a claim that every dimension has independent empirical evidence. Recovery checks required metadata and profile digest consistency; it does not authenticate a maliciously rewritten manifest. External references and real operational controls remain unresolved.
+
+## Residual review decisions
+R01: recovery validates lowercase hexadecimal SHA-256 syntax for the profiler source identifier. Historical source correspondence is not authenticated; no historical code registry is provided. R02: recovery reads at most 64 KiB + 1 byte for manifests and 64 MiB + 1 byte for reports before JSON parsing, rejects oversized inputs, and hashes the same report bytes it parses. These are per-file byte bounds, not total memory or workspace quotas. Manifest publication enforces the same manifest size limit. Tests for invalid profiler digest, oversized manifest and rejection before parsing are written; exact-revision CI is pending. R03–R05 remain declared limitations (authentication, global quota, power-loss durability).
