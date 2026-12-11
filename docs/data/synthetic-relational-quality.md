@@ -1,8 +1,8 @@
 ---
 id: BOIP-DOC-029
 title: Synthetic relational quality
-version: 0.2.2
-status: proposed
+version: 0.2.3
+status: approved
 type: specification
 owner: repository-maintainer
 ---
@@ -140,3 +140,7 @@ Disposition: B and C review records formalized; readiness remains NO-GO pending 
 The conditional S03 finding above is resolved by commit a461376064cbcd205bdec3e8ebc87a41d313ef6d and regression commit d869861c1fd214ef2cce059305c37585830ee003. Lexical absolute path components are checked for symlinks before resolve(), including the tested alias containing a parent traversal. The trusted quiescent filesystem assumption remains; no race-free hostile filesystem guarantee.
 
 [CI #204](https://github.com/raulbarreiroz/business-opportunity-intelligence-platform/actions/runs/48837748741), job 150169023099: inspected checkout log confirms merge-test revision c42abba6d84f103214ca6a6e621c41b064809b52 combining HEAD d869861c1fd214ef2cce059305c37585830ee003 and base 061e698a497417fd178892723412658091787067. All 98 tests passed (19 governance, 17 CSV, 19 acquisition, 15 persistence, 28 quality), structural and naming checks succeeded. No ResourceWarning detected in inspected logs; Git initialization emitted a default-branch naming hint. The ancestor-symlink regression asserts ERROR/UNSAFE_PATH for both aliases and unchanged original inventory. S03 functional PASS; K02 and K09 reviewed against the correction, retaining the stated scope and resource limitations. This supersedes their earlier conditional finding. Self-review only; final documentation revision CI and final readiness review remain required. No merge authorization implied.
+
+
+## Accepted revision and handoff
+PR28 merged 2026-12-11 at 3cf171a5ab7c67185d67e3065aeacb8ae40281fb after owner authorization of HEAD 01760632f367b301096d3d1f89f25cfc85e40ca5 and CI206 (98 tests). See [project state](../context/project-state.md) for comparison and limitations. Approved status refers to the previously merged synthetic specification; this lifecycle-only amendment remains subject to PR29 acceptance. Earlier planning and readiness statements are historical. No new functionality or operational permission.
