@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-027
 title: Synthetic acquisition
-version: 0.1.0
+version: 0.1.1
 status: proposed
 type: specification
 owner: repository-maintainer
@@ -22,7 +22,7 @@ K09 exclusive publication uses os.link on one filesystem rather than overwrite-c
 Implementation: [engine](../../scripts/acquire_synthetic.py), [tests](../../scripts/test_acquire_synthetic.py). Call acquire with a Path outside the repository, authorized=True and a nonblank synthetic authorization reference; variants baseline and changed only. This flag is not production authentication. Manifest includes version, event ID, resource ID, source kind, authorization reference, retrieval UTC, bytes, digest, snapshot reference, contract version, profiler source digest, profile reference and status. Profile is published before the manifest, which is the success marker. inspect_workspace reports observed consistency, not authenticated provenance. Inspect only a quiescent trusted workspace; concurrent inspection can observe intermediate states.
 
 ## Validation dimension
-Acceptance requires denied requests without source reads; valid fixture; repeat deduplication; changed content; byte limit; interrupted transfer; checksum mismatch; malformed CSV; rejected contract; concurrent publication; incomplete publication and recovery; unknown source rejection; T001 regression; exact-revision CI and semantic review. Tests are written but not yet executed at this document revision. Existing snapshot corruption is tested; additional direct pre-profile digest mismatch coverage remains pending. No real-source or production security validation. SEC-01/06/10 operational controls remain out of scope; SEC-02/03/04/05/07/08/09 have bounded synthetic applicability only. E01–E10 remain unverified. TD-003/005 remain open.
+Acceptance requires denied requests without source reads; valid fixture; repeat deduplication; changed content; byte limit; interrupted transfer; checksum mismatch; malformed CSV; rejected contract; concurrent publication; incomplete publication and recovery; unknown source rejection; T001 regression; exact-revision CI and semantic review. Tests are written but not yet executed at this document revision. Existing snapshot corruption is tested; direct pre-profile digest mismatch coverage is written and pending execution. No real-source or production security validation. SEC-01/06/10 operational controls remain out of scope; SEC-02/03/04/05/07/08/09 have bounded synthetic applicability only. E01–E10 remain unverified. TD-003/005 remain open.
 
 ## Learning dimension
 The deliverable demonstrates how to separate byte identity, event identity, structural quality and operational permission. Learning evidence is the code, tests and subsequent reviewed CI results, not a claim of mastery. Mathematical financial modeling, market validation and deployment are not applicable to this increment. All K01–K15 are covered by the grouped explanations above; final item-by-dimension review and exact revision evidence remain pending before readiness.
