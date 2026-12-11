@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-029
 title: Synthetic relational quality
-version: 0.2.1
+version: 0.2.2
 status: proposed
 type: specification
 owner: repository-maintainer
@@ -133,3 +133,10 @@ Reviewer: implementation agent (self-review, not independent). Reviewed revision
 Documentary review: K01–K10 matrix covers all eight dimensions at pilot depth, with mathematical N/A rationales. K07 example independently recomputed: one failed snapshot out of two is 0.5, dimensionless; zero denominator undefined. K09 limits are policy, not benchmark. Primary source pages reopened on 2026-12-11: Python Software Foundation, sqlite3 reference (connect, cursor, progress handler and transaction interfaces); SQLite project, URI filenames section 3, PRAGMA statements, Database File Format section 1.3, WAL sections 1 and 5. These are living references, not evidence of the runner's exact library version. Reproduction: from repository root run python3 -m unittest discover -s tests -p 'test_validate_synthetic.py'. Inputs are generated temporary synthetic fixtures; expected outputs are report v1 PASS/FAIL/ERROR. No real-data or commercial inference. K02/K09 remain conditional on S03 path clarification and final evidence. No independent review or merge approval claimed.
 
 Disposition: B and C review records formalized; readiness remains NO-GO pending S03 resolution, final diff and exact revision CI inspection. TD-003/005 and E01–E10 remain open.
+
+
+## S03 functional closure and K02/K09 revalidation
+
+The conditional S03 finding above is resolved by commit a461376064cbcd205bdec3e8ebc87a41d313ef6d and regression commit d869861c1fd214ef2cce059305c37585830ee003. Lexical absolute path components are checked for symlinks before resolve(), including the tested alias containing a parent traversal. The trusted quiescent filesystem assumption remains; no race-free hostile filesystem guarantee.
+
+[CI #204](https://github.com/raulbarreiroz/business-opportunity-intelligence-platform/actions/runs/48837748741), job 150169023099: inspected checkout log confirms merge-test revision c42abba6d84f103214ca6a6e621c41b064809b52 combining HEAD d869861c1fd214ef2cce059305c37585830ee003 and base 061e698a497417fd178892723412658091787067. All 98 tests passed (19 governance, 17 CSV, 19 acquisition, 15 persistence, 28 quality), structural and naming checks succeeded. No ResourceWarning detected in inspected logs; Git initialization emitted a default-branch naming hint. The ancestor-symlink regression asserts ERROR/UNSAFE_PATH for both aliases and unchanged original inventory. S03 functional PASS; K02 and K09 reviewed against the correction, retaining the stated scope and resource limitations. This supersedes their earlier conditional finding. Self-review only; final documentation revision CI and final readiness review remain required. No merge authorization implied.
