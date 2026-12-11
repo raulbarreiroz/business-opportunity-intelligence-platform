@@ -130,6 +130,30 @@ class TestAcquisition(unittest.TestCase):
         p.write_text(json.dumps(m), encoding="utf-8")
         self.assertFalse(engine.inspect_workspace(self.root)["accepted_events"])
 
+    def test_invalid_profiler_digest(self):
+        import json
+        m = self.run_acquire()
+        p = self.root / "events" / m["event_id"] / "manifest.json"
+        m["profiler_version"] = "z" * 64
+        p.write_text(json.dumps(m), encoding="utf-8")
+        self.assertFalse(engine.inspect_workspace(self.root)["accepted_events"])
+
+    def test_oversized_manifest(self):
+        m = self.run_acquire()
+        p = self.root / "events" / m["event_id"] / "manifest.json"
+        with p.open("ab") as stream:
+            stream.write(b" " * (64 * 1024))
+        self.assertFalse(engine.inspect_workspace(self.root)["accepted_events"])
+
+    def test_json_limit_before_parse(self):
+        self.root.mkdir()
+        p = self.root / "oversized.json"
+        p.write_bytes(b" " * 17)
+        with patch.object(engine.json, "loads") as parser:
+            with self.assertRaisesRegex(ValueError, "JSON byte limit"):
+                engine._read_json(p, 16)
+            parser.assert_not_called()
+
     def test_unknown_source(self):
         with patch.object(engine, "_chunks") as source:
             with self.assertRaises(ValueError):
