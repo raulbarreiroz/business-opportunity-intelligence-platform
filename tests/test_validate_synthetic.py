@@ -1,5 +1,7 @@
 """Regression tests for BOIP-P01-T005."""
 from contextlib import closing
+import json
+import os
 import sqlite3
 import sys
 import tempfile
@@ -199,6 +201,41 @@ class QualityTests(unittest.TestCase):
                 report = validate(workspace, authorized=True)
                 self.assertEqual(report["overall"], "ERROR", report)
                 self.assertEqual(report["error_code"], "LIMIT")
+
+    def inventory(self):
+        return {p.relative_to(self.workspace): (p.read_bytes() if p.is_file() else None)
+                for p in self.workspace.rglob("*")}
+
+    def test_altered_manifest_and_failure_immutability(self):
+        event = self.acquire()
+        path = self.workspace / "events" / event["event_id"] / "manifest.json"
+        manifest = json.loads(path.read_text())
+        manifest["authorization_reference"] = "altered"
+        path.write_text(json.dumps(manifest))
+        before = self.inventory()
+        report = self.report()
+        self.assertEqual(report["overall"], "FAIL")
+        self.assertEqual(report["rules"][4]["status"], "FAIL")
+        self.assertEqual(before, self.inventory())
+
+    def test_nonregular_entry(self):
+        self.acquire()
+        fifo = self.workspace / "fifo"
+        os.mkfifo(fifo)
+        self.assertEqual(self.report()["error_code"], "UNSAFE_PATH")
+        self.assertTrue(fifo.exists())
+
+    def test_error_immutability(self):
+        self.acquire()
+        Path(str(self.db) + "-journal").touch()
+        before = self.inventory()
+        self.assertEqual(self.report()["overall"], "ERROR")
+        self.assertEqual(before, self.inventory())
+
+    def test_git_ancestor(self):
+        self.acquire()
+        (self.workspace / ".git").touch()
+        self.assertEqual(self.report()["error_code"], "UNSAFE_PATH")
 
 
 if __name__ == "__main__":
