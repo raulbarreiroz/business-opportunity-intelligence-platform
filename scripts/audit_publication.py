@@ -36,10 +36,12 @@ def main():
                 findings.append({"object":sha,"category":name})
     if git("rev-parse", "--is-shallow-repository").strip() != b"false":
         raise RuntimeError("Shallow history is not acceptable for baseline screening")
-    print(json.dumps({"head":git("rev-parse","HEAD").decode().strip(),
+    report = {"head":git("rev-parse","HEAD").decode().strip(),
         "ref_count":len(refs),"inventory_count":len(inventory),"reachable_objects":len(objects),
         "scanned_blobs":scanned,"skipped":skipped,"findings":findings,
-        "limitations":"Pattern-based screening only; no binary extraction, rights determination or server alert access."}, indent=2))
+        "limitations":"Pattern-based screening only; no binary extraction, rights determination or server alert access."}
+    print(json.dumps(report, indent=2))
+    return report
 
 if __name__ == "__main__":
     main()
