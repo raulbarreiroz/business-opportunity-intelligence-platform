@@ -57,3 +57,5 @@ Context: [project](context/project-context.md), [technical](context/technical-co
 - [DS-001 source validation (BOIP-P01-T002)](data/scvs-source-validation.md)
 
 - [Synthetic acquisition (BOIP-P01-T003)](data/synthetic-acquisition.md)
+
+- [Synthetic relational persistence (BOIP-P01-T004)](data/synthetic-relational-persistence.md)

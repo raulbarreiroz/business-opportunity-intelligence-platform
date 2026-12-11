@@ -11,5 +11,8 @@ The phase 01 outcome remains reproducible ingestion, a database and data-quality
 
 ## T002 — reconciled documentary closure
 PR #17 merged at baa253a71f770361cf73aae5bf19962efc1acf7c; authorized HEAD c3ab3898c64cc7f7c01a4f5f8f708d5efbc22bd3. [Reconciliation](https://github.com/raulbarreiroz/business-opportunity-intelligence-platform/pull/17#issuecomment-7601418991) and [CI](https://github.com/raulbarreiroz/business-opportunity-intelligence-platform/actions/runs/48653560173). Documentary scope only; E01–E10 unverified, operational NO-GO, TD-003/005 open.
-## T003 — authorized branch increment
-Owner approved synthetic Design First, implementation, tests, documentation, draft PR and CI. [Specification](../data/synthetic-acquisition.md). Validation and semantic acceptance pending; no merge, real acquisition or deployment authorized.
+## T003 — reconciled synthetic closure
+PR #18 merged at c4dde809f04d840db97a55d7a3ecf4c6ed7a249e; authorized HEAD f2f4f8efc278b9e9b95463ffb4aae5a5ad0d0f14. [Final CI](https://github.com/raulbarreiroz/business-opportunity-intelligence-platform/actions/runs/48689827078) passed 55 tests. [PR acceptance and reconciliation](https://github.com/raulbarreiroz/business-opportunity-intelligence-platform/pull/18). DONE for synthetic scope only; real acquisition and deployment remain NO-GO.
+
+## T004 — proposed relational increment
+[Specification](../data/synthetic-relational-persistence.md), issue #24. Owner selected SQLite first; PostgreSQL subject to measured need. Implementation and acceptance pending.

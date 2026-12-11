@@ -6,3 +6,6 @@ SQL and PostgreSQL remain candidates for later ingested storage, not an approved
 T002 closed documentary acquisition-control design via PR #17; real transfer remains unauthorized. See [BOIP-DOC-026](../data/scvs-source-validation.md).
 
 T003 implements a proposed synthetic-only acquisition engine on its dedicated branch, with exclusive content publication, event manifests and T001 integration. Validation pending. See [specification](../data/synthetic-acquisition.md).
+
+## Reconciled technical status
+T003 is merged via PR #18; final CI run 48689827078 passed. Earlier branch-pending wording is historical. T004 owner selected SQLite for bounded synthetic persistence; PostgreSQL remains a conditional future option.
