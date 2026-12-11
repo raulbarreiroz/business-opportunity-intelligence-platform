@@ -100,6 +100,14 @@ class PersistenceTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.load(event)
 
+    def test_concurrent_replay(self):
+        from concurrent.futures import ThreadPoolExecutor
+        events = [self.event(), self.event(), self.event("changed")]
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            results = list(pool.map(self.load, events * 3))
+        self.assertEqual(sum(r["inserted"] for r in results), 3)
+        self.assertEqual(self.counts(), (3, 2, 6))
+
     def test_lineage(self):
         event = self.event()
         self.load(event)
