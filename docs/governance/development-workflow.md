@@ -35,3 +35,6 @@ Apply adaptive batching and tool-budget rules in the [repository inspection prot
 
 ## B06.2 evidence boundary
 [Checkpoint 56](reference-verification.md) verifies GitHub Flow and Actions and inspects the actual governance workflow and prior job. Draft and explicit owner approval are local gates; branch protection and required-check enforcement remain unverified. No workflow change or deployment authorized.
+
+## Decision checkpoints
+At steps 1–2 record proposed activity decisions and owner-reserved approvals; at steps 3–6 execute only authorized scope and stop affected work on failed conditions; at step 7 record readiness separately from merge permission; at step 8 require explicit current-revision merge GO from the owner; at step 9 persist outcome and remaining restrictions. Use existing task/PR/ADR records and link evidence rather than duplicating logs. A recommendation or CI pass is not authorization. Recheck material changes per [quality gates](quality-gates.md).

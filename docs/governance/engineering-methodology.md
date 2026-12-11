@@ -1,4 +1,4 @@
-# Human–AI Engineering Framework (HAEF) v1.1.4
+# Human–AI Engineering Framework (HAEF) v1.2.0
 
 **Controlling evidence status (PR #15, checkpoint 61):** External-source assertions, consultation dates, numeric observations and license descriptions in this document are historical provisional leads, not independently authenticated evidence. Earlier verification wording does not establish reliance. Apply the reference verification register before formal attribution, quantitative reliance or resource use. Local design rules remain in force; no operational authorization.
 Internal, provider-neutral methodology; not an industry standard. Human-directed, AI-assisted, specification-driven, evidence-based and reproducibly validated. Model outputs are not assumed deterministic.
@@ -50,3 +50,8 @@ At each handoff report functional progress separately from documentation, commit
 
 ## B06.4 boundary
 See [checkpoint 58](reference-verification.md). No SSDF certification, measured context improvement or external FDE role validation implied.
+
+## Evidence-based activity decision gates
+GO means applicable prerequisites are satisfied, evidence is sufficient and authority exists for the specified activity. CONDITIONAL GO permits only an explicitly bounded subset under enforceable conditions; it never waives mandatory gates. NO-GO blocks the affected activity when a mandatory prerequisite, critical evidence or authorization is missing, failed or unknown. Unaffected authorized work may continue. Lifecycle state and decision are independent; VALIDATING does not authorize merge.
+Record significant decisions in the existing task, PR or ADR with unique task-local decision ID, activity, scope, evidence, rationale, conditions, blockers, authority, revision/date and review trigger. Reuse the same record rather than duplicate it. The agent may assess gates and execute routine approved work, but cannot grant owner-reserved authority. Reevaluate on changed scope, revision, evidence, risk, conditions or authorization; stop affected work if a condition fails. See [quality gates](quality-gates.md).
+This is a local HAEF policy, not a claim of external certification or measured productivity.

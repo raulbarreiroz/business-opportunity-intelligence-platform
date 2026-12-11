@@ -16,3 +16,7 @@ Ready requires a scoped inventory of significant items, applicable explanation d
 
 ## Inspection gate
 For exhaustive audits apply [inspection protocol](repository-inspection-protocol.md). Require complete scoped file coverage and applicable semantic coverage, persisted checkpoints and current diff review; incomplete reads block readiness.
+
+## Activity decision gate
+Apply the [HAEF decision definitions](engineering-methodology.md#evidence-based-activity-decision-gates) before consequential actions and at review transitions. Evaluate mandatory acceptance, security, privacy, lawful access, required CI and owner authorization independently; any missing or failed applicable mandatory gate means NO-GO for that activity. Conditional permission may cover only a subset whose own mandatory gates pass. Record nonblocking risks with owner and review trigger. No aggregate score or majority vote overrides a mandatory gate.
+Example: synthetic tests GO within approved scope; documentary research CONDITIONAL GO for permitted research only; real acquisition NO-GO without rights and privacy clearance; merge NO-GO until current-revision CI, semantic review and explicit owner approval. These are illustrative decisions, not fresh authorizations.

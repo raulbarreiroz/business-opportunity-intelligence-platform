@@ -76,3 +76,6 @@ The owner authorized beginning phase 01 on 2026-12-10. BOIP-P01-T001 introduces 
 
 ## Phase 01 synthetic acquisition (T003)
 [Specification](data/synthetic-acquisition.md) explains the authorized branch implementation, content identity, event provenance, structural quality, recovery and limitations. Validation and merge remain pending; no real acquisition or deployment.
+
+## Evidence-based decision gates
+[HAEF](governance/engineering-methodology.md#evidence-based-activity-decision-gates) separates lifecycle from activity permission. GO allows approved work with sufficient evidence; CONDITIONAL GO permits only a bounded subset; NO-GO blocks the affected action. Example: synthetic acquisition may be permitted while real acquisition and deployment remain blocked. CI success does not grant merge authority. Record significant decisions in existing task, PR or ADR records and reevaluate when conditions change. See [quality gates](governance/quality-gates.md). No automatic enforcement or measured productivity benefit is claimed.
