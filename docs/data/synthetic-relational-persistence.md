@@ -1,3 +1,11 @@
+---
+id: BOIP-DOC-P01-T004
+title: Synthetic relational persistence
+version: 0.2.0
+status: proposed
+type: specification
+owner: repository-maintainer
+---
 # Synthetic relational persistence — BOIP-P01-T004
 
 Status: proposed; version 0.1.0; owner: repository-maintainer. Task #24. Base d6a732055c25f1b480d81bf6f1b020c7c195590b.
@@ -22,3 +30,44 @@ OpenAI profile applies; zero incremental spend. Record quota measurements only w
  
 ## Semantic review rework
 R01: disclose workspace-wide inspection cost. R02: clarify connection-local foreign-key enforcement. R03: add corrupt manifest, corrupt profile and rehashed nonfixture rejection tests. R04: remove unused imports. Final CI and semantic acceptance pending. Concurrent import test covers stable acquisition files, not concurrent acquisition or hostile mutation. Quota attribution and measured productivity remain unknown.
+
+## Knowledge inventory (retrospective completion)
+Canonical destination: this specification, [implementation](../../scripts/persist_synthetic.py), [tests](../../scripts/test_persist_synthetic.py), and linked policies. Dimensions C conceptual, M mathematical, A computational, E engineering, B business, I implementation, V validation, L learning. The following records identify applicable dimensions and evidence; final review remains pending. M is not applicable except K03, K05, K07 and K12 because the other items concern qualitative contracts, not quantitative models. B is shared across all items: reproducible analyst inputs, not demonstrated commercial returns. L is shared: practice transferable relational design, provenance and testing; mastery not assessed.
+
+| ID | Applicable dimensions (plus shared B/L) | Explanation and evidence |
+|---|---|---|
+| K01 | C A E I V | SQLite embedded local storage, no server or new dependency; CSV lacks enforced relational constraints; PostgreSQL deferred. Schema and baseline test. |
+| K02 | C A E I V | One snapshot to many events and rows; three tables in SCHEMA; lineage test. |
+| K03 | C M A E I V | Composite key is a tuple; uniqueness applies to the whole tuple, not individual columns. Baseline and changed test. |
+| K04 | C A E I V | Foreign keys require a parent snapshot; connection-local enforcement; foreign-key violation test. |
+| K05 | C M A E I V | SHA-256 maps bytes to a 256-bit digest; 64 hexadecimal characters, not proof of authenticity or collision impossibility. Corruption and rehashed nonfixture tests. |
+| K06 | C A E I V | T003 generates UUID event identity; importer checks lowercase 32-hex syntax and accepted inventory, not independently UUID version. Distinct event test. |
+| K07 | C M A E I V | Replay leaves logical state unchanged: F(F(S,e),e)=F(S,e) for accepted unchanged event e and consistent state S. Baseline replay test. |
+| K08 | C A E I V | BEGIN IMMEDIATE serializes writers; schema and inserts commit together or rollback on exception. Rollback test; no power-loss certification. |
+| K09 | C A E I V | Four workers replay nine requests over three events with frozen acquisition files; three inserts expected. Concurrent replay test, not throughput evidence. |
+| K10 | C A E I V | Join event to rows using resource and digest; lineage test and example below. |
+| K11 | C A E I V | SQL placeholders separate values from SQL syntax; fixed schema statements; inspect implementation, not a general security audit. |
+| K12 | C M A E I V | With U distinct fixtures each containing R rows, rows=U*R; E events may exceed U. Repeated full scans can sum 1+...+E=E(E+1)/2 inspections under growing event count and constant per-event cost. Actual bytes and database checks also matter. No measured latency. |
+| K13 | C A E I V | Measure contention, latency and remote access/availability needs before migration; no row-count threshold or automatic migration. Owner decision, no benchmark. |
+| K14 | C A E I V | Matching hashes are integrity evidence, not authenticated origin. Built-in byte allowlist is an additional boundary; negative tests. |
+| K15 | C E I V | [OpenAI profile](../governance/execution-profiles/openai.md); provider-specific assumptions require profile selection. Quota attribution unknown; no paid services introduced. |
+
+## Reproduction and lineage
+From repository root, with Python 3 and its sqlite3 module:
+```sh
+python3 -m unittest discover -s scripts -p 'test_persist_synthetic.py'
+```
+The tests create temporary workspaces outside Git. The API is persist(workspace, event_id, authorized=True); only use accepted T003 synthetic events. A successful return includes event_id, sha256, inserted and row_count. Failed transactions roll back logical changes; an empty database file may remain. Do not delete existing data to recover.
+
+```sql
+SELECT r.entity_id, r.period, r.amount
+FROM acquisition_events e
+JOIN snapshot_rows r
+  ON e.resource_id=r.resource_id AND e.sha256=r.sha256
+WHERE e.event_id=?
+ORDER BY r.entity_id;
+```
+Bind the baseline event ID. Expected tuples: (SYN-001,2025,100.00), (SYN-002,2025,0.00), (SYN-003,2025,-25.50), all text. Two distinct baseline events and one changed event give 3 events, 2 snapshots and 6 rows; replay adds none. Amounts are not rounded or aggregated.
+
+## Evidence and boundaries
+[CI 48785849627](https://github.com/raulbarreiroz/business-opportunity-intelligence-platform/actions/runs/48785849627) verified predecessor af02364b6a0cb88a4c96c56aa9109f74a079f6eb: 19 governance, 17 CSV, 19 acquisition and 14 persistence tests passed, plus naming and structural checks. New documentation revision requires fresh CI. T003 inspection checks report integrity and selected metadata, not all report semantics. Database checks cover schema, foreign keys and selected snapshot/event content, not exhaustive corruption detection. Trusted filesystem required. No external reference was newly consulted; local implementation and tests are the evidence for bounded behavior, not independent certification. Historical reference gaps remain outside scope. Inventory completed retrospectively, not claimed as preimplementation evidence. Owner review and merge remain reserved.
