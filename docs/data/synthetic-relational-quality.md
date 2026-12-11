@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-029
 title: Synthetic relational quality
-version: 0.2.0
+version: 0.2.1
 status: proposed
 type: specification
 owner: repository-maintainer
@@ -108,3 +108,28 @@ Primary references consulted on 2026-12-11: [Python sqlite3](https://docs.python
 R03: the three relational populations are independently bounded. At the ceiling, deliberately invalid populations must yield FAIL; one additional record must yield ERROR/LIMIT. The regression method test_relational_processing_ceilings covers all six scenarios. The two valid fixtures and six valid rows are not resource ceilings.
 
 R06: K01–K10 now identify conceptual, computational, mathematical (or justified N/A), engineering, implementation, validation, business and learning dimensions. References and named regression cases are traceable; execution results and independent review are not asserted. Exact HEAD CI logs, semantic review and owner merge approval remain required. TD-003/005 and E01–E10 remain open.
+
+
+## Scoped semantic and documentary review — 2026-12-11
+
+Reviewer: implementation agent (self-review, not independent). Reviewed revision d4734e81cf708329685e550f21740f380c433a51; validator blob 664a09b27a154a2d72652a08d825847a7fee1e36; test blob 19e7ef531432dfcdc38f6f61606d5db0808ec206. CI #200 at 0292572e40cbca709d93407ece6b8b130752b2eb: inspected logs, 97 tests passed (19/17/19/15/27), no ResourceWarning in inspected logs. CI #201 at reviewed revision reports success. Final review-record revision requires its own CI.
+
+| Criterion | Review finding | Disposition |
+|---|---|---|
+| Q01 | Exact non-internal schema SQL and user_version; test_schema | Pass |
+| Q02 | integrity_check and foreign_key_check separately evaluated; test_foreign_key | Pass |
+| Q03 | Both snapshots and events required; test_empty | Pass |
+| Q04 | Required values and key multiplicity across three populations; test_empty_mandatory_value | Pass |
+| Q05 | Accepted T003 identity, digest and canonical JSON; test_provenance, test_missing_manifest, test_altered_manifest_and_failure_immutability | Pass |
+| Q06 | Allowlisted digest, actual bytes and integer length; test_changed_snapshot_bytes | Pass |
+| Q07 | Exact sorted text tuples per snapshot; test_extra_row, test_blob, test_mixed_fraction | Pass within snapshot population; orphan rows separately fail Q02 |
+| Q08 | Expected rows and referencing event for each snapshot; test_orphan_snapshot | Pass within specified snapshot-level unit |
+| S01 | Header and sidecars checked before read-only connection; delete mode, query_only, BEGIN; WAL and URI regression cases | Pass within trusted quiescent boundary |
+| S02 | ERROR initialization and exception paths, FAIL precedence, zero-unit null fraction; test_zero_denominator | Pass |
+| S03 | Entry and aggregate byte limits, database size, timeout and progress handler present; nested symlink and FIFO tests | Conditional: ancestor symlink path components are resolved before inspection; clarify or reject them before readiness |
+| S04 | Q05–Q08 checks as above; unpersisted accepted events separately counted | Pass |
+| S05 | Independent fetchmany ceilings; six boundary scenarios in test_relational_processing_ceilings | Pass |
+
+Documentary review: K01–K10 matrix covers all eight dimensions at pilot depth, with mathematical N/A rationales. K07 example independently recomputed: one failed snapshot out of two is 0.5, dimensionless; zero denominator undefined. K09 limits are policy, not benchmark. Primary source pages reopened on 2026-12-11: Python Software Foundation, sqlite3 reference (connect, cursor, progress handler and transaction interfaces); SQLite project, URI filenames section 3, PRAGMA statements, Database File Format section 1.3, WAL sections 1 and 5. These are living references, not evidence of the runner's exact library version. Reproduction: from repository root run python3 -m unittest discover -s tests -p 'test_validate_synthetic.py'. Inputs are generated temporary synthetic fixtures; expected outputs are report v1 PASS/FAIL/ERROR. No real-data or commercial inference. K02/K09 remain conditional on S03 path clarification and final evidence. No independent review or merge approval claimed.
+
+Disposition: B and C review records formalized; readiness remains NO-GO pending S03 resolution, final diff and exact revision CI inspection. TD-003/005 and E01–E10 remain open.
