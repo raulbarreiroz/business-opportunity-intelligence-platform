@@ -1,3 +1,9 @@
+# Provenance: adapted from github/gitignore Python.gitignore (CC0 1.0 Universal).
+# https://github.com/github/gitignore/blob/main/Python.gitignore
+# Reference blob: 2a58ecc113325340e28eaeb5cca80d48740f4006
+# Exact historical upstream revision is not established.
+# BOIP-specific exclusions are maintained separately below.
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
