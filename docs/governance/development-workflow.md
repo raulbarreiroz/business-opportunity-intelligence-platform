@@ -38,3 +38,6 @@ Apply adaptive batching and tool-budget rules in the [repository inspection prot
 
 ## Decision checkpoints
 At steps 1–2 record proposed activity decisions and owner-reserved approvals; at steps 3–6 execute only authorized scope and stop affected work on failed conditions; at step 7 record readiness separately from merge permission; at step 8 require explicit current-revision merge GO from the owner; at step 9 persist outcome and remaining restrictions. Use existing task/PR/ADR records and link evidence rather than duplicating logs. A recommendation or CI pass is not authorization. Recheck material changes per [quality gates](quality-gates.md).
+
+## Provider-specific execution profile
+See the [OpenAI execution profile](execution-profiles/openai.md) for advisory tool allocation, quota recovery and measurement. Provider-specific preferences do not change HAEF mandatory gates or owner authorization.

@@ -79,3 +79,6 @@ The owner authorized beginning phase 01 on 2026-12-10. BOIP-P01-T001 introduces 
 
 ## Evidence-based decision gates
 [HAEF](governance/engineering-methodology.md#evidence-based-activity-decision-gates) separates lifecycle from activity permission. GO allows approved work with sufficient evidence; CONDITIONAL GO permits only a bounded subset; NO-GO blocks the affected action. Example: synthetic acquisition may be permitted while real acquisition and deployment remain blocked. CI success does not grant merge authority. Record significant decisions in existing task, PR or ADR records and reevaluate when conditions change. See [quality gates](governance/quality-gates.md). No automatic enforcement or measured productivity benefit is claimed.
+
+## Provider-specific execution profile
+See the [OpenAI execution profile](governance/execution-profiles/openai.md) for advisory tool allocation, quota recovery and measurement. Provider-specific preferences do not change HAEF mandatory gates or owner authorization.
