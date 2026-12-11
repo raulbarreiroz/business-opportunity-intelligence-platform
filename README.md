@@ -8,7 +8,7 @@ An evolving engineering portfolio for evidence-driven business opportunity disco
 - Exact analytical transformations and FIN-SYN-v1 financial fixtures (six entities, three years, two synthetic sectors).
 - Automated governance and regression checks: [117 passing tests at the integrated PR #35 revision](https://github.com/raulbarreiroz/business-opportunity-intelligence-platform/actions/runs/48865688845).
 
-Financial metrics are in a separate [PR #37](https://github.com/raulbarreiroz/business-opportunity-intelligence-platform/pull/37); dashboard, real-source ingestion and user deployment are not delivered.
+Financial metrics are integrated via [PR #37](https://github.com/raulbarreiroz/business-opportunity-intelligence-platform/pull/37), with [124 passing tests](https://github.com/raulbarreiroz/business-opportunity-intelligence-platform/actions/runs/48867447114). Dashboard, real-source ingestion and user deployment are not delivered.
 
 ## Architecture
 ```mermaid
@@ -19,7 +19,7 @@ flowchart LR
  D --> E[Exact transformations]
  F[FIN-SYN-v1 fixtures] --> G[Separate financial SQLite]
  G --> H[Validated financial read]
- H -. proposed .-> I[Metric engine]
+ H --> I[Metric engine]
  I -. planned .-> J[Dashboard]
 ```
 The generic and financial databases are separate contracts, not a migration.
@@ -31,7 +31,7 @@ From the repository root run:
 python3 scripts/portfolio_demo.py
 python3 -m unittest discover -s tests -p 'test_financial_synthetic.py'
 ```
-The demo creates a temporary synthetic workspace, persists two revisions and prints validated JSON evidence; the workspace is removed on exit. See [engineering case study](docs/portfolio/data-engineering.md).
+The demo creates a temporary synthetic workspace, persists two revisions and prints validated JSON evidence and financial metrics; the workspace is removed on exit. See [engineering case study](docs/portfolio/data-engineering.md).
 
 ## Evidence and boundaries
 [Financial contract](docs/data/synthetic-financial-contract.md) · [Quality](docs/data/synthetic-relational-quality.md) · [Project state](docs/context/project-state.md) · [Roadmap](docs/roadmap/roadmap.md) · [Handbook](docs/PROJECT_HANDBOOK.md) · [Documentation index](docs/README.md) · [Workflow](docs/governance/development-workflow.md) · [Methodology](docs/governance/engineering-methodology.md) · [Contributing](CONTRIBUTING.md) · [Agent instructions](AGENTS.md)
