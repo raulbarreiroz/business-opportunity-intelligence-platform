@@ -1,4 +1,5 @@
 """Regression tests for BOIP-P01-T005."""
+from contextlib import closing
 import sqlite3
 import sys
 import tempfile
@@ -29,7 +30,7 @@ class QualityTests(unittest.TestCase):
         return validate(self.workspace, authorized=True)
 
     def mutate(self, sql):
-        with sqlite3.connect(self.db) as conn:
+        with closing(sqlite3.connect(self.db)) as conn, conn:
             conn.execute(sql)
 
     def test_valid_replay_changed_and_read_only(self):
@@ -52,7 +53,7 @@ class QualityTests(unittest.TestCase):
         self.assertEqual(validate(self.workspace)["error_code"], "DENIED")
 
     def test_empty(self):
-        with sqlite3.connect(self.db) as conn:
+        with closing(sqlite3.connect(self.db)) as conn, conn:
             for sql in SCHEMA:
                 conn.execute(sql)
             conn.execute("PRAGMA user_version=1")
