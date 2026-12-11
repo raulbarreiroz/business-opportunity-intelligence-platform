@@ -22,3 +22,6 @@ PR #25 opened 2026-12-11 09:31:36 UTC and marked ready at 14:50:57 UTC (5h 19m 2
 
 ## T005 — synthetic relational quality in review
 [Specification](../data/synthetic-relational-quality.md), issue #26, PR #28. R01–R04 regression evidence: CI #198, 93 passing tests at 2aea7849c96a390dd88790e8db2c46e34b974484. R05 additional cases committed at 0292572e40cbca709d93407ece6b8b130752b2eb; exact final CI and semantic acceptance pending. No merge approval, real acquisition or T006 authorization implied. TD-003/005 and E01–E10 remain open.
+
+## T005 — post-merge reconciliation (maintenance proposal)
+PR #28 merged at 3cf171a5ab7c67185d67e3065aeacb8ae40281fb on 2026-12-11 17:41:08 UTC; authorized HEAD 01760632f367b301096d3d1f89f25cfc85e40ca5, base 061e698a497417fd178892723412658091787067. [CI #206](https://github.com/raulbarreiroz/business-opportunity-intelligence-platform/actions/runs/48838781952) passed 98 tests on tested merge ref 24820e9a6bf48c65bba9132385b18f45aa7891ea. GitHub confirms merged PR and commit diff; connector omits parent/tree metadata; no post-merge workflow run returned. Issue #26 last observed open. Supersedes earlier unmerged status. TD-005 partial, not resolved; synthetic scope only.
