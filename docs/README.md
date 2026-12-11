@@ -55,3 +55,5 @@ Context: [project](context/project-context.md), [technical](context/technical-co
 - [Phase 01 local CSV profiling (BOIP-P01-T001)](data/local-csv-profiling.md)
 
 - [DS-001 source validation (BOIP-P01-T002)](data/scvs-source-validation.md)
+
+- [Synthetic acquisition (BOIP-P01-T003)](data/synthetic-acquisition.md)

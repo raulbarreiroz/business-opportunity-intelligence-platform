@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-026
 title: DS-001 SCVS source validation
-version: 0.1.12
+version: 0.1.13
 status: proposed
 type: specification
 owner: repository-maintainer
@@ -97,3 +97,6 @@ Recommend a separately scoped and authorized T003 synthetic-only implementation 
 
 ## L08 — final bounded semantic decision
 Conceptual and learning: design accepted; mathematical, computational and engineering: hypotheses and design only; business: purpose proposed, rights and value unverified; implementation: outside scope; validation: documentary design review only, CI required on final HEAD. All E01–E10 excluded from reliance. Operational NO-GO; no acquisition, staging, commercial clearance or T003 authorization. TD-003/005 open. Owner merge approval required on new HEAD. Prior acceptance comment and PR description must be superseded.
+
+## Subsequent lifecycle reconciliation
+The earlier lifecycle statements above are historical pre-merge records, not current authorization status. PR #17 merged at baa253a71f770361cf73aae5bf19962efc1acf7c; [post-merge reconciliation](https://github.com/raulbarreiroz/business-opportunity-intelligence-platform/pull/17#issuecomment-7601418991). The owner subsequently authorized T003 synthetic-only design, implementation, tests, documentation, draft PR and CI; see [BOIP-DOC-027](synthetic-acquisition.md) and [PR #18](https://github.com/raulbarreiroz/business-opportunity-intelligence-platform/pull/18). This supersedes earlier T003 authorization and T002 lifecycle statements only. E01–E10 remain unverified, real acquisition and deployment remain NO-GO, TD-003/005 remain open. No real-source, legal or commercial clearance is implied.
