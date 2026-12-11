@@ -1,8 +1,8 @@
 ---
 id: BOIP-DOC-030
 title: Synthetic analytical transformations
-version: 0.1.0
-status: proposed
+version: 1.0.0
+status: accepted
 type: specification
 owner: repository-maintainer
 ---
@@ -28,3 +28,5 @@ Require explicit synthetic authorization, trusted quiescent workspace, T005 repo
 | L | Reproduce tests and explain grain versus event identity; mastery not assessed |
 
 Baseline expected scaled values 10000,0,-2550; changed 10100,0,-2550. No financial metrics or real acquisition. No performance benchmark. TD-005 resolved; other restrictions unchanged. Final CI and semantic review required before readiness.
+
+Accepted synthetic scope via PR #32; see [project state](../context/project-state.md) for merge evidence. Earlier pending acceptance language is historical.
