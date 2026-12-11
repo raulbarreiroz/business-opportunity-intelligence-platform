@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-026
 title: DS-001 SCVS source validation
-version: 0.1.17
+version: 0.1.18
 status: proposed
 type: specification
 owner: repository-maintainer
@@ -156,3 +156,7 @@ All eight original locators in the preceding historical identity record reopened
 | E08 | Exact SPDP opinion, Analysis and Pronouncement; RGLOPDP art.7 quoted; purpose compatibility, minimization and separate transfer basis discussed in GAD context. | Documentary PASS for scoped caution, not a private BOIP ruling. |
 | E09 | Exact SPDP Normativa page, LOPDP and RGLOPDP sections; RO 459 2021-05-26 and decree 904 RO 435 2023-11-13 confirmed; secondary rules evolve. | Documentary PASS for inventory, not exhaustive current-law review. |
 Eight exact sources contrasted; historical spelling claim E03 corrected. E02–E04 documentary criteria satisfied subject to final PR review. E05–E09 textual correspondence satisfied; current amendments and resource-specific legal applicability remain open. No independent legal opinion, raw data transfer, operational permission or final closure claimed.
+
+## E05–E09 regulatory currency screening — 2026-12-11
+Actual sources inspected: https://www.serviciopostal.gob.ec/wp-content/uploads/2023/08/LOTAIP.pdf (p.1 compilation reports last reform RO 245, 2023-02-07; not proof of current consolidation); https://www.gob.ec/sites/default/files/regulations/2025-01/01%20Ley%20Org%C3%A1nica%20de%20Protecci%C3%B3n%20de%20Datos%20Personales.pdf#page=5 (art.2(g) and conditional professional data); https://www.spdp.gob.ec/docs/proteccion-de-datos-personales/general/normativa/ (lines 79–108, original law and decree 904); https://www.spdp.gob.ec/docs/consultas-absueltas/2026-2/oficio-n-spdp-ird-2026-0242-o/ (lines 73–108, public-source basis, minimization and information duties); https://www.spdp.gob.ec/resoluciones/ (2025/2026 index). No contrary statutory amendment found in bounded search; exhaustive current consolidation not established. E05/E06 remain pending current-law verification; E07/E08 scoped text supported; E09 index updated.
+Secondary instruments screened by title/date, not full-text acceptance: 2025-0024-R general application; 0028-R DPD; 0030-R anonymization; 0040-R design/default guide; 0041-R legitimate interest (official signed PDF p.4 arts.1–2 directly inspected, applies when that basis is used); 2026-0004-R transfers; 0005-R large-scale; 0009-R AI and 0037-R amendment; 0040-R breach notification; 0052-R credit data; 0054-R law evaluation report dated 2026-12-04, not itself proof of legislative amendment. Full text, commencement, repeal and applicability checks remain pending. Corporate-only analytics is a proposed scope, not proof that full source files contain no personal data. No acquisition or commercial clearance. Reviewer: implementation agent.
