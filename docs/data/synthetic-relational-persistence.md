@@ -1,5 +1,5 @@
 ---
-id: BOIP-DOC-P01-T004
+id: BOIP-DOC-028
 title: Synthetic relational persistence
 version: 0.2.0
 status: proposed
@@ -8,7 +8,7 @@ owner: repository-maintainer
 ---
 # Synthetic relational persistence — BOIP-P01-T004
 
-Status: proposed; version 0.1.0; owner: repository-maintainer. Task #24. Base d6a732055c25f1b480d81bf6f1b020c7c195590b.
+Status: proposed; version 0.2.0; owner: repository-maintainer. Task #24. Base d6a732055c25f1b480d81bf6f1b020c7c195590b.
 
 ## Decision and scope
 Owner approved SQLite first; PostgreSQL is a future alternative triggered by measured contention, latency, remote access or availability needs. CSV alone cannot enforce relational integrity. SQLite via Python standard library avoids new dependencies and services. No automatic migration claim. Synthetic fixtures only; no real data, network, deployment or merge authorization.
