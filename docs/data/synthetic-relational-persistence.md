@@ -2,13 +2,13 @@
 id: BOIP-DOC-028
 title: Synthetic relational persistence
 version: 0.2.0
-status: proposed
+status: approved
 type: specification
 owner: repository-maintainer
 ---
 # Synthetic relational persistence — BOIP-P01-T004
 
-Status: proposed; version 0.2.0; owner: repository-maintainer. Task #24. Base d6a732055c25f1b480d81bf6f1b020c7c195590b.
+Status: approved; version 0.2.0; owner: repository-maintainer. Task #24. Base d6a732055c25f1b480d81bf6f1b020c7c195590b.
 
 ## Decision and scope
 Owner approved SQLite first; PostgreSQL is a future alternative triggered by measured contention, latency, remote access or availability needs. CSV alone cannot enforce relational integrity. SQLite via Python standard library avoids new dependencies and services. No automatic migration claim. Synthetic fixtures only; no real data, network, deployment or merge authorization.
@@ -74,3 +74,6 @@ Bind the baseline event ID. Expected tuples: (SYN-001,2025,100.00), (SYN-002,202
 
 ## Additional semantic finding R05
 SQL LIKE treats underscore as a wildcard, so the previous schema filter could ignore an unrelated table named sqliteX. Use GLOB with a literal underscore to exclude only the reserved sqlite_ prefix. Regression test test_incompatible_sqlite_prefix requires rejection. This is a scoped correctness correction, not a change to acceptance criteria. CI 48804958069 passed all 69 tests at predecessor 004754e844cc46cb865226374a4a93b78f7b217d; new revision requires fresh CI. The owner authorized correcting the last commit subject only: ecc984264e60d876fa1ce499864e7a776a6d3025 replaced by 004754e844cc46cb865226374a4a93b78f7b217d with identical tree and parent, using expected-head ref update. PR #25 preserved; no merge.
+
+## Post-merge reconciliation
+PR #25 merged at 96961accc25f4498e3dbf8d2a6fb86c37c03bf50, accepted HEAD 647410babdfb80fc87ead7867c507f5388400264. Final CI 48806827982 passed 70 tests (19+17+19+15), structural and naming checks. [Scoped agent acceptance](https://github.com/raulbarreiroz/business-opportunity-intelligence-platform/pull/25#issuecomment-7624243549) resolves R01–R05 and K01–K15 within synthetic scope; earlier pending wording is historical. Owner authorized conditional merge; identical tree and parents verified. No independent review or real-source approval claimed.
