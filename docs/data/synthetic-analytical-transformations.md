@@ -2,7 +2,7 @@
 id: BOIP-DOC-030
 title: Synthetic analytical transformations
 version: 1.0.0
-status: accepted
+status: approved
 type: specification
 owner: repository-maintainer
 ---
