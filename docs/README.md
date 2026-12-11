@@ -66,6 +66,6 @@ Context: [project](context/project-context.md), [technical](context/technical-co
 
 - [Synthetic financial contract (BOIP-P01-T007)](data/synthetic-financial-contract.md)
 
-- [Synthetic financial metrics (BOIP-P02-T001, proposed)](data/synthetic-financial-metrics.md)
+- [Synthetic financial metrics (BOIP-P02-T001)](data/synthetic-financial-metrics.md)
 
 - [Portfolio engineering case](portfolio/data-engineering.md)
