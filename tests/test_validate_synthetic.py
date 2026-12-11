@@ -174,6 +174,32 @@ class QualityTests(unittest.TestCase):
         path.write_bytes(b"changed")
         self.assertEqual(self.report()["rules"][5]["status"], "FAIL")
 
+    def test_relational_processing_ceilings(self):
+        cases = (
+            ("snapshots", 1000, "INSERT INTO snapshots VALUES (?, ?, ?)",
+             lambda i: ("invalid", str(i), 1)),
+            ("acquisition_events", 1000, "INSERT INTO acquisition_events VALUES (?, ?, ?, ?)",
+             lambda i: (f"invalid-{i}", "invalid", "invalid", "{}")),
+            ("snapshot_rows", 10000, "INSERT INTO snapshot_rows VALUES (?, ?, ?, ?, ?)",
+             lambda i: ("invalid", "invalid", str(i), "2026", "1")),
+        )
+        for table, limit, sql, values in cases:
+            with self.subTest(table=table), tempfile.TemporaryDirectory() as directory:
+                workspace = Path(directory)
+                db = workspace / "synthetic.sqlite3"
+                with closing(sqlite3.connect(db)) as conn, conn:
+                    for statement in SCHEMA:
+                        conn.execute(statement)
+                    conn.execute("PRAGMA user_version=1")
+                    conn.executemany(sql, (values(i) for i in range(limit)))
+                report = validate(workspace, authorized=True)
+                self.assertEqual(report["overall"], "FAIL", report)
+                with closing(sqlite3.connect(db)) as conn, conn:
+                    conn.execute(sql, values(limit))
+                report = validate(workspace, authorized=True)
+                self.assertEqual(report["overall"], "ERROR", report)
+                self.assertEqual(report["error_code"], "LIMIT")
+
 
 if __name__ == "__main__":
     unittest.main()
