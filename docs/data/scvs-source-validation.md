@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-026
 title: DS-001 SCVS source validation
-version: 0.1.21
+version: 0.1.22
 status: proposed
 type: specification
 owner: repository-maintainer
@@ -175,3 +175,7 @@ Reviewed signed-text copy https://asobanca.org.ec/wp-content/uploads/2025/08/003
 
 ## E09 publication confirmation — 2026-12-11
 Primary [Registro Oficial 422 second supplement](https://www.registroficial.gob.ec/segundo-suplemento-no-422/) confirms publication 2026-12-03 of SPDP-SPD-2026-0051-R. [Signed resolution p.13](https://www.spdp.gob.ec/wp-content/uploads/2026/11/51.01.01-SPDP-SPD-2026-0051-Normativa-General-que-Regula-la-Forma-de-Portabilidad-de-Datos-Personales-signed.pdf#page=13) confirms signature 2026-11-25, effective on publication, amendment of 2025-0030-R art.22 second paragraph: after successful portability transfer, origin controller deletes transferred personal data unless renewed consent for requested retention or another LOPDP basis excluding legitimate interest. Nine-month adaptation period calculated to 2027-09-03; portability right remains exercisable during transition. Art.2 (p.4) limits applicability to controllers/processors subject to LOPDP involved in portability. Synthetic-only pilot does not exercise personal-data portability; future real processing requires separate assessment. Publication and commencement criterion PASS; supersedes prior unknown publication date. E09 scoped documentary acceptance candidate; exhaustive legal consolidation not established, no operational clearance. Reviewer: implementation agent.
+
+
+## Controlling reconciliation for PR #29 — 2026-12-11
+Supersedes inconsistent earlier status statements, not the original evidence or acceptance criteria. E01 directly reopened on 2026-12-11: official portal lines 3–94 expose four CSV download controls, methodology and activity indicators; lines 95–143 expose annual links 2010–2025 and publisher citation 2023-02-16. Link controls observed, actual target URLs not exposed by extraction; no CSV link followed. E01 partial; endpoints and rights remain blocked. E10 directly reopened: 16 pages, p.1 formulas, p.2 zero-exclusion median footnote, p.3 quick ratio; five synthetic calculations above remain correct. Edition unknown, CSV scaling and denominator policy unresolved; payment-period discrepancy remains blocked. E10 partial. E02–E04 are documentary acceptance candidates based on prior recorded contrast, E05–E09 bounded textual candidates only; prior retrieval assertions are not independently reauthenticated by this final diff review. Current-law completeness and operational rights remain unresolved. No final closure or legal clearance claimed. Reviewer: implementation agent. All unresolved external claims excluded from operational reliance. No real records acquired.
