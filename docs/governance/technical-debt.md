@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-009
 title: Technical Debt Register
-version: 1.1.4
+version: 1.1.5
 status: proposed
 type: register
 owner: repository-maintainer
@@ -14,7 +14,7 @@ Canonical backlog for known engineering and documentation gaps. IDs TD-NNN are l
 | TD-002 | P2 resolved | [PR5 CI](https://github.com/raulbarreiroz/business-opportunity-intelligence-platform/actions/runs/48215248164) warns checkout v4 Node 20 deprecated; future compatibility risk | Verify supported checkout version and runner compatibility, update in dedicated CI PR, inspect logs and preserve permissions and checks. |
 | TD-003 | P2 open | Documentation and research references are starting points, not fully verified | Verify primary references, editions, links and applicability; record access dates and corrections before formal reliance. |
 | TD-004 | P2 resolved | Structural validator hardcodes six skills, omits business-research header check and does not require newer deliverables; incomplete coverage | Add appropriate discovery/required-file checks and positive/negative tests, without weakening existing gates. |
-| TD-005 | P3 open | Project state can lag merge; proposed metadata remains after acceptance | Define reconciliation process using actual GitHub merge evidence, avoid self-referential SHA; test handoff and document lifecycle. |
+| TD-005 | P3 resolved | Project state can lag merge; proposed metadata remains after acceptance | Define reconciliation process using actual GitHub merge evidence, avoid self-referential SHA; test handoff and document lifecycle. |
 | TD-006 | P3 open | Original KnowtrAI workflow not available for comparison; portability unverified | Obtain original authorized document, compare differences and run a cross-repository dry run; no employer IP. |
 | TD-007 | P2 in-progress | T005 baseline weights and thresholds not elicited or empirically calibrated; synthetic robustness only | Owner/stakeholder swing elicitation before operational ranking; prospective outcome evaluation in phase 04 per [framework](../business/opportunity-discovery-framework.md); approved version and evidence required for closure. |
 | TD-008 | P2 open | PR14 static review: absent metadata bypass, malformed extra Task ID line, limited event integration tests and unasserted swing extrema; bounded TD-004 closure unchanged | Separately approve maintenance; reproduce negative cases, strengthen checks and regression tests, verify current CI without weakening gates. See [validation design](governance-validation.md). |
@@ -37,3 +37,6 @@ TD-003 OPEN: frozen base 3cf171a5ab7c67185d67e3065aeacb8ae40281fb, reference-ver
 
 ## TD-005 handoff acceptance candidate
 PR28 actual merge, authorized revisions, CI206 and both ancestry/content comparisons recorded in project-state. Issue26 closed completed; handbook and BOIP-DOC-029 lifecycle reconciled. Direct parent/tree IDs unavailable; comparison evidence retained instead. TD-005 closure criteria substantively satisfied subject to review and acceptance of PR29; remains open until actual authorized merge. TD-003 remains open independently. No automatic closure of other debt.
+
+## TD-005 closure reconciliation — 2026-12-11
+Proposed register transition for owner review: PR #29 merged at `fad2eff587c5ec3c962639f0a5034f99e9bef5ec` with the reviewed HEAD and base recorded in [project state](../context/project-state.md). The prior handoff acceptance condition is satisfied by the integrated maintenance PR; issue #26 is closed, BOIP-DOC-029 lifecycle and handbook were reconciled, and CI220/221 jobs report success. Direct parent/tree identifiers remain unavailable; comparison evidence supports ancestry and content equivalence without claiming tree-ID inspection. This supersedes earlier open status statements for TD-005 only upon acceptance of this reconciliation. TD-003 and other debts retain their independent dispositions. No new operational authorization or T006 scope change.

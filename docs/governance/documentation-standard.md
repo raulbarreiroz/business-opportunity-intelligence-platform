@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-001
 title: Documentation Standard
-version: 1.2.7
+version: 1.2.8
 status: proposed
 type: governance
 owner: repository-maintainer
@@ -41,4 +41,4 @@ Mermaid text-based diagrams verified in REF-015; BPMN standard identity and gate
 
 
 ## Evidence and lifecycle reconciliation
-Checkpoint 61 of [reference verification](reference-verification.md) controls reliance over historical checked labels, including those above. At handoff verify actual base/head, PR state and merge SHA via GitHub; record accepted revision and authorization only after actual merge. Proposed metadata is not approval; reconcile affected canonical status at the next authorized change, preserving supersession history. Do not predict a merge SHA or create recursive self-referential commits. TD-005 remains open until post-merge handoff is demonstrated.
+Checkpoint 61 of [reference verification](reference-verification.md) controls reliance over historical checked labels, including those above. At handoff verify actual base/head, PR state and merge SHA via GitHub; record accepted revision and authorization only after actual merge. Proposed metadata is not approval; reconcile affected canonical status at the next authorized change, preserving supersession history. Do not predict a merge SHA or create recursive self-referential commits. The historical TD-005 closure condition is post-merge handoff demonstration; consult the [technical debt register](technical-debt.md) and [project state](../context/project-state.md) for current disposition and evidence. This rule continues to apply to future handoffs regardless of debt status.
