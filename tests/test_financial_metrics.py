@@ -19,8 +19,8 @@ class MetricTests(unittest.TestCase):
         x=self.run_metric(self.load())
         self.assertEqual(x["company_count"],5)
         self.assertEqual(x["revenue_cents"],30000)
-        self.assertEqual(x["hhi"],ratio(11,45))
-        self.assertEqual(x["cr4"],ratio(14,15))
+        self.assertEqual(x["hhi"],{"numerator":11,"denominator":45})
+        self.assertEqual(x["cr4"],{"numerator":14,"denominator":15})
         a=x["companies"][0]
         for k,n,d in [("roa",1,20),("roe",1,10),("net_margin",1,10),("debt_ratio",1,2),("revenue_cents_per_employee",1000,1),("share",1,3)]:
             self.assertEqual(a[k],{"numerator":n,"denominator":d})
@@ -65,3 +65,14 @@ class MetricTests(unittest.TestCase):
         x=self.run_metric(self.load(),sector="SYN-B")
         self.assertEqual(x["hhi"],{"numerator":1,"denominator":1})
         self.assertEqual(x["cr4"],x["hhi"])
+
+    def test_provenance_and_denominators(self):
+        d=self.load()
+        x=self.run_metric(d)
+        self.assertEqual(x["sector_version"],"SYN-SECTOR-v1")
+        self.assertEqual(x["financial_contract_version"],"FIN-SYN-v1")
+        self.assertEqual(x["snapshot_sha256"],d)
+        for n,den in [(None,1),(1,None),(1,0),(1,-1)]:
+            self.assertIsNone(ratio(n,den))
+        self.assertEqual(ratio(0,2),{"numerator":0,"denominator":1})
+        self.assertEqual(ratio(-2,4),{"numerator":-1,"denominator":2})
