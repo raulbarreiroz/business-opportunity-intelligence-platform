@@ -237,6 +237,21 @@ class QualityTests(unittest.TestCase):
         (self.workspace / ".git").touch()
         self.assertEqual(self.report()["error_code"], "UNSAFE_PATH")
 
+    def test_symlink_ancestor_before_resolution(self):
+        self.acquire()
+        before = self.inventory()
+        with tempfile.TemporaryDirectory() as directory:
+            link = Path(directory) / "alias"
+            link.symlink_to(self.workspace.parent, target_is_directory=True)
+            for candidate in (link / self.workspace.name,
+                              link / self.workspace.name / ".." / self.workspace.name):
+                with self.subTest(candidate=candidate):
+                    report = validate(candidate, authorized=True)
+                    self.assertEqual(report["overall"], "ERROR")
+                    self.assertEqual(report["error_code"], "UNSAFE_PATH")
+            self.assertTrue(link.is_symlink())
+        self.assertEqual(before, self.inventory())
+
 
 if __name__ == "__main__":
     unittest.main()
