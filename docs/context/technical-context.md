@@ -9,3 +9,5 @@ T003 implements a proposed synthetic-only acquisition engine on its dedicated br
 
 ## Reconciled technical status
 T003 is merged via PR #18; final CI run 48689827078 passed. Earlier branch-pending wording is historical. T004 owner selected SQLite for bounded synthetic persistence; PostgreSQL remains a conditional future option.
+
+T004 is integrated via PR #25 at 96961accc25f4498e3dbf8d2a6fb86c37c03bf50. SQLite via Python standard library is implemented for local synthetic persistence only; three relational tables, transaction, replay and lineage. No production database or real-source ingestion. Final CI 48806827982 passed 70 tests. Earlier candidate wording is historical.
