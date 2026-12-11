@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-026
 title: DS-001 SCVS source validation
-version: 0.1.13
+version: 0.1.14
 status: proposed
 type: specification
 owner: repository-maintainer
@@ -100,3 +100,15 @@ Conceptual and learning: design accepted; mathematical, computational and engine
 
 ## Subsequent lifecycle reconciliation
 The earlier lifecycle statements above are historical pre-merge records, not current authorization status. PR #17 merged at baa253a71f770361cf73aae5bf19962efc1acf7c; [post-merge reconciliation](https://github.com/raulbarreiroz/business-opportunity-intelligence-platform/pull/17#issuecomment-7601418991). The owner subsequently authorized T003 synthetic-only design, implementation, tests, documentation, draft PR and CI; see [BOIP-DOC-027](synthetic-acquisition.md) and [PR #18](https://github.com/raulbarreiroz/business-opportunity-intelligence-platform/pull/18). This supersedes earlier T003 authorization and T002 lifecycle statements only. E01–E10 remain unverified, real acquisition and deployment remain NO-GO, TD-003/005 remain open. No real-source, legal or commercial clearance is implied.
+
+## Evidence closure acceptance criteria
+For each E01–E10 recover the original candidate identity from history before assigning a replacement. Record exact official locator, publisher, title, edition or publication date (or explicitly unknown), actual retrieval date, relevant section/page, supported claim, limitations and reviewer. An accessible URL alone is insufficient. Unavailable or ambiguous evidence stays open; supersession requires explicit traceability and withdrawal of unsupported reliance.
+
+| Evidence | Required acceptance evidence |
+|---|---|
+| E01 | Official ranking landing page and observed resource links; distinguish observed links from inferred filenames. |
+| E02–E04 | Individually identify each historical report or announcement; verify publisher, period, scope and exact claim against the primary publication. |
+| E05–E09 | Individually identify each legal or regulatory instrument; verify official text, effective version, relevant articles and applicability limits; distinguish legal text from interpretation and resource-specific clearance. |
+| E10 | Official methodology edition and relevant pages; reconcile formula numerator, denominator, units, scaling, null/zero and aggregation policy where specified; independently recalculate synthetic examples; explicitly retain unspecified semantics. |
+
+Acceptance requires reviewed evidence for each individual ID, not a group-level pass. Documentary verification does not grant acquisition, storage, redistribution or commercial rights. Operational NO-GO remains until separate resource-specific rights, privacy, security and owner authorization gates pass. No CSV transfer or personal data collection is authorized.
