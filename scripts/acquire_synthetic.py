@@ -103,6 +103,7 @@ def acquire(workspace: Path, *, authorization_reference: str,
             "acquisition_status": "SYNTHETIC_COMPLETED",
         }
         _json(pending / "profile.json", report)
+        manifest["profile_sha256"] = _digest(pending / "profile.json", MAX_BYTES)[0]
         _json(pending / "manifest.json", manifest)
         os.link(pending / "profile.json", event / "profile.json")
         os.link(pending / "manifest.json", event / "manifest.json")
@@ -123,7 +124,16 @@ def inspect_workspace(workspace: Path) -> dict:
                 raise ValueError("Invalid digest")
             snapshot = workspace / "snapshots" / RESOURCE / checksum / "snapshot.csv"
             report = json.loads((event / "profile.json").read_text(encoding="utf-8"))
-            if (manifest["event_id"] != event.name or
+            if (manifest["manifest_version"] != "1" or
+                    manifest["contract_version"] != "synthetic-1" or
+                    not isinstance(manifest["authorization_reference"], str) or
+                    not manifest["authorization_reference"].strip() or
+                    not isinstance(manifest["profiler_version"], str) or
+                    len(manifest["profiler_version"]) != 64 or
+                    not isinstance(manifest["retrieved_at_utc"], str) or
+                    datetime.fromisoformat(manifest["retrieved_at_utc"]).utcoffset() != timezone.utc.utcoffset(None) or
+                    manifest["profile_sha256"] != _digest(event / "profile.json", MAX_BYTES)[0] or
+                    manifest["event_id"] != event.name or
                     manifest["resource_id"] != RESOURCE or
                     manifest["source_kind"] != "synthetic" or
                     manifest["acquisition_status"] != "SYNTHETIC_COMPLETED" or
