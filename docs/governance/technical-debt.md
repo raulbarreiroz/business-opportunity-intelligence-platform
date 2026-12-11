@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-009
 title: Technical Debt Register
-version: 1.1.1
+version: 1.1.2
 status: proposed
 type: register
 owner: repository-maintainer
@@ -25,3 +25,8 @@ PR #11 merged at 646fec311b8a2106a7f4a1d1429a8d1ef190ec8d; TD-002/004 closure ev
 
 ## PR15 reconciliation
 TD-003 remains open: checkpoint 61 dispositions cover all 46 IDs, but historical source assertions are not independently authenticated. Owner repository-maintainer; verify specific claims and rights before reliance, not another blanket audit. TD-005 remains open: lifecycle procedure proposed in documentation standard; verify actual merge and handoff before closure. Neither debt blocks unrelated design, but mandatory PR acceptance and operational gates remain.
+
+## Owner-authorized closure criteria
+TD-003: freeze the reference register and active claim inventory at the maintenance base; for every in-scope claim record primary locator, edition/date, actual retrieval date, relevant section, correspondence, applicability and disposition. Correct or withdraw unsupported claims from active reliance; retain historical records. A withdrawn claim is not a verified claim. Closure requires no unresolved active reliance, reviewed coverage and accepted maintenance PR.
+TD-005: demonstrate actual merged PR reconciliation using GitHub merge SHA, authorized HEAD/base, parent/tree comparison where available, final CI, issue disposition and canonical lifecycle update. Missing evidence remains explicit; no predicted SHA or direct master push. Closure requires reviewed handoff and accepted maintenance PR.
+E01–E10: apply the resource-specific criteria in [DS-001 validation](../data/scvs-source-validation.md). Reference verification and operational clearance are separate decisions. No item is resolved by this criteria definition alone.
