@@ -21,7 +21,8 @@ def preflight(workspace):
     if workspace.is_symlink():
         raise ValidationError("UNSAFE_PATH")
     workspace = workspace.resolve()
-    if any((p / ".git").exists() for p in (workspace, *workspace.parents)):
+    if any((p / ".git").exists() or (p / ".git").is_symlink()
+           for p in (workspace, *workspace.parents)):
         raise ValidationError("UNSAFE_PATH")
     db = workspace / "synthetic.sqlite3"
     if db.is_symlink() or not db.is_file():
@@ -44,13 +45,12 @@ def preflight(workspace):
                 count += 1
                 if count > 1000:
                     raise ValidationError("LIMIT")
-                if entry.is_symlink():
+                if entry.is_symlink() or entry.name == ".git":
                     raise ValidationError("UNSAFE_PATH")
                 if entry.is_dir(follow_symlinks=False):
                     pending.append(Path(entry.path))
                 elif entry.is_file(follow_symlinks=False):
-                    if Path(entry.path) != db:
-                        size += entry.stat(follow_symlinks=False).st_size
+                    size += entry.stat(follow_symlinks=False).st_size
                     if size > 64 * 1024**2:
                         raise ValidationError("LIMIT")
                 else:
