@@ -28,4 +28,5 @@ jobs:
       - run: python3 -m unittest discover -s tests -p 'test_financial_metrics.py'
       - run: python3 -m unittest discover -s tests -p 'test_portfolio_demo.py'
       - run: python3 scripts/validate_naming.py
+      - run: python3 -m unittest discover -s tests -p 'test_audit_publication.py'
       - run: python3 scripts/audit_publication.py
