@@ -25,5 +25,6 @@ jobs:
       - run: python3 -m unittest discover -s tests -p 'test_validate_synthetic.py'
       - run: python3 -m unittest discover -s tests -p 'test_transform_synthetic.py'
       - run: python3 -m unittest discover -s tests -p 'test_financial_synthetic.py'
+      - run: python3 -m unittest discover -s tests -p 'test_financial_metrics.py'
       - run: python3 -m unittest discover -s tests -p 'test_portfolio_demo.py'
       - run: python3 scripts/validate_naming.py
