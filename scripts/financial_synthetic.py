@@ -92,8 +92,13 @@ def database(workspace):
     for path in (db, *(Path(str(db) + s) for s in ("-wal", "-shm", "-journal"))):
         if path.is_symlink() or (path != db and path.exists()):
             raise ValueError("PATH")
-    if db.exists() and (not db.is_file() or db.stat().st_size > 1024**2):
-        raise ValueError("DATABASE")
+    if db.exists():
+        if not db.is_file() or db.stat().st_size > 1024**2:
+            raise ValueError("DATABASE")
+        with db.open("rb") as stream:
+            header = stream.read(100)
+        if header[:16] != b"SQLite format 3\x00" or header[18:20] != b"\x01\x01":
+            raise ValueError("DATABASE")
     return db
 
 
@@ -112,6 +117,18 @@ def check_schema(conn):
         raise ValueError("DIMENSION")
     if conn.execute("PRAGMA integrity_check").fetchone() != ("ok",) or conn.execute("PRAGMA foreign_key_check").fetchone():
         raise ValueError("INTEGRITY")
+
+
+def reconcile(conn):
+    snapshots = conn.execute("SELECT snapshot_sha256,contract_version,source_kind FROM snapshots").fetchall()
+    for digest, version, source in snapshots:
+        expected = next((parse(fixture(v)) for v in ("baseline", "revision", "edge")
+                         if hashlib.sha256(fixture(v)).hexdigest() == digest), None)
+        rows = conn.execute("SELECT " + ",".join(HEADER) +
+                            " FROM facts WHERE snapshot_sha256=? ORDER BY entity_id,fiscal_year,statement_scope",
+                            (digest,)).fetchmany(19)
+        if (version, source) != ("FIN-SYN-v1", "synthetic") or expected is None or rows != expected:
+            raise ValueError("QUALITY")
 
 
 def persist(workspace, *, authorized=False, variant="baseline"):
@@ -136,6 +153,7 @@ def persist(workspace, *, authorized=False, variant="baseline"):
             conn.executemany("INSERT INTO sectors VALUES (?,?,?)",
                              [(VERSION, s, s) for s in ("SYN-A", "SYN-B")])
         check_schema(conn)
+        reconcile(conn)
         existing = conn.execute("SELECT snapshot_sha256 FROM snapshots LIMIT 3").fetchall()
         if (digest,) in existing:
             stored = conn.execute("SELECT " + ",".join(HEADER) +
@@ -175,6 +193,7 @@ def read(workspace, digest, *, authorized=False):
         rows = conn.execute("SELECT " + ",".join(HEADER) +
                             " FROM facts WHERE snapshot_sha256=? ORDER BY entity_id,fiscal_year,statement_scope",
                             (digest,)).fetchmany(19)
+        reconcile(conn)
         # Reconcile exact values against the allowlisted source bytes, not merely schema.
         expected = next((parse(fixture(v)) for v in ("baseline", "revision", "edge")
                          if hashlib.sha256(fixture(v)).hexdigest() == digest), None)
