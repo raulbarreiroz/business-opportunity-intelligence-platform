@@ -18,8 +18,13 @@ class ValidationError(Exception):
 
 
 def preflight(workspace):
-    if workspace.is_symlink():
-        raise ValidationError("UNSAFE_PATH")
+    # Inspect lexical components before resolution, including paths containing "..".
+    workspace = workspace.absolute()
+    current = Path(workspace.anchor)
+    for component in workspace.parts[1:]:
+        current = current / component
+        if current.is_symlink():
+            raise ValidationError("UNSAFE_PATH")
     workspace = workspace.resolve()
     if any((p / ".git").exists() or (p / ".git").is_symlink()
            for p in (workspace, *workspace.parents)):
