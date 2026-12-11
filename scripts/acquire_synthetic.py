@@ -40,6 +40,19 @@ def _json(path, data):
         stream.write("\n")
 
 
+def _read_json(path, limit):
+    with path.open("rb") as stream:
+        data = stream.read(limit + 1)
+    if len(data) > limit:
+        raise ValueError("JSON byte limit exceeded")
+    return json.loads(data), hashlib.sha256(data).hexdigest()
+
+
+def _is_digest(value):
+    return isinstance(value, str) and len(value) == 64 and all(
+        c in "0123456789abcdef" for c in value)
+
+
 def acquire(workspace: Path, *, authorization_reference: str,
             authorized: bool = False, variant: str = "baseline",
             max_bytes: int = MAX_BYTES) -> dict:
@@ -105,6 +118,8 @@ def acquire(workspace: Path, *, authorization_reference: str,
         _json(pending / "profile.json", report)
         manifest["profile_sha256"] = _digest(pending / "profile.json", MAX_BYTES)[0]
         _json(pending / "manifest.json", manifest)
+        if (pending / "manifest.json").stat().st_size > 64 * 1024:
+            raise ValueError("Manifest byte limit exceeded")
         os.link(pending / "profile.json", event / "profile.json")
         os.link(pending / "manifest.json", event / "manifest.json")
         return manifest
@@ -118,21 +133,20 @@ def inspect_workspace(workspace: Path) -> dict:
     referenced = set()
     for event in sorted((workspace / "events").glob("*")):
         try:
-            manifest = json.loads((event / "manifest.json").read_text(encoding="utf-8"))
+            manifest, _ = _read_json(event / "manifest.json", 64 * 1024)
             checksum = manifest["sha256"]
-            if len(checksum) != 64 or any(c not in "0123456789abcdef" for c in checksum):
+            if not _is_digest(checksum):
                 raise ValueError("Invalid digest")
             snapshot = workspace / "snapshots" / RESOURCE / checksum / "snapshot.csv"
-            report = json.loads((event / "profile.json").read_text(encoding="utf-8"))
+            report, report_digest = _read_json(event / "profile.json", MAX_BYTES)
             if (manifest["manifest_version"] != "1" or
                     manifest["contract_version"] != "synthetic-1" or
                     not isinstance(manifest["authorization_reference"], str) or
                     not manifest["authorization_reference"].strip() or
-                    not isinstance(manifest["profiler_version"], str) or
-                    len(manifest["profiler_version"]) != 64 or
+                    not _is_digest(manifest["profiler_version"]) or
                     not isinstance(manifest["retrieved_at_utc"], str) or
                     datetime.fromisoformat(manifest["retrieved_at_utc"]).utcoffset() != timezone.utc.utcoffset(None) or
-                    manifest["profile_sha256"] != _digest(event / "profile.json", MAX_BYTES)[0] or
+                    manifest["profile_sha256"] != report_digest or
                     manifest["event_id"] != event.name or
                     manifest["resource_id"] != RESOURCE or
                     manifest["source_kind"] != "synthetic" or
@@ -145,7 +159,7 @@ def inspect_workspace(workspace: Path) -> dict:
                 raise ValueError("Inconsistent event")
             accepted.append(event.name)
             referenced.add(snapshot)
-        except (OSError, ValueError, KeyError, TypeError):
+        except (OSError, ValueError, KeyError, TypeError, RecursionError):
             incomplete.append(event.name)
     return {"accepted_events": accepted, "incomplete_events": incomplete,
             "orphan_snapshots": sorted(p.relative_to(workspace).as_posix()
