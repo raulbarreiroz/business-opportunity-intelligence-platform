@@ -3,7 +3,7 @@ import sqlite3
 from contextlib import closing
 from decimal import Decimal, localcontext, ROUND_HALF_EVEN
 from fractions import Fraction
-from financial_synthetic import read, VERSION
+from financial_synthetic import read
 
 def ratio(n, d):
     if n is None or d is None or d <= 0:
@@ -24,7 +24,7 @@ def calculate(workspace, digest, year, sector, *, authorized=False, start_year=N
         count, observed, total = db.execute("SELECT COUNT(DISTINCT entity),COUNT(revenue),SUM(revenue) FROM f WHERE year=? AND sector=?", (year,sector)).fetchone()
         rows = db.execute("SELECT entity,revenue,profit,assets,equity,liabilities,employees FROM f WHERE year=? AND sector=? ORDER BY entity", (year,sector)).fetchall()
         complete = count > 0 and count == observed and total > 0
-        result = {"contract_version":"MET-SYN-v1","source_kind":"synthetic","snapshot_sha256":digest,"sector_version":VERSION,"currency":"USD","statement_scope":"standalone","year":year,"sector":sector,"company_count":count,"revenue_cents":total,"coverage":{"observed":observed,"expected":count,"status":"EMPTY" if not count else "COMPLETE" if count==observed else "PARTIAL"},"hhi":ratio(sum(r[1]**2 for r in rows),total**2) if complete else None,"cr4":ratio(sum(sorted((r[1] for r in rows),reverse=True)[:4]),total) if complete else None,"companies":[]}
+        result = {"contract_version":"MET-SYN-v1","source_kind":"synthetic","financial_contract_version":source["contract_version"],"snapshot_sha256":digest,"sector_version":"SYN-SECTOR-v1","currency":"USD","statement_scope":"standalone","year":year,"sector":sector,"company_count":count,"revenue_cents":total,"coverage":{"observed":observed,"expected":count,"status":"EMPTY" if not count else "COMPLETE" if count==observed else "PARTIAL"},"hhi":ratio(sum(r[1]**2 for r in rows),total**2) if complete else None,"cr4":ratio(sum(sorted((r[1] for r in rows),reverse=True)[:4]),total) if complete else None,"companies":[]}
         for entity,rev,profit,assets,equity,liabilities,employees in rows:
             result["companies"].append({"entity_id":entity,"revenue_cents":rev,"roa":ratio(profit,assets),"roe":ratio(profit,equity),"net_margin":ratio(profit,rev),"debt_ratio":ratio(liabilities,assets),"revenue_cents_per_employee":ratio(rev,employees),"share":ratio(rev,total) if complete else None})
         if start_year is not None:
