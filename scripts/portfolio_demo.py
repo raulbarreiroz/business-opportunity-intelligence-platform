@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from financial_synthetic import persist, read
+from financial_metrics import calculate
 
 def demo():
     with TemporaryDirectory() as directory:
@@ -15,7 +16,9 @@ def demo():
         if baseline != replay or baseline == revision:
             raise RuntimeError("Snapshot identity invariant failed")
         return {"source_kind": "synthetic", "baseline": a, "revision": b,
-                "replay_same_digest": baseline == replay}
+                "replay_same_digest": baseline == replay,
+                "metrics": calculate(root, baseline, 2025, "SYN-A", authorized=True, start_year=2023),
+                "revision_metrics": calculate(root, revision, 2025, "SYN-A", authorized=True, start_year=2023)}
 
 if __name__ == "__main__":
     print(json.dumps(demo(), indent=2, sort_keys=True))
