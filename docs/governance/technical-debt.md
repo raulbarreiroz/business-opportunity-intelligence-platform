@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-009
 title: Technical Debt Register
-version: 1.1.3
+version: 1.1.4
 status: proposed
 type: register
 owner: repository-maintainer
@@ -33,3 +33,7 @@ E01–E10: apply the resource-specific criteria in [DS-001 validation](../data/s
 
 ## PR29 reconciliation — 2026-12-11
 TD-003 OPEN: frozen base 3cf171a5ab7c67185d67e3065aeacb8ae40281fb, reference-verification checkpoint 61 inventories 46 IDs and checkpoint 62 qualifies historical claims. No fresh claim-level coverage of all 46 or complete active claim inventory demonstrated. Existing reliance restrictions remain mandatory; DS-001 evidence review does not close global debt. TD-005 OPEN: actual PR28 merge and CI206 reconciled in project-state; issue26 confirmed open on 2026-12-11, parent/tree evidence unavailable and canonical lifecycle handoff incomplete. Do not represent as resolved. E01/E10 partial; E02–E09 bounded documentary candidates, see DS-001 controlling reconciliation. PR29 is a maintenance increment, not full debt closure. No real acquisition or T006. Final acceptance requires current CI and owner review of residual scope.
+
+
+## TD-005 handoff acceptance candidate
+PR28 actual merge, authorized revisions, CI206 and both ancestry/content comparisons recorded in project-state. Issue26 closed completed; handbook and BOIP-DOC-029 lifecycle reconciled. Direct parent/tree IDs unavailable; comparison evidence retained instead. TD-005 closure criteria substantively satisfied subject to review and acceptance of PR29; remains open until actual authorized merge. TD-003 remains open independently. No automatic closure of other debt.
