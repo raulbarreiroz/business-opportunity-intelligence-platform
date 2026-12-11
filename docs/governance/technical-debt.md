@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-009
 title: Technical Debt Register
-version: 1.1.2
+version: 1.1.3
 status: proposed
 type: register
 owner: repository-maintainer
@@ -30,3 +30,6 @@ TD-003 remains open: checkpoint 61 dispositions cover all 46 IDs, but historical
 TD-003: freeze the reference register and active claim inventory at the maintenance base; for every in-scope claim record primary locator, edition/date, actual retrieval date, relevant section, correspondence, applicability and disposition. Correct or withdraw unsupported claims from active reliance; retain historical records. A withdrawn claim is not a verified claim. Closure requires no unresolved active reliance, reviewed coverage and accepted maintenance PR.
 TD-005: demonstrate actual merged PR reconciliation using GitHub merge SHA, authorized HEAD/base, parent/tree comparison where available, final CI, issue disposition and canonical lifecycle update. Missing evidence remains explicit; no predicted SHA or direct master push. Closure requires reviewed handoff and accepted maintenance PR.
 E01–E10: apply the resource-specific criteria in [DS-001 validation](../data/scvs-source-validation.md). Reference verification and operational clearance are separate decisions. No item is resolved by this criteria definition alone.
+
+## PR29 reconciliation — 2026-12-11
+TD-003 OPEN: frozen base 3cf171a5ab7c67185d67e3065aeacb8ae40281fb, reference-verification checkpoint 61 inventories 46 IDs and checkpoint 62 qualifies historical claims. No fresh claim-level coverage of all 46 or complete active claim inventory demonstrated. Existing reliance restrictions remain mandatory; DS-001 evidence review does not close global debt. TD-005 OPEN: actual PR28 merge and CI206 reconciled in project-state; issue26 confirmed open on 2026-12-11, parent/tree evidence unavailable and canonical lifecycle handoff incomplete. Do not represent as resolved. E01/E10 partial; E02–E09 bounded documentary candidates, see DS-001 controlling reconciliation. PR29 is a maintenance increment, not full debt closure. No real acquisition or T006. Final acceptance requires current CI and owner review of residual scope.
