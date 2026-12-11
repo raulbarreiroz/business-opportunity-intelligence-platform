@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-009
 title: Technical Debt Register
-version: 1.1.1
+version: 1.1.4
 status: proposed
 type: register
 owner: repository-maintainer
@@ -25,3 +25,15 @@ PR #11 merged at 646fec311b8a2106a7f4a1d1429a8d1ef190ec8d; TD-002/004 closure ev
 
 ## PR15 reconciliation
 TD-003 remains open: checkpoint 61 dispositions cover all 46 IDs, but historical source assertions are not independently authenticated. Owner repository-maintainer; verify specific claims and rights before reliance, not another blanket audit. TD-005 remains open: lifecycle procedure proposed in documentation standard; verify actual merge and handoff before closure. Neither debt blocks unrelated design, but mandatory PR acceptance and operational gates remain.
+
+## Owner-authorized closure criteria
+TD-003: freeze the reference register and active claim inventory at the maintenance base; for every in-scope claim record primary locator, edition/date, actual retrieval date, relevant section, correspondence, applicability and disposition. Correct or withdraw unsupported claims from active reliance; retain historical records. A withdrawn claim is not a verified claim. Closure requires no unresolved active reliance, reviewed coverage and accepted maintenance PR.
+TD-005: demonstrate actual merged PR reconciliation using GitHub merge SHA, authorized HEAD/base, parent/tree comparison where available, final CI, issue disposition and canonical lifecycle update. Missing evidence remains explicit; no predicted SHA or direct master push. Closure requires reviewed handoff and accepted maintenance PR.
+E01–E10: apply the resource-specific criteria in [DS-001 validation](../data/scvs-source-validation.md). Reference verification and operational clearance are separate decisions. No item is resolved by this criteria definition alone.
+
+## PR29 reconciliation — 2026-12-11
+TD-003 OPEN: frozen base 3cf171a5ab7c67185d67e3065aeacb8ae40281fb, reference-verification checkpoint 61 inventories 46 IDs and checkpoint 62 qualifies historical claims. No fresh claim-level coverage of all 46 or complete active claim inventory demonstrated. Existing reliance restrictions remain mandatory; DS-001 evidence review does not close global debt. TD-005 OPEN: actual PR28 merge and CI206 reconciled in project-state; issue26 confirmed open on 2026-12-11, parent/tree evidence unavailable and canonical lifecycle handoff incomplete. Do not represent as resolved. E01/E10 partial; E02–E09 bounded documentary candidates, see DS-001 controlling reconciliation. PR29 is a maintenance increment, not full debt closure. No real acquisition or T006. Final acceptance requires current CI and owner review of residual scope.
+
+
+## TD-005 handoff acceptance candidate
+PR28 actual merge, authorized revisions, CI206 and both ancestry/content comparisons recorded in project-state. Issue26 closed completed; handbook and BOIP-DOC-029 lifecycle reconciled. Direct parent/tree IDs unavailable; comparison evidence retained instead. TD-005 closure criteria substantively satisfied subject to review and acceptance of PR29; remains open until actual authorized merge. TD-003 remains open independently. No automatic closure of other debt.
