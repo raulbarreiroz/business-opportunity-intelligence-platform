@@ -7,7 +7,7 @@ import re
 import sqlite3
 from pathlib import Path
 
-from acquire_synthetic import RESOURCE, HEADER, VARIANTS, MAX_BYTES, inspect_workspace
+from acquire_synthetic import RESOURCE, HEADER, VARIANTS, inspect_workspace
 
 SCHEMA = (
     "CREATE TABLE snapshots (resource_id TEXT NOT NULL, sha256 TEXT NOT NULL, byte_count INTEGER NOT NULL, PRIMARY KEY(resource_id, sha256))",
