@@ -75,10 +75,13 @@ Use [inspection protocol](governance/repository-inspection-protocol.md) for boun
 The owner authorized beginning phase 01 on 2026-12-10. BOIP-P01-T001 introduces a bounded local CSV profiler and synthetic tests; see [BOIP-DOC-025](data/local-csv-profiling.md). This is not a verified real-source ingestion or a database. The DS-001 source rights, privacy, retrieval and schema controls continue to block acquisition. [Project state](context/project-state.md) records the reconciled PR #15 merge and task status; TD-003/005 remain open. T001 merged at `b8d1b3420b8aa6687a6edce671abbbf1de4b5f59`. [T002 documentary research](data/scvs-source-validation.md) closed within documentary scope via PR #17; real acquisition remains blocked.
 
 ## Phase 01 synthetic acquisition (T003)
-[Specification](data/synthetic-acquisition.md) explains the authorized branch implementation, content identity, event provenance, structural quality, recovery and limitations. Validation and merge remain pending; no real acquisition or deployment.
+[Specification](data/synthetic-acquisition.md) explains the authorized branch implementation, content identity, event provenance, structural quality, recovery and limitations. T003 merged via PR #18; see project state. No real acquisition or deployment.
 
 ## Evidence-based decision gates
 [HAEF](governance/engineering-methodology.md#evidence-based-activity-decision-gates) separates lifecycle from activity permission. GO allows approved work with sufficient evidence; CONDITIONAL GO permits only a bounded subset; NO-GO blocks the affected action. Example: synthetic acquisition may be permitted while real acquisition and deployment remain blocked. CI success does not grant merge authority. Record significant decisions in existing task, PR or ADR records and reevaluate when conditions change. See [quality gates](governance/quality-gates.md). No automatic enforcement or measured productivity benefit is claimed.
 
 ## Provider-specific execution profile
 See the [OpenAI execution profile](governance/execution-profiles/openai.md) for advisory tool allocation, quota recovery and measurement. Provider-specific preferences do not change HAEF mandatory gates or owner authorization.
+
+## Phase 01 relational persistence and quality
+T004 synthetic SQLite persistence merged via PR #25. T005 [quality specification](data/synthetic-relational-quality.md) describes the separate read-only validator in scripts/validate_synthetic.py, report units, fixture provenance and bounded inspection. PR #28 is under review, not merged. Run the synthetic regression suite with `python3 -m unittest discover -s tests -p 'test_validate_synthetic.py'`. Use an authorized, trusted, quiescent workspace outside Git; no repair or real-source quality claim. See project state for acceptance evidence.
