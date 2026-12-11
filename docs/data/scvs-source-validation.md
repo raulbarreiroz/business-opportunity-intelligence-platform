@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-026
 title: DS-001 SCVS source validation
-version: 0.1.16
+version: 0.1.17
 status: proposed
 type: specification
 owner: repository-maintainer
@@ -142,3 +142,17 @@ Recovered all eight original E02–E09 assignments from BOIP-DOC-026 v0.1.1 at [
 - E09: SPDP normative overview, https://www.spdp.gob.ec/docs/proteccion-de-datos-personales/general/normativa/ . Identifies LOPDP RO 459 (2021-05-26), regulation decree 904 RO 435 (2023-11-13), and evolving secondary rules.
 
 Identity recovery: PASS 8/8. Supersedes the missing-identity finding above, not the controlling reliance restriction. E02 supplemental page 14 is not the original page 99; E05 alternate PDF is not the original locator; E06 is not a separate regulation; E08 is the specific opinion, E09 the normative index, not the legitimate-interest resolution. No substitutions. Fresh claim-level verification and legal applicability review remain open. Reviewer: implementation agent. No operational authorization.
+
+## Exact-source contrast — 2026-12-11
+All eight original locators in the preceding historical identity record reopened directly. Reviewer: implementation agent, not independent. Findings supersede historical claim assertions only within the following scope.
+| ID | Directly inspected location and finding | Disposition |
+|---|---|---|
+| E02 | 191-page preliminary 2024 report, printed p.99, illustration 18; visual inspection after failed text search confirms four CSV labels including bi_ciiu.csv and announced daily refresh. | Documentary PASS; no actual endpoints or bytes verified. |
+| E03 | 189-page final 2023 report, printed p.76, illustration 21; visual inspection shows bi_ciiu.csv, not historical claimed bi_ciu.csv. Introductory paragraph describes public downloads for research. | Documentary PASS with correction: withdraw alleged spelling difference; no alias inferred. |
+| E04 | Announcement body and date 2026-05-13; 149165 filings and 172641 active companies; ratio 86.4018%; progressive updates and analytical use stated. | Documentary PASS; historical cut only. |
+| E05 | Exact government-hosted 24-page Ediciones Legales compilation, p.3 art.4(1), RO 245 second supplement 2023-02-07; open data definition includes legal and technical conditions. | Textual PASS; consolidated current law not independently checked. |
+| E06 | Exact IDD page art.7, cross-checked E05 PDF p.6 art.7; reuse and redistribution subject to applicable law. | Textual PASS; not blanket resource clearance. |
+| E07 | Exact government-hosted 38-page Lexis compilation, p.5 art.2(g), RO 459 2021-05-26; corporate identifiers excluded; subsequent paragraph specifies conditions for public professional/contact data. | Textual PASS; natural-person data not categorically exempt. |
+| E08 | Exact SPDP opinion, Analysis and Pronouncement; RGLOPDP art.7 quoted; purpose compatibility, minimization and separate transfer basis discussed in GAD context. | Documentary PASS for scoped caution, not a private BOIP ruling. |
+| E09 | Exact SPDP Normativa page, LOPDP and RGLOPDP sections; RO 459 2021-05-26 and decree 904 RO 435 2023-11-13 confirmed; secondary rules evolve. | Documentary PASS for inventory, not exhaustive current-law review. |
+Eight exact sources contrasted; historical spelling claim E03 corrected. E02–E04 documentary criteria satisfied subject to final PR review. E05–E09 textual correspondence satisfied; current amendments and resource-specific legal applicability remain open. No independent legal opinion, raw data transfer, operational permission or final closure claimed.
