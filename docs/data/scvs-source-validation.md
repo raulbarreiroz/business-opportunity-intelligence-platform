@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-026
 title: DS-001 SCVS source validation
-version: 0.1.14
+version: 0.1.15
 status: proposed
 type: specification
 owner: repository-maintainer
@@ -114,3 +114,17 @@ For each E01–E10 recover the original candidate identity from history before a
 Acceptance requires reviewed evidence for each individual ID, not a group-level pass. Documentary verification does not grant acquisition, storage, redistribution or commercial rights. Operational NO-GO remains until separate resource-specific rights, privacy, security and owner authorization gates pass. No CSV transfer or personal data collection is authorized.
 ## Direct evidence execution — 2026-12-11
 E01: direct official landing page retrieval failed; resource links remain unverified. E10: directly retrieved official 16-page PDF at https://appscvsmovil.supercias.gob.ec/ranking/recursos/referencia_indicadores.pdf, credited to Dirección Nacional de Investigación y Estudios; edition/publication date unknown. Page 1 summary supports ROE=net income/equity, ROA=net income/assets, current ratio=current assets/current liabilities, debt ratio=liabilities/assets; page 3 confirms quick ratio excluding inventory. Synthetic recalculation: 20/200=.10, 20/500=.04, 150/100=1.5, 300/500=.6, (150-50)/100=1. Ratios dimensionless; CSV scale unverified. Page 2 footnote excludes zero indicators from branch/subbranch medians. Material discrepancy: page 1 payment-period denominator purchases versus page 10 section 3.5 inventories; section formula also mislabeled collection period. Block implementation of payment-period metric until clarified. Null/zero denominator handling and current dataset correspondence unverified. Reviewer implementation agent; E10 partial, E01 open, E02–E09 historical identities not yet recovered. No real records transferred.
+
+## Supplemental institutional and legal research — 2026-12-11
+Reviewer: implementation agent (self-review). Retrieved indexed excerpts of institutional publications, not full-document or current consolidated-law verification. Original E02–E09 individual historical identity has not been recovered; the following supplemental evidence is not silently assigned to those IDs.
+| Supplemental evidence | Observed section and scope | BOIP implication |
+|---|---|---|
+| [SCVS ranking 2024 announcement](https://www.supercias.gob.ec/portalscvs/Noticias/Noticias.php?seccion=noticia-16052025), 2025-05-16 | Announcement body: filing cutoff and progressive updates | Coverage is conditional on filing and publication cut; no population-wide inference. |
+| [SCVS ranking 2025 announcement](https://www.supercias.gob.ec/portalscvs/Noticias/Noticias.php?seccion=noticia-130520261), 2026-05-13 | Announcement body: financial variables and intended analytical consultation | Supports research purpose, not blanket commercial license. |
+| [SCVS preliminary accountability report 2024](https://www.supercias.gob.ec/portalscvs/doc/institucion/rc/RendicionCuentas2024/INFORME_DE_RENDICION_DE_CUENTAS_PRELIMINAR_2024_NACIONAL.pdf#page=14) | Page 14, institutional management scope | Distinguish preliminary management report from ranking dataset. |
+| [LOTAIP, RO 245 second supplement, 2023-02-07](https://www.gob.ec/sites/default/files/regulations/2023-10/Lotaip-2023.pdf#page=6) | Art. 4 definitions; [institutional Art. 7 excerpt](https://institutodemocracia.gob.ec/lotaip/) | Open-data reuse and public-information access have legal conditions; resource-specific classification still required. |
+| [LOPDP, RO 459, 2021-05-26](https://www.gob.ec/sites/default/files/regulations/2025-01/01%20Ley%20Org%C3%A1nica%20de%20Protecci%C3%B3n%20de%20Datos%20Personales.pdf) | Arts. 2 and 7, government-hosted compilation pp. 5, 8 | Distinguish corporate identifiers from natural-person data; lawful basis required where applicable. |
+| [RGLOPDP decree 904, RO 435, 2023-11-13](https://seguraep.gob.ec/images/Seguridad_Informacion/REGLAMENTO-GENERAL-A-LA-LEY-ORGAuNICA-DE-PROTECCION-DE-DATOS-PERSONALES_compressed-1.pdf) | Page 1, arts. 1–2; art. 7(4) quoted in SPDP opinion below | Public-source personal-data processing must respect compatible purpose. |
+| [SPDP resolution 2025-0041-R](https://www.spdp.gob.ec/wp-content/uploads/2026/11/41.01.01-SPSP-SPD-2025-0041-R-Normativa-general-para-la-aplicacion-del-interes-legitimo-signed.pdf#page=5) | Page 5, arts. 3–5 | Prior documented balancing assessment for legitimate-interest processing; no such assessment completed. |
+| [SPDP opinion IRD-2026-0242-O](https://www.spdp.gob.ec/docs/consultas-absueltas/2026-2/oficio-n-spdp-ird-2026-0242-o/) | Analysis and pronouncement on public-source data and transfers between public entities | Purpose compatibility and minimization; opinion context differs from BOIP private analytics. |
+E01 retry: indexed official portal https://appscvsmovil.supercias.gob.ec/ranking/reporte.html now returned description of four CSV buttons (bi_compania.csv, bi_segmento.csv, bi_ciiu.csv, bi_ranking.csv), announced daily refresh and annual summary buttons 2010–2025. Actual download endpoints, bytes and observed refresh remain unverified. E01 partial. E02–E09 remain open pending historical identity reconciliation and claim-level review; current legal amendments and resource-specific rights not established. No CSV acquisition. Operational NO-GO unchanged.
