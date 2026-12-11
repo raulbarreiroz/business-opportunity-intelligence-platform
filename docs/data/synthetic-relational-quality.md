@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-029
 title: Synthetic relational quality
-version: 0.1.0
+version: 0.2.0
 status: proposed
 type: specification
 owner: repository-maintainer
@@ -82,3 +82,29 @@ K01/Q01–Q08: rule contract and negative cases; K02/S01: header and read-only U
 
 ## Final planning clarification
 S05: two distinct snapshots and six rows are maximum valid fixture cardinalities, not processing cutoffs. Evaluate invalid extra snapshots and rows as quality failures within hard processing ceilings of 1000 snapshots and 10000 rows; retain the 1000 event ceiling. Exceeding a processing ceiling yields ERROR, not PASS or a partial quality result. Test extra invalid rows below the ceiling and separately test ceiling exhaustion. These ceilings are conservative pilot choices subject to measured review. Q07 compares snapshot-level sets, not individual-row failure fractions. Design acceptance is distinct from implementation acceptance; owner approval is required before coding. Earlier conflicting wording is superseded by S01–S05.
+
+
+## Implementation knowledge and validation record
+
+The owner authorized implementation in PR #28; merge remains separately reserved. This section supersedes planning-only statements above. Status remains proposed until exact-revision acceptance. Evidence below identifies implemented mechanisms and regression cases, not successful executions.
+
+Primary references consulted on 2026-12-11: [Python sqlite3](https://docs.python.org/3/library/sqlite3.html) (connection, cursor and transaction interfaces); [SQLite URI](https://www.sqlite.org/uri.html) (read-only mode and escaping); [SQLite PRAGMA](https://www.sqlite.org/pragma.html) (engine diagnostics); [SQLite file format](https://www.sqlite.org/fileformat.html) (header and schema); [SQLite WAL](https://www.sqlite.org/wal.html) (sidecar constraints). Project-specific authority: T003 acquisition contract, T004 SCHEMA in scripts/persist_synthetic.py, and S01–S05 above.
+
+| Knowledge | Concept and computational implementation | Mathematics and units | Engineering choice and validation evidence | Business relevance and learning objective |
+|---|---|---|---|---|
+| K01 | Contract quality is distinct from economic truth. validate() emits ordered Q01–Q08 and compares user_version and schema SQL to SCHEMA. | N/A: categorical schema predicate, no numerical model. | Exact schema instead of permissive column checks; test_schema, test_empty. | Prevent incompatible analyst inputs; learn explicit data contracts. |
+| K02 | preflight checks signature, header versions, sidecars and path; escaped URI mode=ro, query_only, BEGIN and close. | N/A: access and transaction semantics, not a metric. | Reject WAL rather than checkpoint or bypass locking; test_wal_header, test_sidecar, test_symlink, test_nested_git, test_valid_replay_changed_and_read_only. | Preserve source evidence; learn read-only transaction boundaries. |
+| K03 | Q02 combines integrity_check and foreign_key_check; structural integrity alone does not establish referential integrity. | N/A: composite Boolean diagnostic, not a statistical measure. | Both diagnostics rather than integrity alone; test_foreign_key. | Avoid misleading joins; learn separate structural and relational diagnostics. |
+| K04 | Q04 counts keys per table and checks required fields; Q08 tests membership in referenced snapshot identities. | For key k, count(k)=1; orphan set S minus projected event keys must be empty. Units: persisted rows or snapshots, respectively. | Python dictionaries and sets instead of repeated SQL anti-joins; test_empty_mandatory_value, test_orphan_snapshot. | Prevent duplicate and unlinked records; learn key invariants and anti-joins. |
+| K05 | Q07 groups tuples by snapshot and compares sorted expected and actual tuples, requiring str values. | Sorted actual tuples = sorted expected tuples, including multiplicity; one unit per snapshot. Example: extra tuple makes that snapshot fail. | Exact comparison instead of numeric coercion or row counts; test_extra_row, test_corrupt_rows, test_blob. | Preserve source representations; learn equality versus aggregate checks. |
+| K06 | Q05 compares accepted event identity and canonical JSON; Q06 maps digest to allowed fixture and compares actual bytes and integer byte count. | N/A: digest identity and byte equality, not a probability or authenticity estimate. | Allowlist plus byte comparison rather than trusting stored checksum alone; test_provenance, test_missing_manifest, test_changed_snapshot_bytes. | Trace analyst inputs to evidence; learn provenance versus authenticity. |
+| K07 | record() counts evaluated and failed predicates. | f=F/N for N>0, null otherwise; 1/2=0.5, 0/0 undefined. Dimensionless fraction; Q07 unit is snapshot. | No weighted compensation; test_zero_denominator, test_mixed_fraction. | Interpret quality metrics without hiding failure; learn denominator semantics. |
+| K08 | Fixed report fields and rule order; operational exceptions retain ERROR; FAIL precedes incomplete evaluation. | N/A: categorical precedence, not numerical ranking. | Fail closed instead of default PASS; test_missing_denied, test_empty, test_schema, repeated report equality. | Avoid false readiness; learn deterministic error contracts. |
+| K09 | preflight bounds entries and bytes including SQLite; bounded fetchmany(limit+1); progress callback and connection timeout. | E<=1000 entries, B<=64*1024^2 bytes, DB<=16*1024^2 bytes; S<=1000, A<=1000, R<=10000 records. Grouping expected O(S+A+R), sorting worst-case O(R log R); traversal O(E), engine diagnostics depend on pages and indexes. | Reject over-budget rather than truncate; test_limit, test_entry_limit, test_aggregate_includes_database, test_relational_processing_ceilings. No absolute runtime or memory guarantee. | Bound pilot resource exposure; learn limits versus measured capacity. |
+| K10 | Negative tests create isolated temporary databases and mutate only test fixtures. | N/A: deterministic regression cases, not a statistical sample. | Test exact limits and limit+1; compare file bytes and directory entries; CI retains existing suites. | Reduce regression risk; learn reproducible evidence and exact revision verification. |
+
+### Acceptance evidence and limitations
+
+R03: the three relational populations are independently bounded. At the ceiling, deliberately invalid populations must yield FAIL; one additional record must yield ERROR/LIMIT. The regression method test_relational_processing_ceilings covers all six scenarios. The two valid fixtures and six valid rows are not resource ceilings.
+
+R06: K01–K10 now identify conceptual, computational, mathematical (or justified N/A), engineering, implementation, validation, business and learning dimensions. References and named regression cases are traceable; execution results and independent review are not asserted. Exact HEAD CI logs, semantic review and owner merge approval remain required. TD-003/005 and E01–E10 remain open.
