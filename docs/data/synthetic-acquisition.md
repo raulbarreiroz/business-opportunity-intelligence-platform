@@ -52,3 +52,6 @@ M is not independently applicable where no quantitative model is needed. The mat
 
 ## Residual review decisions
 R01: recovery validates lowercase hexadecimal SHA-256 syntax for the profiler source identifier. Historical source correspondence is not authenticated; no historical code registry is provided. R02: recovery reads at most 64 KiB + 1 byte for manifests and 64 MiB + 1 byte for reports before JSON parsing, rejects oversized inputs, and hashes the same report bytes it parses. These are per-file byte bounds, not total memory or workspace quotas. Manifest publication enforces the same manifest size limit. Tests for invalid profiler digest, oversized manifest and rejection before parsing are written; exact-revision CI is pending. R03–R05 remain declared limitations (authentication, global quota, power-loss durability).
+
+## Final reconciliation
+PR #18 merged at c4dde809f04d840db97a55d7a3ecf4c6ed7a249e after owner authorization of HEAD f2f4f8efc278b9e9b95463ffb4aae5a5ad0d0f14. [Final CI](https://github.com/raulbarreiroz/business-opportunity-intelligence-platform/actions/runs/48689827078) passed 55 tests including 19 acquisition tests. Earlier pending language is historical; R01/R02 accepted within synthetic scope. R03–R05 and real-source NO-GO remain.
