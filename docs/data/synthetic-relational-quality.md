@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-029
 title: Synthetic relational quality
-version: 0.1.0
+version: 0.2.2
 status: proposed
 type: specification
 owner: repository-maintainer
@@ -82,3 +82,61 @@ K01/Q01–Q08: rule contract and negative cases; K02/S01: header and read-only U
 
 ## Final planning clarification
 S05: two distinct snapshots and six rows are maximum valid fixture cardinalities, not processing cutoffs. Evaluate invalid extra snapshots and rows as quality failures within hard processing ceilings of 1000 snapshots and 10000 rows; retain the 1000 event ceiling. Exceeding a processing ceiling yields ERROR, not PASS or a partial quality result. Test extra invalid rows below the ceiling and separately test ceiling exhaustion. These ceilings are conservative pilot choices subject to measured review. Q07 compares snapshot-level sets, not individual-row failure fractions. Design acceptance is distinct from implementation acceptance; owner approval is required before coding. Earlier conflicting wording is superseded by S01–S05.
+
+
+## Implementation knowledge and validation record
+
+The owner authorized implementation in PR #28; merge remains separately reserved. This section supersedes planning-only statements above. Status remains proposed until exact-revision acceptance. Evidence below identifies implemented mechanisms and regression cases, not successful executions.
+
+Primary references consulted on 2026-12-11: [Python sqlite3](https://docs.python.org/3/library/sqlite3.html) (connection, cursor and transaction interfaces); [SQLite URI](https://www.sqlite.org/uri.html) (read-only mode and escaping); [SQLite PRAGMA](https://www.sqlite.org/pragma.html) (engine diagnostics); [SQLite file format](https://www.sqlite.org/fileformat.html) (header and schema); [SQLite WAL](https://www.sqlite.org/wal.html) (sidecar constraints). Project-specific authority: T003 acquisition contract, T004 SCHEMA in scripts/persist_synthetic.py, and S01–S05 above.
+
+| Knowledge | Concept and computational implementation | Mathematics and units | Engineering choice and validation evidence | Business relevance and learning objective |
+|---|---|---|---|---|
+| K01 | Contract quality is distinct from economic truth. validate() emits ordered Q01–Q08 and compares user_version and schema SQL to SCHEMA. | N/A: categorical schema predicate, no numerical model. | Exact schema instead of permissive column checks; test_schema, test_empty. | Prevent incompatible analyst inputs; learn explicit data contracts. |
+| K02 | preflight checks signature, header versions, sidecars and path; escaped URI mode=ro, query_only, BEGIN and close. | N/A: access and transaction semantics, not a metric. | Reject WAL rather than checkpoint or bypass locking; test_wal_header, test_sidecar, test_symlink, test_nested_git, test_valid_replay_changed_and_read_only. | Preserve source evidence; learn read-only transaction boundaries. |
+| K03 | Q02 combines integrity_check and foreign_key_check; structural integrity alone does not establish referential integrity. | N/A: composite Boolean diagnostic, not a statistical measure. | Both diagnostics rather than integrity alone; test_foreign_key. | Avoid misleading joins; learn separate structural and relational diagnostics. |
+| K04 | Q04 counts keys per table and checks required fields; Q08 tests membership in referenced snapshot identities. | For key k, count(k)=1; orphan set S minus projected event keys must be empty. Units: persisted rows or snapshots, respectively. | Python dictionaries and sets instead of repeated SQL anti-joins; test_empty_mandatory_value, test_orphan_snapshot. | Prevent duplicate and unlinked records; learn key invariants and anti-joins. |
+| K05 | Q07 groups tuples by snapshot and compares sorted expected and actual tuples, requiring str values. | Sorted actual tuples = sorted expected tuples, including multiplicity; one unit per snapshot. Example: extra tuple makes that snapshot fail. | Exact comparison instead of numeric coercion or row counts; test_extra_row, test_corrupt_rows, test_blob. | Preserve source representations; learn equality versus aggregate checks. |
+| K06 | Q05 compares accepted event identity and canonical JSON; Q06 maps digest to allowed fixture and compares actual bytes and integer byte count. | N/A: digest identity and byte equality, not a probability or authenticity estimate. | Allowlist plus byte comparison rather than trusting stored checksum alone; test_provenance, test_missing_manifest, test_changed_snapshot_bytes. | Trace analyst inputs to evidence; learn provenance versus authenticity. |
+| K07 | record() counts evaluated and failed predicates. | f=F/N for N>0, null otherwise; 1/2=0.5, 0/0 undefined. Dimensionless fraction; Q07 unit is snapshot. | No weighted compensation; test_zero_denominator, test_mixed_fraction. | Interpret quality metrics without hiding failure; learn denominator semantics. |
+| K08 | Fixed report fields and rule order; operational exceptions retain ERROR; FAIL precedes incomplete evaluation. | N/A: categorical precedence, not numerical ranking. | Fail closed instead of default PASS; test_missing_denied, test_empty, test_schema, repeated report equality. | Avoid false readiness; learn deterministic error contracts. |
+| K09 | preflight bounds entries and bytes including SQLite; bounded fetchmany(limit+1); progress callback and connection timeout. | E<=1000 entries, B<=64*1024^2 bytes, DB<=16*1024^2 bytes; S<=1000, A<=1000, R<=10000 records. Grouping expected O(S+A+R), sorting worst-case O(R log R); traversal O(E), engine diagnostics depend on pages and indexes. | Reject over-budget rather than truncate; test_limit, test_entry_limit, test_aggregate_includes_database, test_relational_processing_ceilings. No absolute runtime or memory guarantee. | Bound pilot resource exposure; learn limits versus measured capacity. |
+| K10 | Negative tests create isolated temporary databases and mutate only test fixtures. | N/A: deterministic regression cases, not a statistical sample. | Test exact limits and limit+1; compare file bytes and directory entries; CI retains existing suites. | Reduce regression risk; learn reproducible evidence and exact revision verification. |
+
+### Acceptance evidence and limitations
+
+R03: the three relational populations are independently bounded. At the ceiling, deliberately invalid populations must yield FAIL; one additional record must yield ERROR/LIMIT. The regression method test_relational_processing_ceilings covers all six scenarios. The two valid fixtures and six valid rows are not resource ceilings.
+
+R06: K01–K10 now identify conceptual, computational, mathematical (or justified N/A), engineering, implementation, validation, business and learning dimensions. References and named regression cases are traceable; execution results and independent review are not asserted. Exact HEAD CI logs, semantic review and owner merge approval remain required. TD-003/005 and E01–E10 remain open.
+
+
+## Scoped semantic and documentary review — 2026-12-11
+
+Reviewer: implementation agent (self-review, not independent). Reviewed revision d4734e81cf708329685e550f21740f380c433a51; validator blob 664a09b27a154a2d72652a08d825847a7fee1e36; test blob 19e7ef531432dfcdc38f6f61606d5db0808ec206. CI #200 at 0292572e40cbca709d93407ece6b8b130752b2eb: inspected logs, 97 tests passed (19/17/19/15/27), no ResourceWarning in inspected logs. CI #201 at reviewed revision reports success. Final review-record revision requires its own CI.
+
+| Criterion | Review finding | Disposition |
+|---|---|---|
+| Q01 | Exact non-internal schema SQL and user_version; test_schema | Pass |
+| Q02 | integrity_check and foreign_key_check separately evaluated; test_foreign_key | Pass |
+| Q03 | Both snapshots and events required; test_empty | Pass |
+| Q04 | Required values and key multiplicity across three populations; test_empty_mandatory_value | Pass |
+| Q05 | Accepted T003 identity, digest and canonical JSON; test_provenance, test_missing_manifest, test_altered_manifest_and_failure_immutability | Pass |
+| Q06 | Allowlisted digest, actual bytes and integer length; test_changed_snapshot_bytes | Pass |
+| Q07 | Exact sorted text tuples per snapshot; test_extra_row, test_blob, test_mixed_fraction | Pass within snapshot population; orphan rows separately fail Q02 |
+| Q08 | Expected rows and referencing event for each snapshot; test_orphan_snapshot | Pass within specified snapshot-level unit |
+| S01 | Header and sidecars checked before read-only connection; delete mode, query_only, BEGIN; WAL and URI regression cases | Pass within trusted quiescent boundary |
+| S02 | ERROR initialization and exception paths, FAIL precedence, zero-unit null fraction; test_zero_denominator | Pass |
+| S03 | Entry and aggregate byte limits, database size, timeout and progress handler present; nested symlink and FIFO tests | Conditional: ancestor symlink path components are resolved before inspection; clarify or reject them before readiness |
+| S04 | Q05–Q08 checks as above; unpersisted accepted events separately counted | Pass |
+| S05 | Independent fetchmany ceilings; six boundary scenarios in test_relational_processing_ceilings | Pass |
+
+Documentary review: K01–K10 matrix covers all eight dimensions at pilot depth, with mathematical N/A rationales. K07 example independently recomputed: one failed snapshot out of two is 0.5, dimensionless; zero denominator undefined. K09 limits are policy, not benchmark. Primary source pages reopened on 2026-12-11: Python Software Foundation, sqlite3 reference (connect, cursor, progress handler and transaction interfaces); SQLite project, URI filenames section 3, PRAGMA statements, Database File Format section 1.3, WAL sections 1 and 5. These are living references, not evidence of the runner's exact library version. Reproduction: from repository root run python3 -m unittest discover -s tests -p 'test_validate_synthetic.py'. Inputs are generated temporary synthetic fixtures; expected outputs are report v1 PASS/FAIL/ERROR. No real-data or commercial inference. K02/K09 remain conditional on S03 path clarification and final evidence. No independent review or merge approval claimed.
+
+Disposition: B and C review records formalized; readiness remains NO-GO pending S03 resolution, final diff and exact revision CI inspection. TD-003/005 and E01–E10 remain open.
+
+
+## S03 functional closure and K02/K09 revalidation
+
+The conditional S03 finding above is resolved by commit a461376064cbcd205bdec3e8ebc87a41d313ef6d and regression commit d869861c1fd214ef2cce059305c37585830ee003. Lexical absolute path components are checked for symlinks before resolve(), including the tested alias containing a parent traversal. The trusted quiescent filesystem assumption remains; no race-free hostile filesystem guarantee.
+
+[CI #204](https://github.com/raulbarreiroz/business-opportunity-intelligence-platform/actions/runs/48837748741), job 150169023099: inspected checkout log confirms merge-test revision c42abba6d84f103214ca6a6e621c41b064809b52 combining HEAD d869861c1fd214ef2cce059305c37585830ee003 and base 061e698a497417fd178892723412658091787067. All 98 tests passed (19 governance, 17 CSV, 19 acquisition, 15 persistence, 28 quality), structural and naming checks succeeded. No ResourceWarning detected in inspected logs; Git initialization emitted a default-branch naming hint. The ancestor-symlink regression asserts ERROR/UNSAFE_PATH for both aliases and unchanged original inventory. S03 functional PASS; K02 and K09 reviewed against the correction, retaining the stated scope and resource limitations. This supersedes their earlier conditional finding. Self-review only; final documentation revision CI and final readiness review remain required. No merge authorization implied.
