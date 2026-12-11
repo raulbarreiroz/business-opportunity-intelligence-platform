@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-026
 title: DS-001 SCVS source validation
-version: 0.1.15
+version: 0.1.16
 status: proposed
 type: specification
 owner: repository-maintainer
@@ -128,3 +128,17 @@ Reviewer: implementation agent (self-review). Retrieved indexed excerpts of inst
 | [SPDP resolution 2025-0041-R](https://www.spdp.gob.ec/wp-content/uploads/2026/11/41.01.01-SPSP-SPD-2025-0041-R-Normativa-general-para-la-aplicacion-del-interes-legitimo-signed.pdf#page=5) | Page 5, arts. 3–5 | Prior documented balancing assessment for legitimate-interest processing; no such assessment completed. |
 | [SPDP opinion IRD-2026-0242-O](https://www.spdp.gob.ec/docs/consultas-absueltas/2026-2/oficio-n-spdp-ird-2026-0242-o/) | Analysis and pronouncement on public-source data and transfers between public entities | Purpose compatibility and minimization; opinion context differs from BOIP private analytics. |
 E01 retry: indexed official portal https://appscvsmovil.supercias.gob.ec/ranking/reporte.html now returned description of four CSV buttons (bi_compania.csv, bi_segmento.csv, bi_ciiu.csv, bi_ranking.csv), announced daily refresh and annual summary buttons 2010–2025. Actual download endpoints, bytes and observed refresh remain unverified. E01 partial. E02–E09 remain open pending historical identity reconciliation and claim-level review; current legal amendments and resource-specific rights not established. No CSV acquisition. Operational NO-GO unchanged.
+
+## Historical identity reconciliation — 2026-12-11
+Recovered all eight original E02–E09 assignments from BOIP-DOC-026 v0.1.1 at [63caf63](https://github.com/raulbarreiroz/business-opportunity-intelligence-platform/blob/63caf631cfc4860a529c19649dd069eb10ba58d7/docs/data/scvs-source-validation.md) and v0.1.2 at [b7dda3f](https://github.com/raulbarreiroz/business-opportunity-intelligence-platform/blob/b7dda3fdc2c73ed3d80d5ed1f4aa4115a14fab14/docs/data/scvs-source-validation.md). The following historical entries are preserved as identity evidence only; their consultation and factual assertions are not freshly verified by Git retrieval.
+
+- E02: SCVS, Informe de rendición de cuentas preliminar 2024 nacional, p.99, https://www.supercias.gob.ec/portalscvs/doc/institucion/rc/RendicionCuentas2024/INFORME_DE_RENDICION_DE_CUENTAS_PRELIMINAR_2024_NACIONAL.pdf#page=99 , consulted 2026-12-10. Corroborates resource inventory and spelling bi_ciiu.csv.
+- E03: SCVS, Informe final de rendición de cuentas nacional 2023, p.76, https://www.supercias.gob.ec/portalscvs/doc/institucion/rc/RendicionCuentas2023/INFORME_FINAL_DE_RENDICION_DE_CUENTAS_NACIONAL_2023.pdf#page=76 , consulted 2026-12-10. Historical spelling bi_ciu.csv differs from E01/E02; no byte identity or alias assumed.
+- E04: SCVS, La SCVS difunde informe actualizado del Ranking Empresarial 2025, 2026-05-13, https://www.supercias.gob.ec/portalscvs/Noticias/Noticias.php?seccion=noticia-130520261 , consulted 2026-12-10. Reports 149165 filings against 172641 active companies at the stated cut; arithmetic ratio about 86.40%, not verified current coverage or a census of all Ecuadorian enterprises. Progressive revisions explicitly expected.
+- E05: LOTAIP, Registro Oficial segundo suplemento 245, 2023-02-07, art. 4, https://www.gob.ec/sites/default/files/regulations/2023-08/LOTAIP-2023.pdf#page=3 . Open data definition includes technical and legal conditions for reuse.
+- E06: Instituto de la Democracia, LOTAIP art. 7, https://institutodemocracia.gob.ec/lotaip/ . Access, analysis, reprocessing and redistribution rights subject to applicable law.
+- E07: LOPDP art. 2(g), government-hosted text, https://www.gob.ec/sites/default/files/regulations/2025-01/01%20Ley%20Org%C3%A1nica%20de%20Protecci%C3%B3n%20de%20Datos%20Personales.pdf#page=5 . Corporate identifiers excluded from material scope; this does not exempt natural-person data in corporate datasets.
+- E08: SPDP consultation Oficio SPDP-IRD-2026-0242-O, https://www.spdp.gob.ec/docs/consultas-absueltas/2026-2/oficio-n-spdp-ird-2026-0242-o/ . Context: inter-public-institution communication. General interpretive caution: public accessibility does not remove purpose limitation or other personal-data obligations. Not a BOIP-specific ruling.
+- E09: SPDP normative overview, https://www.spdp.gob.ec/docs/proteccion-de-datos-personales/general/normativa/ . Identifies LOPDP RO 459 (2021-05-26), regulation decree 904 RO 435 (2023-11-13), and evolving secondary rules.
+
+Identity recovery: PASS 8/8. Supersedes the missing-identity finding above, not the controlling reliance restriction. E02 supplemental page 14 is not the original page 99; E05 alternate PDF is not the original locator; E06 is not a separate regulation; E08 is the specific opinion, E09 the normative index, not the legitimate-interest resolution. No substitutions. Fresh claim-level verification and legal applicability review remain open. Reviewer: implementation agent. No operational authorization.
