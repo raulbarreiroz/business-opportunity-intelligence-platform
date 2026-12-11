@@ -2,7 +2,8 @@ import sqlite3
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import patch
+import hashlib
+import json
 
 from acquire_synthetic import acquire
 from persist_synthetic import persist
@@ -56,6 +57,41 @@ class PersistenceTests(unittest.TestCase):
         event = self.event()
         (self.workspace / event["snapshot_reference"]).write_bytes(b"corrupt")
         with self.assertRaises(ValueError):
+            self.load(event)
+        self.assertFalse(self.db.exists())
+
+    def test_manifest_corruption(self):
+        event = self.event()
+        (self.workspace / "events" / event["event_id"] / "manifest.json").write_text("{")
+        with self.assertRaises(ValueError):
+            self.load(event)
+        self.assertFalse(self.db.exists())
+
+    def test_profile_corruption(self):
+        event = self.event()
+        (self.workspace / event["profile_report_reference"]).write_bytes(b"{}")
+        with self.assertRaises(ValueError):
+            self.load(event)
+        self.assertFalse(self.db.exists())
+
+    def test_rehashed_nonfixture(self):
+        event = self.event()
+        data = b"entity_id,period,amount\nSYN-999,2025,100.00\n"
+        digest = hashlib.sha256(data).hexdigest()
+        path = self.workspace / "snapshots" / event["resource_id"] / digest / "snapshot.csv"
+        path.parent.mkdir(parents=True)
+        path.write_bytes(data)
+        report_path = self.workspace / event["profile_report_reference"]
+        report = json.loads(report_path.read_bytes())
+        report.update(sha256=digest, input_bytes=len(data))
+        report_path.write_text(json.dumps(report))
+        event.update(sha256=digest, byte_count=len(data),
+                     snapshot_reference=path.relative_to(self.workspace).as_posix(),
+                     profile_sha256=hashlib.sha256(report_path.read_bytes()).hexdigest())
+        (self.workspace / "events" / event["event_id"] / "manifest.json").write_text(json.dumps(event))
+        from acquire_synthetic import inspect_workspace
+        self.assertIn(event["event_id"], inspect_workspace(self.workspace)["accepted_events"])
+        with self.assertRaisesRegex(ValueError, "built-in fixture"):
             self.load(event)
         self.assertFalse(self.db.exists())
 
