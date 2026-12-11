@@ -1,0 +1,112 @@
+"""Regression tests for BOIP-P01-T005."""
+import sqlite3
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+from acquire_synthetic import acquire
+from persist_synthetic import persist, SCHEMA
+from validate_synthetic import validate
+
+
+class QualityTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory(prefix="quality ?# ")
+        self.addCleanup(self.temp.cleanup)
+        self.workspace = Path(self.temp.name)
+        self.db = self.workspace / "synthetic.sqlite3"
+
+    def acquire(self, variant="baseline", imported=True):
+        event = acquire(self.workspace, authorization_reference="test",
+                        authorized=True, variant=variant)
+        if imported:
+            persist(self.workspace, event["event_id"], authorized=True)
+        return event
+
+    def report(self):
+        return validate(self.workspace, authorized=True)
+
+    def mutate(self, sql):
+        with sqlite3.connect(self.db) as conn:
+            conn.execute(sql)
+
+    def test_valid_replay_changed_and_read_only(self):
+        event = self.acquire()
+        persist(self.workspace, event["event_id"], authorized=True)
+        self.acquire("changed")
+        self.acquire(imported=False)
+        before = {p.relative_to(self.workspace): p.read_bytes()
+                  for p in self.workspace.rglob("*") if p.is_file()}
+        report = self.report()
+        self.assertEqual(report["overall"], "PASS")
+        self.assertEqual(report["unpersisted_accepted_events"], 1)
+        self.assertEqual(report, self.report())
+        self.assertEqual(before, {p.relative_to(self.workspace): p.read_bytes()
+                                 for p in self.workspace.rglob("*") if p.is_file()})
+
+    def test_missing_denied(self):
+        self.assertEqual(self.report()["overall"], "ERROR")
+        self.assertFalse(self.db.exists())
+        self.assertEqual(validate(self.workspace)["error_code"], "DENIED")
+
+    def test_empty(self):
+        with sqlite3.connect(self.db) as conn:
+            for sql in SCHEMA:
+                conn.execute(sql)
+            conn.execute("PRAGMA user_version=1")
+        self.assertEqual(self.report()["overall"], "FAIL")
+        self.assertEqual(self.report()["rules"][2]["status"], "FAIL")
+
+    def test_schema(self):
+        self.acquire()
+        self.mutate("CREATE TABLE extra (x)")
+        self.assertEqual(self.report()["rules"][0]["status"], "FAIL")
+
+    def test_corrupt_rows(self):
+        self.acquire()
+        self.mutate("UPDATE snapshot_rows SET amount='wrong'")
+        report = self.report()
+        self.assertEqual(report["overall"], "FAIL")
+        self.assertEqual(report["rules"][6]["failure_fraction"], 1)
+
+    def test_extra_row(self):
+        self.acquire()
+        self.mutate("INSERT INTO snapshot_rows SELECT resource_id,sha256,'extra',period,amount FROM snapshot_rows LIMIT 1")
+        self.assertEqual(self.report()["rules"][6]["status"], "FAIL")
+
+    def test_orphan_snapshot(self):
+        self.acquire()
+        self.mutate("DELETE FROM acquisition_events")
+        self.assertEqual(self.report()["rules"][7]["status"], "FAIL")
+
+    def test_foreign_key(self):
+        self.acquire()
+        self.mutate("UPDATE acquisition_events SET sha256='bad'")
+        self.assertEqual(self.report()["rules"][1]["status"], "FAIL")
+
+    def test_provenance(self):
+        self.acquire()
+        self.mutate("UPDATE acquisition_events SET manifest='{}'")
+        self.assertEqual(self.report()["rules"][4]["status"], "FAIL")
+
+    def test_sidecar(self):
+        self.acquire()
+        Path(str(self.db) + "-wal").touch()
+        self.assertEqual(self.report()["error_code"], "JOURNAL")
+
+    def test_wal_header(self):
+        self.acquire()
+        self.mutate("PRAGMA journal_mode=WAL")
+        self.assertEqual(self.report()["overall"], "ERROR")
+
+    def test_limit(self):
+        self.acquire()
+        with self.db.open("ab") as stream:
+            stream.truncate(16 * 1024**2 + 1)
+        self.assertEqual(self.report()["error_code"], "LIMIT")
+
+
+if __name__ == "__main__":
+    unittest.main()
