@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-026
 title: DS-001 SCVS source validation
-version: 0.1.20
+version: 0.1.21
 status: proposed
 type: specification
 owner: repository-maintainer
@@ -172,3 +172,6 @@ E09 original inventory identity and scoped documentary correspondence establishe
 ## E09 final-clause correction — 2026-12-11
 Reviewed signed-text copy https://asobanca.org.ec/wp-content/uploads/2025/08/0030-R.pdf#page=8: 2025-0030-R final clause effective on signature 2025-08-07; general clause gives authority six months from gazette publication to present technical guide, not a one-year controller transition. Official SPDP 2026-0051-R p.13 https://www.spdp.gob.ec/wp-content/uploads/2026/11/51.01.01-SPDP-SPD-2026-0051-Normativa-General-que-Regula-la-Forma-de-Portabilidad-de-Datos-Personales-signed.pdf#page=13 confirms original RO 115 2025-09-02 and expressly amends art.22 second paragraph; amendment effective on gazette publication, date not established. Nine-month transition belongs to 0051-R, not 0030-R. No reliance on amended provision pending publication verification.
 2026-0004-R official RO 225 third supplement 2026-02-13, printed p.30 (resolution p.29), https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiM2FjZmZhNTEtZmUzZi00NGJiLWI4NmUtNDQ2YWQzYTk5NWYxLnBkZiJ9#page=30: four transitional clauses and final clause, no express repeal of 2025-0024-R found. Effective 2026-02-13; twelve-month prior international transfer regularization conditional on notification and plan. No inference of complete compatibility or implied repeal. Both retained as review candidates. E09 scoped inventory and final-clause review complete for these instruments; comprehensive currency and resource-specific operational clearance not established. Synthetic-only scope unchanged. Reviewer: implementation agent.
+
+## E09 publication confirmation — 2026-12-11
+Primary [Registro Oficial 422 second supplement](https://www.registroficial.gob.ec/segundo-suplemento-no-422/) confirms publication 2026-12-03 of SPDP-SPD-2026-0051-R. [Signed resolution p.13](https://www.spdp.gob.ec/wp-content/uploads/2026/11/51.01.01-SPDP-SPD-2026-0051-Normativa-General-que-Regula-la-Forma-de-Portabilidad-de-Datos-Personales-signed.pdf#page=13) confirms signature 2026-11-25, effective on publication, amendment of 2025-0030-R art.22 second paragraph: after successful portability transfer, origin controller deletes transferred personal data unless renewed consent for requested retention or another LOPDP basis excluding legitimate interest. Nine-month adaptation period calculated to 2027-09-03; portability right remains exercisable during transition. Art.2 (p.4) limits applicability to controllers/processors subject to LOPDP involved in portability. Synthetic-only pilot does not exercise personal-data portability; future real processing requires separate assessment. Publication and commencement criterion PASS; supersedes prior unknown publication date. E09 scoped documentary acceptance candidate; exhaustive legal consolidation not established, no operational clearance. Reviewer: implementation agent.
