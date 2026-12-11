@@ -59,3 +59,5 @@ Context: [project](context/project-context.md), [technical](context/technical-co
 - [Synthetic acquisition (BOIP-P01-T003)](data/synthetic-acquisition.md)
 
 - [Synthetic relational persistence (BOIP-P01-T004)](data/synthetic-relational-persistence.md)
+
+- [Synthetic relational quality (proposed)](data/synthetic-relational-quality.md)
