@@ -21,3 +21,16 @@ Owner to establish license intent and rights inventory; perform full tracked-tre
 
 ## CI239 baseline and classification
 See [frozen inventory](publication-inventory.md): 113 paths classified by function, 34 visible refs, 1981 objects, 565 blobs, zero exclusions and pattern matches. CI239 passed 125 tests. Targeted provenance review identifies unresolved upstream template, external references, CIIU derived material and owner account context. Full individual content and rights review remains open. License is conditional for open-source distribution, not required merely to show own work. No public promotion clearance or independent assurance.
+
+## Finding dispositions — 2026-12-11
+| Finding | Disposition | Remaining gate |
+|---|---|---|
+| H-PUB-01 | Added project-specific ignore rules; existing upstream-like template retained to avoid silently dropping protections. | Exact template provenance/license unverified; open. |
+| H-PUB-02 | Existing 46-reference register and reliance restrictions retained. Portfolio claims limited to synthetic implementation. | Claim-specific verification and attribution remain open; no external-source reliance authorized. |
+| H-PUB-03 | CIIU workbooks not present in frozen tree; derived observations remain quarantined from operational use. | Rights for derived material and historical exposure unresolved; no redistribution clearance. |
+| H-PUB-04 | Removed account-specific subscription/dashboard details from current execution profile. | Historical copies remain; owner review before history rewrite or visibility change. |
+| H-PUB-05 | No open-source license asserted; license choice not mandatory for presenting own work. | Owner decision required before licensing distribution; third-party rights independent. |
+| H-PUB-06 | Reject shallow Git checkout; reduce future CI logs to counts and redacted findings. CI239 baseline 565 blobs, no matches. | Pattern screening not exhaustive; specialized scanner, binary and metadata review not executed. Fresh CI required. |
+| H-PUB-07 | Functional classification and targeted provenance reads recorded; no authorship certification claimed. | Full file-level content/provenance review remains open. |
+
+Proportional methodology: establish frozen initial baseline, then review changed files, new reachable objects, new dependencies and claims; repeat baseline after incident, visibility change, real-source enablement or deployment. Mandatory gates remain activity-specific; no external promotion clearance, no real acquisition, no merge authorization. Current-tree mitigation is not historical erasure.
