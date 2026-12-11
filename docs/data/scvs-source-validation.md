@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-026
 title: DS-001 SCVS source validation
-version: 0.1.22
+version: 0.1.23
 status: proposed
 type: specification
 owner: repository-maintainer
@@ -179,3 +179,19 @@ Primary [Registro Oficial 422 second supplement](https://www.registroficial.gob.
 
 ## Controlling reconciliation for PR #29 — 2026-12-11
 Supersedes inconsistent earlier status statements, not the original evidence or acceptance criteria. E01 directly reopened on 2026-12-11: official portal lines 3–94 expose four CSV download controls, methodology and activity indicators; lines 95–143 expose annual links 2010–2025 and publisher citation 2023-02-16. Link controls observed, actual target URLs not exposed by extraction; no CSV link followed. E01 partial; endpoints and rights remain blocked. E10 directly reopened: 16 pages, p.1 formulas, p.2 zero-exclusion median footnote, p.3 quick ratio; five synthetic calculations above remain correct. Edition unknown, CSV scaling and denominator policy unresolved; payment-period discrepancy remains blocked. E10 partial. E02–E04 are documentary acceptance candidates based on prior recorded contrast, E05–E09 bounded textual candidates only; prior retrieval assertions are not independently reauthenticated by this final diff review. Current-law completeness and operational rights remain unresolved. No final closure or legal clearance claimed. Reviewer: implementation agent. All unresolved external claims excluded from operational reliance. No real records acquired.
+
+
+## Residual evidence boundary for maintenance acceptance
+| ID | Disposition | Required before affected reliance |
+|---|---|---|
+| E01 | Partial | Exact download targets, resource rights and schema; no CSV transfer authorized. |
+| E02 | Documentary candidate | Historical report only; no live refresh or byte identity inference. |
+| E03 | Documentary candidate | Corrected spelling; no alias or dataset equivalence inference. |
+| E04 | Documentary candidate | Historical filing cut only; no current population inference. |
+| E05 | Textual candidate | Current statutory consolidation and resource-specific rights before real reuse. |
+| E06 | Textual candidate | Same legal limits; no blanket redistribution permission. |
+| E07 | Textual candidate | Current law and field-level natural-person classification before real processing. |
+| E08 | Interpretive candidate | Context-specific opinion; no BOIP-specific legal clearance. |
+| E09 | Bounded inventory candidate | Current applicable instruments and conflicts reviewed before real processing; no exhaustive consolidation claim. |
+| E10 | Partial | Edition, scaling, null/zero semantics and payment-period conflict unresolved; five formulas usable only as local synthetic design, not certified CSV semantics. |
+All candidates subject to owner acceptance of maintenance scope; not full evidence closure. No independent reauthentication in this increment. TD-003 remains open; operational NO-GO unchanged.
