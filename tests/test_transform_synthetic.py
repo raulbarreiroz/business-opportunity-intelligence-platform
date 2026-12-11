@@ -110,5 +110,11 @@ class TransformationTests(unittest.TestCase):
 
     def test_operational_error(self):
         eid = self.event()
+        # The sqlite3 module is shared by T005 and T006. Fail each stage separately.
+        real_connect = sqlite3.connect
         with patch("transform_synthetic.sqlite3.connect", side_effect=sqlite3.OperationalError):
+            self.assert_error(self.run_transform(eid), "QUALITY")
+        with patch("transform_synthetic.sqlite3.connect",
+                   side_effect=[real_connect((self.workspace / "synthetic.sqlite3").as_uri() + "?mode=ro",
+                                             uri=True, timeout=1), sqlite3.OperationalError]):
             self.assert_error(self.run_transform(eid), "TRANSFORM_ERROR")
