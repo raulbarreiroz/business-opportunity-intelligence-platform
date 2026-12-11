@@ -136,6 +136,13 @@ class PersistenceTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.load(event)
 
+    def test_incompatible_sqlite_prefix(self):
+        event = self.event()
+        with sqlite3.connect(self.db) as conn:
+            conn.execute("CREATE TABLE sqliteX (id INTEGER)")
+        with self.assertRaisesRegex(ValueError, "Incompatible database schema"):
+            self.load(event)
+
     def test_concurrent_replay(self):
         from concurrent.futures import ThreadPoolExecutor
         events = [self.event(), self.event(), self.event("changed")]
