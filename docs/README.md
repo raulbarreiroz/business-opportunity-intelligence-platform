@@ -62,4 +62,6 @@ Context: [project](context/project-context.md), [technical](context/technical-co
 
 - [Synthetic relational quality (proposed)](data/synthetic-relational-quality.md)
 
-- [Synthetic analytical transformations (BOIP-P01-T006, proposed)](data/synthetic-analytical-transformations.md)
+- [Synthetic analytical transformations (BOIP-P01-T006)](data/synthetic-analytical-transformations.md)
+
+- [Synthetic financial contract (BOIP-P01-T007, proposed)](data/synthetic-financial-contract.md)
