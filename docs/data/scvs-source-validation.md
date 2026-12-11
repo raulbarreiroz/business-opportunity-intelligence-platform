@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-026
 title: DS-001 SCVS source validation
-version: 0.1.19
+version: 0.1.20
 status: proposed
 type: specification
 owner: repository-maintainer
@@ -168,3 +168,7 @@ Reviewer: implementation agent. New evidence from official indexed excerpts and 
 - [2026-0004-R official gazette](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiM2FjZmZhNTEtZmUzZi00NGJiLWI4NmUtNDQ2YWQzYTk5NWYxLnBkZiJ9#page=1), RO 225 third supplement 2026-02-13, arts.1–10: lawful purpose, basis, security, recipient duties, minimum three-year transfer justification documentation (not raw-data retention). Search for 0024-R returned no match; no repeal inference. External personal-data transfers blocked.
 - [2025-0024-R p.3 arts.1–4](https://www.spdp.gob.ec/wp-content/uploads/2026/11/24.01.01-SPSP-SPD-2025-0024-R-Normativa-General-Aplicacion-de-la-LOPDP-y-su-Reglamento55-signed.pdf#page=3): scope is transfers, not all processing. [Official index](https://www.spdp.gob.ec/resoluciones/) confirms instruments listed; listing alone does not establish current validity.
 E09 original inventory identity and scoped documentary correspondence established. Full regulatory currency acceptance remains partial: final/repeal clauses and current consolidation not exhaustively verified. No active reliance on unresolved instruments for operational permission. E05–E08 prior scoped textual findings retained; no new current-law clearance. Pilot remains synthetic-only; real transfer, acquisition and commercial reuse blocked. No T006.
+
+## E09 final-clause correction — 2026-12-11
+Reviewed signed-text copy https://asobanca.org.ec/wp-content/uploads/2025/08/0030-R.pdf#page=8: 2025-0030-R final clause effective on signature 2025-08-07; general clause gives authority six months from gazette publication to present technical guide, not a one-year controller transition. Official SPDP 2026-0051-R p.13 https://www.spdp.gob.ec/wp-content/uploads/2026/11/51.01.01-SPDP-SPD-2026-0051-Normativa-General-que-Regula-la-Forma-de-Portabilidad-de-Datos-Personales-signed.pdf#page=13 confirms original RO 115 2025-09-02 and expressly amends art.22 second paragraph; amendment effective on gazette publication, date not established. Nine-month transition belongs to 0051-R, not 0030-R. No reliance on amended provision pending publication verification.
+2026-0004-R official RO 225 third supplement 2026-02-13, printed p.30 (resolution p.29), https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiM2FjZmZhNTEtZmUzZi00NGJiLWI4NmUtNDQ2YWQzYTk5NWYxLnBkZiJ9#page=30: four transitional clauses and final clause, no express repeal of 2025-0024-R found. Effective 2026-02-13; twelve-month prior international transfer regularization conditional on notification and plan. No inference of complete compatibility or implied repeal. Both retained as review candidates. E09 scoped inventory and final-clause review complete for these instruments; comprehensive currency and resource-specific operational clearance not established. Synthetic-only scope unchanged. Reviewer: implementation agent.
