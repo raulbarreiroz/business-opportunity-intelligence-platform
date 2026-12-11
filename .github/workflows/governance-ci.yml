@@ -21,4 +21,5 @@ jobs:
       - run: python3 -m unittest discover -s scripts -p 'test_validate_*.py'
       - run: python3 -m unittest discover -s scripts -p 'test_profile_csv.py'
       - run: python3 -m unittest discover -s scripts -p 'test_acquire_synthetic.py'
+      - run: python3 -m unittest discover -s scripts -p 'test_persist_synthetic.py'
       - run: python3 scripts/validate_naming.py
