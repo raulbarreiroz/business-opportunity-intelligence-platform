@@ -107,6 +107,29 @@ class TestAcquisition(unittest.TestCase):
                 profiler.assert_not_called()
         self.assertFalse(engine.inspect_workspace(self.root)["accepted_events"])
 
+    def test_git_workspace_rejected(self):
+        self.root.mkdir()
+        (self.root / ".git").mkdir()
+        with patch.object(engine, "_chunks") as source:
+            with self.assertRaisesRegex(ValueError, "Git working tree"):
+                engine.acquire(self.root / "nested", authorized=True,
+                               authorization_reference="test")
+            source.assert_not_called()
+
+    def test_profile_corruption(self):
+        m = self.run_acquire()
+        p = self.root / m["profile_report_reference"]
+        p.write_text(p.read_text() + " ", encoding="utf-8")
+        self.assertFalse(engine.inspect_workspace(self.root)["accepted_events"])
+
+    def test_missing_manifest_field(self):
+        import json
+        m = self.run_acquire()
+        p = self.root / "events" / m["event_id"] / "manifest.json"
+        del m["authorization_reference"]
+        p.write_text(json.dumps(m), encoding="utf-8")
+        self.assertFalse(engine.inspect_workspace(self.root)["accepted_events"])
+
     def test_unknown_source(self):
         with patch.object(engine, "_chunks") as source:
             with self.assertRaises(ValueError):
