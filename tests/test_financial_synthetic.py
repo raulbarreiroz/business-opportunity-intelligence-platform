@@ -85,7 +85,7 @@ class FinancialTests(unittest.TestCase):
             conn.execute("UPDATE facts SET revenue_cents=1")
         with self.assertRaisesRegex(ValueError, "QUALITY"):
             self.report(digest)
-        with self.assertRaisesRegex(ValueError, "REPLAY"):
+        with self.assertRaisesRegex(ValueError, "QUALITY"):
             self.load()
 
     def test_isolation(self):
@@ -102,3 +102,23 @@ class FinancialTests(unittest.TestCase):
             conn.execute("UPDATE sectors SET label='wrong'")
         with self.assertRaisesRegex(ValueError, "DIMENSION"):
             self.report(digest)
+
+    def test_other_snapshot_corruption(self):
+        a = self.load()
+        b = self.load("revision")
+        with closing(sqlite3.connect(database(self.root))) as conn, conn:
+            conn.execute("UPDATE snapshots SET source_kind='unknown' WHERE snapshot_sha256=?", (b,))
+        with self.assertRaisesRegex(ValueError, "QUALITY"):
+            self.report(a)
+        with self.assertRaisesRegex(ValueError, "QUALITY"):
+            self.load()
+    
+    def test_transaction_rollback(self):
+        from unittest.mock import patch
+        a = self.load()
+        before = database(self.root).read_bytes()
+        with patch("financial_synthetic.reconcile", side_effect=ValueError("INJECTED")):
+            with self.assertRaisesRegex(ValueError, "INJECTED"):
+                self.load("revision")
+        self.assertEqual(database(self.root).read_bytes(), before)
+        self.assertEqual(len(self.report(a)["rows"]), 18)
