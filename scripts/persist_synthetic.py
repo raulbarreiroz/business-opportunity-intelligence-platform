@@ -53,7 +53,7 @@ def persist(workspace: Path, event_id: str, *, authorized: bool = False) -> dict
         conn.execute("PRAGMA foreign_keys = ON")
         conn.execute("BEGIN IMMEDIATE")
         version = conn.execute("PRAGMA user_version").fetchone()[0]
-        objects = conn.execute("SELECT sql FROM sqlite_master WHERE name NOT LIKE 'sqlite_%' ORDER BY name").fetchall()
+        objects = conn.execute("SELECT sql FROM sqlite_master WHERE name NOT GLOB 'sqlite_*' ORDER BY name").fetchall()
         if version == 0 and not objects:
             for statement in SCHEMA:
                 conn.execute(statement)
