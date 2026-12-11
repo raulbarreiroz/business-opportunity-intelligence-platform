@@ -13,3 +13,8 @@ class PortfolioDemoTests(unittest.TestCase):
         self.assertEqual(len(a["baseline"]["rows"]),18)
         self.assertEqual(len(a["revision"]["rows"]),18)
         self.assertNotEqual(a["baseline"]["snapshot_sha256"],a["revision"]["snapshot_sha256"])
+
+        self.assertEqual(a["metrics"]["revenue_cents"],34400)
+        self.assertEqual(a["revision_metrics"]["revenue_cents"],35000)
+        self.assertEqual(a["metrics"]["growth"]["cagr"],"0.070825226947")
+        self.assertEqual(a["metrics"]["snapshot_sha256"],a["baseline"]["snapshot_sha256"])
