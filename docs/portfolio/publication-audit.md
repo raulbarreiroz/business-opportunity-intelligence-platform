@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-034
 title: Portfolio publication audit
-version: 1.1.0
+version: 1.1.1
 status: proposed
 type: specification
 owner: repository-maintainer
@@ -49,34 +49,36 @@ Owner-provided BOIP-H-PUB-03-revalidation.tar.gz, timestamp 2026-12-12T14:43:05Z
 
 
 ## Resource rights matrix — 2026-12-12
-Documentary decision only. A=access to documentation, S=storage, T=transformation, I=integration, C=commercial use, R=redistribution. D=documentary consultation only; P=permission evidence scoped to license, subject to privacy and other gates; U=unverified; B=blocked by BOIP policy pending specific evidence or permission. P is not operational approval. Historical catalog assertions are not fresh verification. All real transfers remain NO-GO.
-| Resource (local matrix key) | A | S | T | I | C | R | Evidence / remaining gate |
-|---|---|---|---|---|---|---|---|
-| SCVS R01 bi_compania.csv | D | U | U | U | U | U | DS-001; exact endpoint, corporate/person field review |
-| SCVS R02 bi_ranking.csv | D | U | U | U | U | U | filing scope, revision, license |
-| SCVS R03 bi_ciiu.csv | D | U | U | U | U | U | classification provenance and rights |
-| SCVS R04 bi_segmento.csv | D | U | U | U | U | U | endpoint, terms |
-| SCVS R05 indicator methodology PDF | D | U | U | U | U | U | documentary formulas only; no reproduction grant |
-| SCVS R06 annual ranking archives | D | U | U | U | U | U | identify exact edition and terms |
-| SCVS R07 sector indicators | D | U | U | U | U | U | identify exact resource |
-| INEC CIIU 4.0 / 4.1 official releases | D | U | U | B | U | U | H-PUB-03; separate edition-specific decisions required |
-| INEC local v2 workbook | D | B | B | B | B | B | unauthenticated, no operational use |
-| INEC REEM published aggregate tables | D | U | U | U | U | U | release-specific reuse and scope |
-| INEC REEM ANDA 1312 microdata | D | U | U | B | B | B | historical catalog reports research-only aggregate terms; exact terms not freshly retrieved |
-| INEC REEM ANDA 1314 microdata | D | U | U | B | B | B | separate terms required |
-| INEC ENESEM 2024 aggregate tables | D | U | U | U | U | U | weights, release, rights |
-| INEC ENESEM 2024 microdata | D | U | U | B | B | B | confidentiality and exact access terms |
-| BCE national accounts series | D | U | U | U | U | U | exact series, vintage, license |
-| BCE quarterly report 2024 | D | U | U | U | U | U | historical attribution permission not freshly verified; not dataset license |
-| SRI multidimensional statistics CSV | D | U | U | U | U | U | guide license not automatically dataset license |
-| SERCOP OCDS bulk JSON | D | U | U | U | U | U | official policy section 6 CC BY 3.0 Ecuador; attribution/source link, privacy |
-| SERCOP OCDS bulk CSV | D | U | U | U | U | U | same policy sections 2.2 and 6; exact archive and privacy gate |
-| SERCOP OCDS API records | D | U | U | U | U | U | API documentation license; no live API call |
-| SENAE historical import files | D | U | U | U | U | U | identify file, grain and license |
-| SENAE current open-data catalog | D | U | U | U | U | U | identify exact dataset |
-| World Bank WDI NV.SRV.TOTL.ZS | D | U | U | U | U | U | default CC BY 4.0 with additional terms verified; exact series exception check pending |
-| World Bank WDI agriculture/industry series | D | U | U | U | U | U | identify exact indicator codes and exceptions |
-Historical candidate license evidence (not independently retrieved in the available execution record; no P status supported): SERCOP https://datosabiertos.compraspublicas.gob.ec/PLATAFORMA/documentos/politica-publicacion-SERCOP-OCDS.pdf sections 2.2, 3.1, 6 (bulk JSON/CSV, exclusions, CC BY 3.0 Ecuador commercial and republication permission with source link); https://datosabiertos.compraspublicas.gob.ec/PLATAFORMA/datos-abiertos/api (documented license field, not live execution). World Bank https://data.worldbank.org/summary-terms-of-use (default CC BY 4.0 commercial/adaptation/distribution with additional terms unless metadata says otherwise). Exact INEC 1312 terms search did not retrieve matching resource; do not substitute other surveys. No dataset downloads or record processing. Prioritize SERCOP candidate for license verification and for pre-transfer gates; retain SCVS as business priority pending rights. Resolve duplicate DS-003 BCE/ENESEM catalog identifier in later controlled increment; matrix keys do not silently renumber canonical IDs. H-PUB-03 editorial correction deferred unless included in this increment. No legal certification, no merge authorization.
+Documentary decision only. D=access to documentation, A=acquisition of records, S=storage, T=transformation, I=integration, C=commercial use, R=redistribution. D=documentary consultation only; P=permission evidence scoped to license, subject to privacy and other gates; U=unverified; B=blocked by BOIP policy pending specific evidence or permission. P is not operational approval. Historical catalog assertions are not fresh verification. All real transfers remain NO-GO.
+| Resource (local matrix key) | D | A | S | T | I | C | R | Evidence / remaining gate |
+|---|---|---|---|---|---|---|---|---|
+| SCVS R01 bi_compania.csv | D | U | U | U | U | U | U | DS-001; exact endpoint, corporate/person field review |
+| SCVS R02 bi_ranking.csv | D | U | U | U | U | U | U | filing scope, revision, license |
+| SCVS R03 bi_ciiu.csv | D | U | U | U | U | U | U | classification provenance and rights |
+| SCVS R04 bi_segmento.csv | D | U | U | U | U | U | U | endpoint, terms |
+| SCVS R05 indicator methodology PDF | D | U | U | U | U | U | U | documentary formulas only; no reproduction grant |
+| SCVS R06 annual ranking archives | D | U | U | U | U | U | U | identify exact edition and terms |
+| SCVS R07 sector indicators | D | U | U | U | U | U | U | identify exact resource |
+| INEC CIIU 4.0 official release | D | U | U | U | B | U | U | H-PUB-03; separate edition-specific decisions required |
+| INEC CIIU 4.1 official release | D | U | U | U | B | U | U | H-PUB-03; separate edition-specific decisions required |
+| INEC local v2 workbook | D | B | B | B | B | B | B | unauthenticated, no operational use |
+| INEC REEM published aggregate tables | D | U | U | U | U | U | U | release-specific reuse and scope |
+| INEC REEM ANDA 1312 microdata | D | U | U | U | B | B | B | historical catalog reports research-only aggregate terms; exact terms not freshly retrieved |
+| INEC REEM ANDA 1314 microdata | D | U | U | U | B | B | B | separate terms required |
+| INEC ENESEM 2024 aggregate tables | D | U | U | U | U | U | U | weights, release, rights |
+| INEC ENESEM 2024 microdata | D | U | U | U | B | B | B | confidentiality and exact access terms |
+| BCE national accounts series | D | U | U | U | U | U | U | exact series, vintage, license |
+| BCE quarterly report 2024 | D | U | U | U | U | U | U | historical attribution permission not freshly verified; not dataset license |
+| SRI multidimensional statistics CSV | D | U | U | U | U | U | U | guide license not automatically dataset license |
+| SERCOP OCDS bulk JSON | D | U | U | U | U | U | U | candidate policy section 6 CC BY 3.0 Ecuador, unverified; attribution/source link, privacy |
+| SERCOP OCDS bulk CSV | D | U | U | U | U | U | U | same policy sections 2.2 and 6; exact archive and privacy gate |
+| SERCOP OCDS API records | D | U | U | U | U | U | U | candidate API documentation license, unverified; no live API call |
+| SENAE historical import files | D | U | U | U | U | U | U | identify file, grain and license |
+| SENAE current open-data catalog | D | U | U | U | U | U | U | identify exact dataset |
+| World Bank WDI NV.SRV.TOTL.ZS | D | U | U | U | U | U | U | candidate default CC BY 4.0 with additional terms, unverified; exact series exception check pending |
+| World Bank WDI agriculture candidate | D | U | U | U | U | U | U | identify exact indicator codes and exceptions |
+| World Bank WDI industry candidate | D | U | U | U | U | U | U | identify exact indicator codes and exceptions |
+Historical candidate license evidence (not independently retrieved in the available execution record; no P status supported): SERCOP https://datosabiertos.compraspublicas.gob.ec/PLATAFORMA/documentos/politica-publicacion-SERCOP-OCDS.pdf sections 2.2, 3.1, 6 (bulk JSON/CSV, exclusions, CC BY 3.0 Ecuador commercial and republication permission with source link); https://datosabiertos.compraspublicas.gob.ec/PLATAFORMA/datos-abiertos/api (documented license field, not live execution). World Bank https://data.worldbank.org/summary-terms-of-use (default CC BY 4.0 commercial/adaptation/distribution with additional terms unless metadata says otherwise). Exact INEC 1312 terms lack fresh retrieval evidence; do not substitute other surveys. No dataset downloads or record processing. Prioritize SERCOP candidate for license verification and for pre-transfer gates; retain SCVS as business priority pending rights. Resolve duplicate DS-003 BCE/ENESEM catalog identifier in later controlled increment; matrix keys do not silently renumber canonical IDs. H-PUB-03 editorial correction included in this increment. No legal certification, no merge authorization.
 
 
 ## Real-data enablement control contract — proposed v1
@@ -84,7 +86,7 @@ Canonical mapping of existing DRE/LEG proposals and BOIP-DOC-026 SEC-01–09, DC
 | Control | Legacy mapping | Required evidence and measurable acceptance |
 |---|---|---|
 | RDE-01 Identity and provenance | DRE-01,02; SEC-01,04 | Exact publisher, resource, release, endpoint, retrieval evidence and terms version; approved HTTPS host/redirect policy; reject missing identity, unapproved origin or invalid TLS. Hash exact bytes after authorized transfer; hash is not authenticity. |
-| RDE-02 Rights and purpose | DRE-03,04,05; LEG-02,10 | Written operation-by-operation decision for access, storage, transformation, integration, commercial use and redistribution; evidence locator, license scope, exceptions, attribution, purpose and expiry. Unknown/denied required operation blocks it; no inheritance from institution or other edition. |
+| RDE-02 Rights and purpose | DRE-03,04,05; LEG-02,10 | Written operation-by-operation decision for documentary consultation, record acquisition, storage, transformation, integration, commercial use and redistribution; evidence locator, license scope, exceptions, attribution, purpose and expiry. Unknown/denied required operation blocks it; no inheritance from institution or other edition. |
 | RDE-03 Privacy and lawful basis | DRE-06; LEG-01,03,04 | Full-file field classification, necessity, applicable lawful basis and notice assessment; approved allowlist; unknown or disallowed fields block transfer if known beforehand, otherwise stop and apply incident procedure; projection does not authorize acquisition. |
 | RDE-04 Confidentiality and disclosure | LEG-05,06; SEC-08 | Statistical secrecy and linkage assessment, reidentification threat model, approved output disclosure thresholds and export policy; reject prohibited individual linkage, unapproved exports and failed disclosure tests. No universal anonymity threshold assumed. |
 | RDE-05 Security and bounded transfer | DRE-08; LEG-07; SEC-02,03,06 | Approved numeric byte/time/disk/decompression limits, restricted staging outside Git, encryption and key management, least privilege, parameterized loading, logging exclusions; negative TLS, limit, access and hostile-input tests pass. No real records in CI. |
@@ -95,6 +97,9 @@ Canonical mapping of existing DRE/LEG proposals and BOIP-DOC-026 SEC-01–09, DC
 | RDE-10 Release and ongoing review | SEC-08; ACQ-10 | Output rights and attribution, disclosure review, lineage and owner release decision; synthetic export/log tests pass; re-review on terms, schema, purpose, security or release change; suspend affected operation on expiry/revocation. |
 LEG-02 purpose is owned by RDE-02; LEG-10 commercial rights by RDE-02; LEG-07 security by RDE-05. SEC-01–09 and ACQ cases retain original specifications; shared mappings are evidence reuse, not duplicate gates.
 ### Gate sequence
-G0 DOCUMENTARY_ONLY: register resource, no record transfer. G1 PRE_TRANSFER: RDE-01–06 and RDE-09 pass for bounded acquisition; RDE-07 dictionary/design and RDE-08 manifest/quality design approved; applicable synthetic negative tests pass; exact numerical limits and retention required. G2 VERIFIED_BYTES: authorized transfer, integrity and recovery checks pass. G3 PROFILED/CONTRACT_ACCEPTED: RDE-07/08 empirical checks pass; no staging until separate owner approval. G4 STAGING/ANALYTICS: approved integration and transformation rights, privacy/security controls and validated semantic contract. G5 COMMERCIAL/REDISTRIBUTION: RDE-02/04/10 pass for exact output and operation plus separate owner release approval. Any failed, unknown, expired or revoked mandatory evidence -> BLOCKED for affected operation; stop downstream progression, no automatic retry on rights/privacy/security failures. Documentary work and synthetic tests remain allowed. No real-data acquisition authorized by this specification.
+G0 DOCUMENTARY_ONLY: register resource, no record transfer. G1 PRE_TRANSFER: RDE-01–06 and RDE-09 pass for bounded acquisition; RDE-07 dictionary/design and RDE-08 manifest/quality design approved; applicable synthetic negative tests pass; exact numerical limits and retention required. G2 VERIFIED_BYTES: authorized transfer, integrity and recovery checks pass. G3 PROFILED/CONTRACT_ACCEPTED: RDE-07/08 empirical checks pass; no staging until separate owner approval. G4 STAGING/ANALYTICS: approved integration and transformation rights, privacy/security controls and validated semantic contract. G5 COMMERCIAL/REDISTRIBUTION: RDE-02/04/10 pass for exact output and operation plus separate owner release approval. Every G1–G5 transition requires all earlier applicable gates to remain satisfied for the exact resource, release, purpose and operation, with current evidence and separate operation authorization. Any failed, unknown, expired or revoked mandatory evidence -> BLOCKED for affected operation; stop downstream progression, no automatic retry on rights/privacy/security failures. Documentary work and synthetic tests remain allowed. No real-data acquisition authorized by this specification.
 ### Extensible register and decision record
-One record per publisher/resource/release/operation/purpose; stable resource ID, exact locator, evidence hash or immutable reference, terms version/date, rights status (UNVERIFIED, PERMITTED_CONDITIONAL, DENIED, NOT_APPLICABLE with rationale), privacy classification, dependencies, control evidence IDs, reviewer, owner decision, expiry, supersession and review triggers. Control status NOT_EVALUATED, PASS, FAIL, NOT_APPLICABLE with approved rationale. No numerical scoring can override a mandatory gate. Candidate expansion: IESS, Ministry of Labour, Superintendencia de Bancos, SEPS, ARCOTEL, ANT, GAD, SENADI, UN Comtrade, FAOSTAT, CEPALSTAT, IMF Data, OpenStreetMap, Google Trends; no availability or rights asserted. Existing matrix grouped editions must be split before operational decision.
+One record per publisher/resource/release/operation/purpose; stable resource ID, exact locator, evidence hash or immutable reference, terms version/date, rights status (UNVERIFIED, PERMITTED_CONDITIONAL, DENIED, NOT_APPLICABLE with rationale), privacy classification, dependencies, control evidence IDs, reviewer, owner decision, expiry, supersession and review triggers. Control status NOT_EVALUATED, PASS, FAIL, NOT_APPLICABLE with approved rationale, separately recorded for design, implementation and test evidence at each applicable gate. Design approval cannot substitute for implemented and tested enforcement; record revision, environment, reviewer and test evidence. No numerical scoring can override a mandatory gate. Candidate expansion: IESS, Ministry of Labour, Superintendencia de Bancos, SEPS, ARCOTEL, ANT, GAD, SENADI, UN Comtrade, FAOSTAT, CEPALSTAT, IMF Data, OpenStreetMap, Google Trends; no availability or rights asserted. Grouped entries are discovery-only and ineligible for G1 until exact resource/release identifiers are established. CIIU editions and WDI agriculture/industry candidates are separated; exact indicator IDs remain unknown.
+
+### RDE-F01–06 consolidated remediation
+Candidate license language reconciled; acquisition separated from documentary consultation; cumulative current gates required; design, implementation and test evidence separated; 26 candidate rows with unresolved groups barred from G1; DOC-023 editorial redundancy corrected. No fresh external evidence or executable implementation. CI and semantic review pending. No acquisition or merge authorized.
