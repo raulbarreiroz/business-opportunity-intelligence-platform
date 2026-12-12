@@ -46,3 +46,34 @@ Direct recheck 2026-12-11: upstream Python.gitignore blob `2a58ecc113325340e28ea
 
 ## H-PUB-03 local revalidation and residual correction
 Owner-provided BOIP-H-PUB-03-revalidation.tar.gz, timestamp 2026-12-12T14:43:05Z, base 5d6d6510dcdc4318e46cc210edef9f7d2807767e, head 4fc9427cfbad50f1f0d613c2c1181355cd9a83ea: 115 tracked paths, six residual code-pattern matching lines in industry-map (2) and reference-verification (4), 91 classification-reference lines, 13 cross-reference lines, empty diff-check output. CI run 48986729311 passed at that head. Corrected six residual lines and ambiguous parent/child wording; clarified historical checkpoint scope. Text-pattern scan is bounded, not rights clearance or binary inspection. Fresh CI and final-tree verification pending. Historical exposure and resource rights remain blocking; no acquisition or merge authorized.
+
+
+## Resource rights matrix — 2026-12-12
+Documentary decision only. A=access to documentation, S=storage, T=transformation, I=integration, C=commercial use, R=redistribution. D=documentary consultation only; P=permission evidence scoped to license, subject to privacy and other gates; U=unverified; B=blocked by BOIP policy pending specific evidence or permission. P is not operational approval. Historical catalog assertions are not fresh verification. All real transfers remain NO-GO.
+| Resource (local matrix key) | A | S | T | I | C | R | Evidence / remaining gate |
+|---|---|---|---|---|---|---|---|
+| SCVS R01 bi_compania.csv | D | U | U | U | U | U | DS-001; exact endpoint, corporate/person field review |
+| SCVS R02 bi_ranking.csv | D | U | U | U | U | U | filing scope, revision, license |
+| SCVS R03 bi_ciiu.csv | D | U | U | U | U | U | classification provenance and rights |
+| SCVS R04 bi_segmento.csv | D | U | U | U | U | U | endpoint, terms |
+| SCVS R05 indicator methodology PDF | D | U | U | U | U | U | documentary formulas only; no reproduction grant |
+| SCVS R06 annual ranking archives | D | U | U | U | U | U | identify exact edition and terms |
+| SCVS R07 sector indicators | D | U | U | U | U | U | identify exact resource |
+| INEC CIIU 4.0 / 4.1 official releases | D | U | U | B | U | U | H-PUB-03; separate edition-specific decisions required |
+| INEC local v2 workbook | D | B | B | B | B | B | unauthenticated, no operational use |
+| INEC REEM published aggregate tables | D | U | U | U | U | U | release-specific reuse and scope |
+| INEC REEM ANDA 1312 microdata | D | U | U | B | B | B | historical catalog reports research-only aggregate terms; exact terms not freshly retrieved |
+| INEC REEM ANDA 1314 microdata | D | U | U | B | B | B | separate terms required |
+| INEC ENESEM 2024 aggregate tables | D | U | U | U | U | U | weights, release, rights |
+| INEC ENESEM 2024 microdata | D | U | U | B | B | B | confidentiality and exact access terms |
+| BCE national accounts series | D | U | U | U | U | U | exact series, vintage, license |
+| BCE quarterly report 2024 | D | U | U | U | U | U | historical attribution permission not freshly verified; not dataset license |
+| SRI multidimensional statistics CSV | D | U | U | U | U | U | guide license not automatically dataset license |
+| SERCOP OCDS bulk JSON | D | P | P | P | P | P | official policy section 6 CC BY 3.0 Ecuador; attribution/source link, privacy |
+| SERCOP OCDS bulk CSV | D | P | P | P | P | P | same policy sections 2.2 and 6; exact archive and privacy gate |
+| SERCOP OCDS API records | D | P | P | P | P | P | API documentation license; no live API call |
+| SENAE historical import files | D | U | U | U | U | U | identify file, grain and license |
+| SENAE current open-data catalog | D | U | U | U | U | U | identify exact dataset |
+| World Bank WDI NV.SRV.TOTL.ZS | D | U | U | U | U | U | default CC BY 4.0 with additional terms verified; exact series exception check pending |
+| World Bank WDI agriculture/industry series | D | U | U | U | U | U | identify exact indicator codes and exceptions |
+Fresh primary documentary evidence: SERCOP https://datosabiertos.compraspublicas.gob.ec/PLATAFORMA/documentos/politica-publicacion-SERCOP-OCDS.pdf sections 2.2, 3.1, 6 (bulk JSON/CSV, exclusions, CC BY 3.0 Ecuador commercial and republication permission with source link); https://datosabiertos.compraspublicas.gob.ec/PLATAFORMA/datos-abiertos/api (documented license field, not live execution). World Bank https://data.worldbank.org/summary-terms-of-use (default CC BY 4.0 commercial/adaptation/distribution with additional terms unless metadata says otherwise). Exact INEC 1312 terms search did not retrieve matching resource; do not substitute other surveys. No dataset downloads or record processing. Prioritize SERCOP license-supported candidate for pre-transfer gates; retain SCVS as business priority pending rights. Resolve duplicate DS-003 BCE/ENESEM catalog identifier in later controlled increment; matrix keys do not silently renumber canonical IDs. H-PUB-03 editorial correction deferred unless included in this increment. No legal certification, no merge authorization.
