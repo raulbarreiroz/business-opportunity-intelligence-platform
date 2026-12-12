@@ -3,7 +3,7 @@
 Status: proposed; version 1.0.0; owner: repository-maintainer; task: BOIP-GOV-009.
 
 ## Purpose and boundary
-This advisory profile applies to OpenAI tools under the owner's ChatGPT Plus subscription. [HAEF](../engineering-methodology.md) remains provider-neutral. Other providers require separately evaluated profiles. No mandatory gate or authority changes.
+This advisory profile applies to OpenAI tools subject to available account capabilities. [HAEF](../engineering-methodology.md) remains provider-neutral. Other providers require separately evaluated profiles. No mandatory gate or authority changes.
 
 ## Allocation
 Prefer conversational ChatGPT for BACKLOG, DISCOVERY, SPECIFIED, PLANNED and evidence review; Codex for IN_PROGRESS, VALIDATING and implementation REWORK; Work for multidisciplinary extended tasks when useful. APPROVED and merge remain owner-reserved; DONE requires reconciliation. BLOCKED is handled by the environment suited to the blocker. These are preferences, not restrictions. CI remains required where applicable.
@@ -11,7 +11,7 @@ Prefer conversational ChatGPT for BACKLOG, DISCOVERY, SPECIFIED, PLANNED and evi
 An initial 70/30 conversational/agent activity split is a planning hypothesis, not a quota, time measurement or mandatory target. Choose the least resource-intensive available model and reasoning effort sufficient for acceptance; escalate for complexity or risk. Prefer standard speed. Verify actual account capabilities rather than hardcoding model names.
 
 ## Budget and quota
-Incremental expenditure: USD 0. No purchases, automatic recharge, upgrades or paid services without owner approval. The owner-provided dashboard observed on 2026-12-10 excludes Chat conversations from the shared agent quota and includes Codex, Work, Workspace Agents and ChatGPT for Excel. It displays five-hour and weekly limits. This is an account-specific observation, not a universal entitlement or evidence of unlimited chat. Verify current limits in the account dashboard before relying on them. Do not publish private account screenshots.
+Incremental expenditure: USD 0. No purchases, automatic recharge, upgrades or paid services without owner approval. Verify current usage limits privately before relying on them. Do not publish account-specific subscription details, usage measurements or screenshots.
 
 On exhaustion, persist task ID, lifecycle, branch, confirmed HEAD, evidence, unresolved findings and next action. Continue unaffected authorized work in available environments; resume after renewal. Do not weaken checks or assume background execution. Reuse valid evidence and reconcile ambiguous writes before retrying.
 

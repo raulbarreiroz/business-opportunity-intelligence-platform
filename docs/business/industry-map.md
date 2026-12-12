@@ -1,7 +1,7 @@
 ---
 id: BOIP-DOC-010
 title: Ecuador Industry Map
-version: 1.2.24
+version: 1.2.25
 status: proposed
 type: research
 owner: repository-maintainer
@@ -98,13 +98,13 @@ B02 (2026-12-09): [checkpoint 42](../governance/reference-verification.md) suppo
 B03 privacy boundary: [checkpoint 43](../governance/reference-verification.md) distinguishes corporate identifiers from natural-person information and conditional anonymity. Prefer aggregate sector analytics; BOIP proposed gate: classify legal-entity versus identifiable natural-person fields; exclude unnecessary personal fields by default; record purpose, lawful basis, source, notice obligations, retention and deletion, rights-request workflow, risk/security review and owner approval before processing. Public professional contacts are limited by art.2 scope; public access is not blanket permission. Pseudonymization is not proof of anonymity. Block personal profiling, linkage and outreach pending specific legal review, including applicable SPDP secondary rules. No processing authorized. No personal scoring or enrichment authorized.
 
 
-B04: [checkpoint 44](../governance/reference-verification.md) confirms national 4.1 publication dated July 2023 and REESS documentation use, not REEM adoption or workbook authenticity. International ISIC Rev5 is not Ecuador 4.1. Keep all local mapping candidates unvalidated, including equal code/label/level and eight reported recodings; C322 hierarchy anomaly remains unresolved. Require publisher/version identity, official definitions including inclusions/exclusions, direction/cardinality, evidence locator, reviewer and status for each mapping; splits/merges require allocation evidence before quantitative joins. Quarantine unknown mappings; no automatic hierarchy repair or cross-version joins. See [structural audit](ciiu-structural-audit.md).
+B04: [checkpoint 44](../governance/reference-verification.md) confirms national 4.1 publication dated July 2023 and REESS documentation use, not REEM adoption or workbook authenticity. International ISIC Rev5 is not Ecuador 4.1. Keep all local mapping candidates unvalidated, including equal code/label/level and eight reported recodings; missing-parent hierarchy anomaly remains unresolved. Require publisher/version identity, official definitions including inclusions/exclusions, direction/cardinality, evidence locator, reviewer and status for each mapping; splits/merges require allocation evidence before quantitative joins. Quarantine unknown mappings; no automatic hierarchy repair or cross-version joins. See [structural audit](ciiu-structural-audit.md).
 
 
 B04.2: [checkpoint 45](../governance/reference-verification.md) supports official 4.0/4.1 publication labels and REEM 2023 establishment section 4.1; REEM 2024 enterprise historical series explicitly labels both 4.0 and 4.1. Catalog v2.1 is not classifier v2. No transition date, local workbook authenticity or semantic mapping established. Preserve version and vintage; no cross-version joins.
 
 
-B04.4: [checkpoint 48](../governance/reference-verification.md) confirms C322 and C3220 in both official classifier excerpts; historical missing group is inconsistent with a complete hierarchy. Source release discrepancies at descendant level reinforce semantic quarantine. Apply the [structural audit integration controls](ciiu-structural-audit.md) before any ingestion or aggregation; no automatic repair or cross-version joins.
+B04.4: [checkpoint 48](../governance/reference-verification.md) records a historical comparison, now minimized under H-PUB-03; the reported missing parent with retained child is inconsistent with a complete hierarchy. Detailed external evidence is not independently authenticated here. Source release discrepancies at descendant level reinforce semantic quarantine. Apply the [structural audit integration controls](ciiu-structural-audit.md) before any ingestion or aggregation; no automatic repair or cross-version joins.
 
 
 B04.5: use the [semantic acceptance protocol](ciiu-structural-audit.md) as canonical gate for every cross-release mapping. Conceptual acceptance is distinct from operational approval; quantitative splits require measure-specific allocation and reconciliation. All unreviewed mappings and eight historical recodings remain blocked. See [checkpoint 49](../governance/reference-verification.md). No phase authorization.
